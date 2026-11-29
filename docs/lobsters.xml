@@ -5,28 +5,8 @@
     <link>https://lobste.rs/</link>
     <atom:link href="https://lobste.rs/top/1w.rss" rel="self"/>
     <description>Top Stories of the Past Week</description>
-    <pubDate>Sat, 21 Nov 2026 20:03:46 -0600</pubDate>
+    <pubDate>Mon, 23 Nov 2026 10:13:03 -0600</pubDate>
     <ttl>120</ttl>
-    <item>
-      <title>Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced</title>
-      <link>https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/</link>
-      <guid>https://lobste.rs/s/32rhzb</guid>
-      <author>arstechnica.com via itamarst</author>
-      <pubDate>Sat, 21 Nov 2026 20:03:46 -0600</pubDate>
-      <comments>https://lobste.rs/s/32rhzb/researcher_plants_2m_canaries_into_ai</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/32rhzb/researcher_plants_2m_canaries_into_ai"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>security</category>
-    </item>
-    <item>
-      <title>My Monitor Was Cutting My Download Speed by 75%</title>
-      <link>https://blog.tymscar.com/posts/studiodisplayethernet/</link>
-      <guid>https://lobste.rs/s/qzerls</guid>
-      <author>blog.tymscar.com via ahobson</author>
-      <pubDate>Sat, 21 Nov 2026 09:03:28 -0600</pubDate>
-      <comments>https://lobste.rs/s/qzerls/my_monitor_was_cutting_my_download_speed</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qzerls/my_monitor_was_cutting_my_download_speed"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>networking</category>
-    </item>
     <item>
       <title>Ladybird is now in alpha</title>
       <link>https://ladybird.org/posts/alpha/</link>
@@ -49,17 +29,6 @@
       <category>nix</category>
     </item>
     <item>
-      <title>Signal is Serious About Protecting Your Privacy</title>
-      <link>https://signal.org/blog/protecting-your-privacy/</link>
-      <guid>https://lobste.rs/s/vldbcn</guid>
-      <author>signal.org via sjamaan</author>
-      <pubDate>Mon, 23 Nov 2026 01:44:09 -0600</pubDate>
-      <comments>https://lobste.rs/s/vldbcn/signal_is_serious_about_protecting_your</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vldbcn/signal_is_serious_about_protecting_your"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>mobile</category>
-      <category>privacy</category>
-    </item>
-    <item>
       <title>Slow Ubuntu security response times</title>
       <link>https://www.openwall.com/lists/oss-security/2026/11/25/9</link>
       <guid>https://lobste.rs/s/wzlzlh</guid>
@@ -69,6 +38,17 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wzlzlh/slow_ubuntu_security_response_times"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>security</category>
       <category>linux</category>
+    </item>
+    <item>
+      <title>Signal is Serious About Protecting Your Privacy</title>
+      <link>https://signal.org/blog/protecting-your-privacy/</link>
+      <guid>https://lobste.rs/s/vldbcn</guid>
+      <author>signal.org via sjamaan</author>
+      <pubDate>Mon, 23 Nov 2026 01:44:09 -0600</pubDate>
+      <comments>https://lobste.rs/s/vldbcn/signal_is_serious_about_protecting_your</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vldbcn/signal_is_serious_about_protecting_your"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>mobile</category>
+      <category>privacy</category>
     </item>
     <item>
       <title>Marginalia Search, Money, C++, Rust, AI, stuff</title>
@@ -83,6 +63,16 @@
       <category>performance</category>
     </item>
     <item>
+      <title>Taking Email Back</title>
+      <link>http://www.linux-magazine.com/Online/Features/Taking-Email-Back</link>
+      <guid>https://lobste.rs/s/afxeri</guid>
+      <author>linux-magazine.com via lim</author>
+      <pubDate>Thu, 26 Nov 2026 13:51:21 -0600</pubDate>
+      <comments>https://lobste.rs/s/afxeri/taking_email_back</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/afxeri/taking_email_back"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>email</category>
+    </item>
+    <item>
       <title>Why there are still no non-WebKit browsers on iOS</title>
       <link>https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/</link>
       <guid>https://lobste.rs/s/sv2flr</guid>
@@ -92,16 +82,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/sv2flr/why_there_are_still_no_non_webkit_browsers"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>browsers</category>
       <category>ios</category>
-    </item>
-    <item>
-      <title>Taking Email Back</title>
-      <link>http://www.linux-magazine.com/Online/Features/Taking-Email-Back</link>
-      <guid>https://lobste.rs/s/afxeri</guid>
-      <author>linux-magazine.com via lim</author>
-      <pubDate>Thu, 26 Nov 2026 13:51:21 -0600</pubDate>
-      <comments>https://lobste.rs/s/afxeri/taking_email_back</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/afxeri/taking_email_back"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>email</category>
     </item>
     <item>
       <title>GitHub Actions accepts invalid YAML</title>
@@ -147,14 +127,14 @@
       <category>gleam</category>
     </item>
     <item>
-      <title>TODOs JJ Style</title>
-      <link>https://bwc9876.dev/blog/jj_todo/</link>
-      <guid>https://lobste.rs/s/qxzs4y</guid>
-      <author>bwc9876.dev via Raicuparta</author>
-      <pubDate>Sat, 21 Nov 2026 09:17:18 -0600</pubDate>
-      <comments>https://lobste.rs/s/qxzs4y/todos_jj_style</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qxzs4y/todos_jj_style"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>vcs</category>
+      <title>Hard Drive pricing has gotten bad</title>
+      <link>https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/</link>
+      <guid>https://lobste.rs/s/96gu7o</guid>
+      <author>blog.ktz.me via drmorr</author>
+      <pubDate>Fri, 27 Nov 2026 10:15:23 -0600</pubDate>
+      <comments>https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>hardware</category>
     </item>
     <item>
       <title>Gliver completes the Guix desktop</title>
@@ -166,16 +146,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wc8fla/gliver_completes_guix_desktop"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>lisp</category>
       <category>linux</category>
-    </item>
-    <item>
-      <title>port scanning for mojang</title>
-      <link>https://sipacid.com/blog/port-scanning-for-mojang/</link>
-      <guid>https://lobste.rs/s/et5q0q</guid>
-      <author>sipacid.com via lina_sh</author>
-      <pubDate>Sat, 21 Nov 2026 17:40:51 -0600</pubDate>
-      <comments>https://lobste.rs/s/et5q0q/port_scanning_for_mojang</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/et5q0q/port_scanning_for_mojang"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>rant</category>
     </item>
     <item>
       <title>Optimizing Rustc's next trait solver</title>
@@ -190,6 +160,28 @@
       <category>performance</category>
     </item>
     <item>
+      <title>Garage v2.6.0 released with web admin, v1.x EoL &amp; other news</title>
+      <link>https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/</link>
+      <guid>https://lobste.rs/s/2gfpu3</guid>
+      <author>garagehq.deuxfleurs.fr via armael</author>
+      <pubDate>Thu, 26 Nov 2026 06:40:23 -0600</pubDate>
+      <comments>https://lobste.rs/s/2gfpu3/garage_v2_6_0_released_with_web_admin_v1_x</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/2gfpu3/garage_v2_6_0_released_with_web_admin_v1_x"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>release</category>
+      <category>web</category>
+      <category>distributed</category>
+    </item>
+    <item>
+      <title>The State of Allocators in 2026 - Finally Stabilised</title>
+      <link>https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</link>
+      <guid>https://lobste.rs/s/u746hs</guid>
+      <author>cetra3.github.io via fanf</author>
+      <pubDate>Fri, 27 Nov 2026 10:09:11 -0600</pubDate>
+      <comments>https://lobste.rs/s/u746hs/state_allocators_2026_finally</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/u746hs/state_allocators_2026_finally"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>rust</category>
+    </item>
+    <item>
       <title>October in Servo: video captions and inert content</title>
       <link>https://servo.org/blog/2026/11/25/october-in-servo/</link>
       <guid>https://lobste.rs/s/tf9ldm</guid>
@@ -201,18 +193,6 @@
       <category>release</category>
       <category>web</category>
       <category>rust</category>
-    </item>
-    <item>
-      <title>Garage v2.6.0 released with web admin, v1.x EoL &amp; other news</title>
-      <link>https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/</link>
-      <guid>https://lobste.rs/s/2gfpu3</guid>
-      <author>garagehq.deuxfleurs.fr via armael</author>
-      <pubDate>Thu, 26 Nov 2026 06:40:23 -0600</pubDate>
-      <comments>https://lobste.rs/s/2gfpu3/garage_v2_6_0_released_with_web_admin_v1_x</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/2gfpu3/garage_v2_6_0_released_with_web_admin_v1_x"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>release</category>
-      <category>web</category>
-      <category>distributed</category>
     </item>
     <item>
       <title>Scott Aaronson on recent complexity theory AI achievements</title>
@@ -239,6 +219,27 @@
       <category>math</category>
     </item>
     <item>
+      <title>Objections to .php application being published on ICANN site</title>
+      <link>https://pub.roddie.digital/3n3aavxi6hc2g</link>
+      <guid>https://lobste.rs/s/d0phlt</guid>
+      <author>pub.roddie.digital via misty</author>
+      <pubDate>Fri, 27 Nov 2026 12:16:09 -0600</pubDate>
+      <comments>https://lobste.rs/s/d0phlt/objections_php_application_being</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/d0phlt/objections_php_application_being"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Company Culture = Slack Emoji ÷ sqrt(Headcount)</title>
+      <link>https://lia.mg/posts/measuring-company-culture-with-slack-emoji/</link>
+      <guid>https://lobste.rs/s/fin7at</guid>
+      <author>lia.mg via ducdetronquito</author>
+      <pubDate>Fri, 27 Nov 2026 01:35:52 -0600</pubDate>
+      <comments>https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>satire</category>
+      <category>culture</category>
+    </item>
+    <item>
       <title>Abolish Lock Poisoning</title>
       <link>https://lucumr.pocoo.org/2026/11/25/poisoning/</link>
       <guid>https://lobste.rs/s/sj2pkv</guid>
@@ -247,6 +248,21 @@
       <comments>https://lobste.rs/s/sj2pkv/abolish_lock_poisoning</comments>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/sj2pkv/abolish_lock_poisoning"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>rust</category>
+    </item>
+    <item>
+      <title>Tiny Hat: a new Linux distro dedicated to retro gamedev</title>
+      <link>https://roboticoverlords.org/tinyhat</link>
+      <guid>https://lobste.rs/s/mbm7xw</guid>
+      <author>roboticoverlords.org by xyproto</author>
+      <pubDate>Fri, 27 Nov 2026 03:11:13 -0600</pubDate>
+      <comments>https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro</comments>
+      <description>&lt;p&gt;Tiny Hat uses only around 100MB of RAM after booting, and can be booted from a &amp;gt;= 1GB memory stick. It comes with a few small games, an easy way to install and run more games and several example programs for getting into retro game development. It also uses a modern stack of libraries, with dwl / Wayland, SDL3 and GTK4.&lt;/p&gt;
+&lt;p&gt;One possible use is to buy a cheap x86 machine for younger members of a family, to &lt;del&gt;completely brain wash&lt;/del&gt; inspire them into getting into graphics programming and appreciating retro games, perhaps as a Christmas present.&lt;/p&gt;
+&lt;p&gt;At least a few people have found it fun so far, so I wanted to share it.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>linux</category>
+      <category>games</category>
+      <category>retrocomputing</category>
     </item>
     <item>
       <title>UI style guides</title>
@@ -260,25 +276,14 @@
       <category>historical</category>
     </item>
     <item>
-      <title>Falsehoods Programmers Believe About ATProto</title>
-      <link>https://reiver.link/atproto/falsehoods-programmers-believe/</link>
-      <guid>https://lobste.rs/s/bjoete</guid>
-      <author>reiver.link via jacky</author>
-      <pubDate>Sun, 22 Nov 2026 10:37:12 -0600</pubDate>
-      <comments>https://lobste.rs/s/bjoete/falsehoods_programmers_believe_about</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bjoete/falsehoods_programmers_believe_about"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>api</category>
-    </item>
-    <item>
-      <title>Sneakernet</title>
-      <link>https://sneakernet.eu/</link>
-      <guid>https://lobste.rs/s/pdecff</guid>
-      <author>sneakernet.eu via FedericoSchonborn</author>
-      <pubDate>Mon, 23 Nov 2026 10:20:21 -0600</pubDate>
-      <comments>https://lobste.rs/s/pdecff/sneakernet</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pdecff/sneakernet"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>networking</category>
-      <category>distributed</category>
+      <title>Why optimistic updates are corrosive</title>
+      <link>https://datastar-instant-intent.ndyg.cross.stream/corrosive/</link>
+      <guid>https://lobste.rs/s/amjski</guid>
+      <author>datastar-instant-intent.ndyg.cross.stream via TeddyDD</author>
+      <pubDate>Fri, 27 Nov 2026 14:01:50 -0600</pubDate>
+      <comments>https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>web</category>
     </item>
   </channel>
 </rss>
