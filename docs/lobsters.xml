@@ -5,18 +5,8 @@
     <link>https://lobste.rs/</link>
     <atom:link href="https://lobste.rs/top/1w.rss" rel="self"/>
     <description>Top Stories of the Past Week</description>
-    <pubDate>Mon, 23 Nov 2026 10:13:03 -0600</pubDate>
+    <pubDate>Tue, 24 Nov 2026 00:30:15 -0600</pubDate>
     <ttl>120</ttl>
-    <item>
-      <title>Ladybird is now in alpha</title>
-      <link>https://ladybird.org/posts/alpha/</link>
-      <guid>https://lobste.rs/s/h6webg</guid>
-      <author>ladybird.org via j11g</author>
-      <pubDate>Mon, 23 Nov 2026 10:13:03 -0600</pubDate>
-      <comments>https://lobste.rs/s/h6webg/ladybird_is_now_alpha</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/h6webg/ladybird_is_now_alpha"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>browsers</category>
-    </item>
     <item>
       <title>2035 came early</title>
       <link>https://fzakaria.com/2026/11/23/2035-came-early</link>
@@ -27,6 +17,16 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rkk6o8/2035_came_early"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>wasm</category>
       <category>nix</category>
+    </item>
+    <item>
+      <title>Ladybird is now in alpha</title>
+      <link>https://ladybird.org/posts/alpha/</link>
+      <guid>https://lobste.rs/s/h6webg</guid>
+      <author>ladybird.org via j11g</author>
+      <pubDate>Mon, 23 Nov 2026 10:13:03 -0600</pubDate>
+      <comments>https://lobste.rs/s/h6webg/ladybird_is_now_alpha</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/h6webg/ladybird_is_now_alpha"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>browsers</category>
     </item>
     <item>
       <title>Slow Ubuntu security response times</title>
@@ -84,14 +84,24 @@
       <category>ios</category>
     </item>
     <item>
-      <title>GitHub Actions accepts invalid YAML</title>
-      <link>https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/</link>
-      <guid>https://lobste.rs/s/leqwqu</guid>
-      <author>yossarian.net by yossarian</author>
-      <pubDate>Sun, 22 Nov 2026 15:49:18 -0600</pubDate>
-      <comments>https://lobste.rs/s/leqwqu/github_actions_accepts_invalid_yaml</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/leqwqu/github_actions_accepts_invalid_yaml"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>programming</category>
+      <title>Knuth: Moratorium on Bug Reports</title>
+      <link>https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</link>
+      <guid>https://lobste.rs/s/xkvuyy</guid>
+      <author>www-cs-faculty.stanford.edu via reverendpaco</author>
+      <pubDate>Sat, 28 Nov 2026 15:55:08 -0600</pubDate>
+      <comments>https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>art</category>
+    </item>
+    <item>
+      <title>Hard Drive pricing has gotten bad</title>
+      <link>https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/</link>
+      <guid>https://lobste.rs/s/96gu7o</guid>
+      <author>blog.ktz.me via drmorr</author>
+      <pubDate>Fri, 27 Nov 2026 10:15:23 -0600</pubDate>
+      <comments>https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>hardware</category>
     </item>
     <item>
       <title>I checked Clojure's core with Lean and found 17 unreported bugs</title>
@@ -127,25 +137,36 @@
       <category>gleam</category>
     </item>
     <item>
-      <title>Hard Drive pricing has gotten bad</title>
-      <link>https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/</link>
-      <guid>https://lobste.rs/s/96gu7o</guid>
-      <author>blog.ktz.me via drmorr</author>
-      <pubDate>Fri, 27 Nov 2026 10:15:23 -0600</pubDate>
-      <comments>https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>hardware</category>
+      <title>Post-quantum cryptography is breaking government censors</title>
+      <link>https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors</link>
+      <guid>https://lobste.rs/s/jjotej</guid>
+      <author>xetera.dev by xetera</author>
+      <pubDate>Sun, 29 Nov 2026 11:12:33 -0600</pubDate>
+      <comments>https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>networking</category>
+      <category>cryptography</category>
     </item>
     <item>
-      <title>Gliver completes the Guix desktop</title>
-      <link>https://dustycloud.org/blog/gliver-completes-the-guix-desktop/</link>
-      <guid>https://lobste.rs/s/wc8fla</guid>
-      <author>dustycloud.org via eBPF</author>
-      <pubDate>Sun, 22 Nov 2026 14:10:15 -0600</pubDate>
-      <comments>https://lobste.rs/s/wc8fla/gliver_completes_guix_desktop</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wc8fla/gliver_completes_guix_desktop"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>lisp</category>
-      <category>linux</category>
+      <title>Atari Homebrew Awards Cancelled</title>
+      <link>https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</link>
+      <guid>https://lobste.rs/s/3dinjq</guid>
+      <author>forums.atariage.com via sanqui</author>
+      <pubDate>Sat, 28 Nov 2026 09:50:53 -0600</pubDate>
+      <comments>https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>games</category>
+      <category>retrocomputing</category>
+    </item>
+    <item>
+      <title>The State of Allocators in 2026 - Finally Stabilised</title>
+      <link>https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</link>
+      <guid>https://lobste.rs/s/u746hs</guid>
+      <author>cetra3.github.io via fanf</author>
+      <pubDate>Fri, 27 Nov 2026 10:09:11 -0600</pubDate>
+      <comments>https://lobste.rs/s/u746hs/state_allocators_2026_finally</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/u746hs/state_allocators_2026_finally"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>rust</category>
     </item>
     <item>
       <title>Optimizing Rustc's next trait solver</title>
@@ -172,14 +193,14 @@
       <category>distributed</category>
     </item>
     <item>
-      <title>The State of Allocators in 2026 - Finally Stabilised</title>
-      <link>https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</link>
-      <guid>https://lobste.rs/s/u746hs</guid>
-      <author>cetra3.github.io via fanf</author>
-      <pubDate>Fri, 27 Nov 2026 10:09:11 -0600</pubDate>
-      <comments>https://lobste.rs/s/u746hs/state_allocators_2026_finally</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/u746hs/state_allocators_2026_finally"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>rust</category>
+      <title>Objections to .php application being published on ICANN site</title>
+      <link>https://pub.roddie.digital/3n3aavxi6hc2g</link>
+      <guid>https://lobste.rs/s/d0phlt</guid>
+      <author>pub.roddie.digital via misty</author>
+      <pubDate>Fri, 27 Nov 2026 12:16:09 -0600</pubDate>
+      <comments>https://lobste.rs/s/d0phlt/objections_php_application_being</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/d0phlt/objections_php_application_being"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>web</category>
     </item>
     <item>
       <title>October in Servo: video captions and inert content</title>
@@ -206,6 +227,17 @@
       <category>math</category>
     </item>
     <item>
+      <title>Company Culture = Slack Emoji ÷ sqrt(Headcount)</title>
+      <link>https://lia.mg/posts/measuring-company-culture-with-slack-emoji/</link>
+      <guid>https://lobste.rs/s/fin7at</guid>
+      <author>lia.mg via ducdetronquito</author>
+      <pubDate>Fri, 27 Nov 2026 01:35:52 -0600</pubDate>
+      <comments>https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>satire</category>
+      <category>culture</category>
+    </item>
+    <item>
       <title>Generalized Riemann Hypothesis proof in Lean 4, in 76k lines (down from 17M)</title>
       <link>https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/Cleaning.20up.20the.20proof/near/643702366</link>
       <guid>https://lobste.rs/s/tlwot6</guid>
@@ -219,25 +251,15 @@
       <category>math</category>
     </item>
     <item>
-      <title>Objections to .php application being published on ICANN site</title>
-      <link>https://pub.roddie.digital/3n3aavxi6hc2g</link>
-      <guid>https://lobste.rs/s/d0phlt</guid>
-      <author>pub.roddie.digital via misty</author>
-      <pubDate>Fri, 27 Nov 2026 12:16:09 -0600</pubDate>
-      <comments>https://lobste.rs/s/d0phlt/objections_php_application_being</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/d0phlt/objections_php_application_being"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Why optimistic updates are corrosive</title>
+      <link>https://datastar-instant-intent.ndyg.cross.stream/corrosive/</link>
+      <guid>https://lobste.rs/s/amjski</guid>
+      <author>datastar-instant-intent.ndyg.cross.stream via TeddyDD</author>
+      <pubDate>Fri, 27 Nov 2026 14:01:50 -0600</pubDate>
+      <comments>https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>design</category>
       <category>web</category>
-    </item>
-    <item>
-      <title>Company Culture = Slack Emoji ÷ sqrt(Headcount)</title>
-      <link>https://lia.mg/posts/measuring-company-culture-with-slack-emoji/</link>
-      <guid>https://lobste.rs/s/fin7at</guid>
-      <author>lia.mg via ducdetronquito</author>
-      <pubDate>Fri, 27 Nov 2026 01:35:52 -0600</pubDate>
-      <comments>https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>satire</category>
-      <category>culture</category>
     </item>
     <item>
       <title>Abolish Lock Poisoning</title>
@@ -263,27 +285,6 @@
       <category>linux</category>
       <category>games</category>
       <category>retrocomputing</category>
-    </item>
-    <item>
-      <title>UI style guides</title>
-      <link>https://aresluna.org/ui-style-guides/</link>
-      <guid>https://lobste.rs/s/pbfhis</guid>
-      <author>aresluna.org via lorddimwit</author>
-      <pubDate>Wed, 25 Nov 2026 18:54:10 -0600</pubDate>
-      <comments>https://lobste.rs/s/pbfhis/ui_style_guides</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pbfhis/ui_style_guides"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>graphics</category>
-      <category>historical</category>
-    </item>
-    <item>
-      <title>Why optimistic updates are corrosive</title>
-      <link>https://datastar-instant-intent.ndyg.cross.stream/corrosive/</link>
-      <guid>https://lobste.rs/s/amjski</guid>
-      <author>datastar-instant-intent.ndyg.cross.stream via TeddyDD</author>
-      <pubDate>Fri, 27 Nov 2026 14:01:50 -0600</pubDate>
-      <comments>https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>web</category>
     </item>
   </channel>
 </rss>
