@@ -83,6 +83,17 @@
       <category>email</category>
     </item>
     <item>
+      <title>Advent of Code 2026</title>
+      <link>https://adventofcode.com/2026/</link>
+      <guid>https://lobste.rs/s/ckfcg1</guid>
+      <author>adventofcode.com via makishimu</author>
+      <pubDate>Mon, 30 Nov 2026 04:16:45 -0600</pubDate>
+      <comments>https://lobste.rs/s/ckfcg1/advent_code_2026</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ckfcg1/advent_code_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>event</category>
+      <category>programming</category>
+    </item>
+    <item>
       <title>Why there are still no non-WebKit browsers on iOS</title>
       <link>https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/</link>
       <guid>https://lobste.rs/s/sv2flr</guid>
@@ -102,17 +113,6 @@
       <comments>https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad</comments>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>hardware</category>
-    </item>
-    <item>
-      <title>Advent of Code 2026</title>
-      <link>https://adventofcode.com/2026/</link>
-      <guid>https://lobste.rs/s/ckfcg1</guid>
-      <author>adventofcode.com via makishimu</author>
-      <pubDate>Mon, 30 Nov 2026 04:16:45 -0600</pubDate>
-      <comments>https://lobste.rs/s/ckfcg1/advent_code_2026</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ckfcg1/advent_code_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>event</category>
-      <category>programming</category>
     </item>
     <item>
       <title>I checked Clojure's core with Lean and found 17 unreported bugs</title>
