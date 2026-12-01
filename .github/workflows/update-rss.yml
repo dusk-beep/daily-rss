@@ -1,8 +1,9 @@
+
 name: Update RSS
 
 on:
   schedule:
-  - cron: '30 23 * * *'
+    - cron: '30 23 * * *'
   workflow_dispatch:
 
 permissions:
@@ -14,16 +15,22 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
+        with:
+          submodules: recursive
 
       - uses: actions/setup-go@v7
         with:
-          go-version: "1.26"
+          go-version: "1.27"
+
+      - name: Update Mozilla release notes
+        run: git submodule update --init --remote --recursive
 
       - name: Generate RSS feeds
         run: |
           mkdir -p docs
           go run ./cmd/lobster > docs/lobsters.xml
           go run ./cmd/hn > docs/hn.xml
+          go run ./cmd/firefox -feed android.xml > docs/firefox-android.xml
           curl https://apkvision.org/feed/ > docs/apkvision.xml
 
       - name: Fetch Ziperto feed
@@ -68,3 +75,4 @@ jobs:
       - uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: Update feed
+          file_pattern: docs/*.xml
