@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Firefox for Android</title>
+    <link>https://www.mozilla.org/en-US/firefox/android/notes/</link>
+    <description>Firefox for Android Release Notes</description>
+    <lastBuildDate>Tue, 01 Dec 2026 09:11:35 +0000</lastBuildDate>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    <language>en-US</language>
+    <generator>Go</generator>
+    <ttl>180</ttl>
+    <item>
+      <title>Firefox for Android 161.0 Release</title>
+      <description>Version 161.0, first offered to Release channel users on November 24, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/161.0/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-161.0-release</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 160.0.1 Release</title>
+      <description>Version 160.0.1, first offered to Release channel users on November 17, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/160.0.1/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-160.0.1-release</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 160.0 Release</title>
+      <description>Version 160.0, first offered to Release channel users on November 10, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/160.0/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-160.0-release</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 159.0.1 Release</title>
+      <description>Version 159.0.1, first offered to Release channel users on November 3, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/159.0.1/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-159.0.1-release</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 159.0 Release</title>
+      <description>Version 159.0, first offered to Release channel users on October 27, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/159.0/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-159.0-release</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 158.0.2 Release</title>
+      <description>Version 158.0.2, first offered to Release channel users on October 21, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/158.0.2/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-158.0.2-release</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 158.0.1 Release</title>
+      <description>Version 158.0.1, first offered to Release channel users on October 20, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/158.0.1/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-158.0.1-release</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 158.0 Release</title>
+      <description>Version 158.0, first offered to Release channel users on October 13, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/158.0/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-158.0-release</guid>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 157.0.1 Release</title>
+      <description>Version 157.0.1, first offered to Release channel users on October 6, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/157.0.1/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-157.0.1-release</guid>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 157.0 Release</title>
+      <description>Version 157.0, first offered to Release channel users on September 29, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/157.0/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-157.0-release</guid>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 156.0.1 Release</title>
+      <description>Version 156.0.1, first offered to Release channel users on September 22, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/156.0.1/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-156.0.1-release</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 156.0 Release</title>
+      <description>Version 156.0, first offered to Release channel users on September 15, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/156.0/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-156.0-release</guid>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 155.0.1 Release</title>
+      <description>Version 155.0.1, first offered to Release channel users on September 4, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/155.0.1/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-155.0.1-release</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 155.0 Release</title>
+      <description>Version 155.0, first offered to Release channel users on September 1, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/155.0/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-155.0-release</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 154.0.1 Release</title>
+      <description>Version 154.0.1, first offered to Release channel users on August 25, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/154.0.1/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-154.0.1-release</guid>
+      <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 154.0 Release</title>
+      <description>Version 154.0, first offered to Release channel users on August 18, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/154.0/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-154.0-release</guid>
+      <pubDate>Tue, 18 Aug 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 153.0.4 Release</title>
+      <description>Version 153.0.4, first offered to Release channel users on August 11, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/153.0.4/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-153.0.4-release</guid>
+      <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 153.0.3 Release</title>
+      <description>Version 153.0.3, first offered to Release channel users on August 4, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/153.0.3/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-153.0.3-release</guid>
+      <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 153.0.2 Release</title>
+      <description>Version 153.0.2, first offered to Release channel users on July 31, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/153.0.2/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-153.0.2-release</guid>
+      <pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+    <item>
+      <title>Firefox for Android 153.0.1 Release</title>
+      <description>Version 153.0.1, first offered to Release channel users on July 28, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/153.0.1/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-153.0.1-release</guid>
+      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
+  </channel>
+</rss>

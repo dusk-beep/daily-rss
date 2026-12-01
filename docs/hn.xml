@@ -5,74 +5,74 @@
     <link>https://news.ycombinator.com/</link>
     <description>Top Hacker News stories from yesterday (sorted by points)</description>
     <item>
-      <title>Why I can&#39;t sell you a €1 email inbox</title>
-      <link>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</link>
-      <description>722 points • 328 comments • by amaccuish&#xA;https://news.ycombinator.com/item?id=50690685</description>
-      <pubDate>Mon, 30 Nov 2026 04:25:00 +0000</pubDate>
-      <guid>50690685</guid>
+      <title>People report Claude sabotages any ML-related projects/tasks</title>
+      <link>https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/</link>
+      <description>1063 points • 357 comments • by nvmdbljstm&#xA;https://news.ycombinator.com/item?id=50698797</description>
+      <pubDate>Tue, 01 Dec 2026 09:11:35 +0000</pubDate>
+      <guid>50698797</guid>
     </item>
     <item>
-      <title>Google Antigravity ACP using &#34;custom-agent&#34; consumes 4x quota per token</title>
-      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
-      <description>619 points • 299 comments • by bloopernova&#xA;https://news.ycombinator.com/item?id=50686688</description>
-      <pubDate>Mon, 30 Nov 2026 04:24:00 +0000</pubDate>
-      <guid>50686688</guid>
+      <title>Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</title>
+      <link>https://github.com/QuixiAI/nvdriver</link>
+      <description>881 points • 434 comments • by rreyes1979&#xA;https://news.ycombinator.com/item?id=50698903</description>
+      <pubDate>Tue, 01 Dec 2026 09:10:35 +0000</pubDate>
+      <guid>50698903</guid>
     </item>
     <item>
-      <title>Google account banned due to Gemini usage?</title>
-      <link>https://twitter.com/complex_maths/status/2126864616538165581</link>
-      <description>565 points • 365 comments • by tarr11&#xA;https://news.ycombinator.com/item?id=50687973</description>
-      <pubDate>Mon, 30 Nov 2026 04:23:00 +0000</pubDate>
-      <guid>50687973</guid>
+      <title>Ask HN: Apple suspended my dev account 69 days ago and no human will respond</title>
+      <link>https://news.ycombinator.com/item?id=50697631</link>
+      <description>687 points • 226 comments • by spichakovda&#xA;https://news.ycombinator.com/item?id=50697631</description>
+      <pubDate>Tue, 01 Dec 2026 09:09:35 +0000</pubDate>
+      <guid>50697631</guid>
     </item>
     <item>
-      <title>Attention Kmart shoppers – music played over the store PA</title>
-      <link>https://www.attentionshoppers.net/</link>
-      <description>509 points • 153 comments • by ChrisArchitect&#xA;https://news.ycombinator.com/item?id=50684400</description>
-      <pubDate>Mon, 30 Nov 2026 04:22:00 +0000</pubDate>
-      <guid>50684400</guid>
+      <title>Initial Assessment of Anthropic&#39;s Findings on Lattice Cryptography</title>
+      <link>https://cirg.org/statements/1/</link>
+      <description>612 points • 315 comments • by nwcs&#xA;https://news.ycombinator.com/item?id=50707834</description>
+      <pubDate>Tue, 01 Dec 2026 09:08:35 +0000</pubDate>
+      <guid>50707834</guid>
     </item>
     <item>
-      <title>&#39;Enormous fear&#39;: Scientist shares arrest by ICE despite pristine paper trail</title>
-      <link>https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail</link>
-      <description>442 points • 430 comments • by Alien1Being&#xA;https://news.ycombinator.com/item?id=50686093</description>
-      <pubDate>Mon, 30 Nov 2026 04:21:00 +0000</pubDate>
-      <guid>50686093</guid>
+      <title>Cryptanalytic result from Anthropic: paper title leaked</title>
+      <link>https://twitter.com/justalexoki/status/2127397764250456277</link>
+      <description>546 points • 752 comments • by aklein&#xA;https://news.ycombinator.com/item?id=50701252</description>
+      <pubDate>Tue, 01 Dec 2026 09:07:35 +0000</pubDate>
+      <guid>50701252</guid>
     </item>
     <item>
-      <title>Banned from Google?</title>
-      <link>https://bannedfromgoogle.com/</link>
-      <description>371 points • 163 comments • by ondas&#xA;https://news.ycombinator.com/item?id=50693315</description>
-      <pubDate>Mon, 30 Nov 2026 04:20:00 +0000</pubDate>
-      <guid>50693315</guid>
+      <title>I built an LLM where Gemini 4 wrote the initial weights as code</title>
+      <link>https://weights-as-code.pages.dev/</link>
+      <description>510 points • 172 comments • by umjunsik132&#xA;https://news.ycombinator.com/item?id=50699217</description>
+      <pubDate>Tue, 01 Dec 2026 09:06:35 +0000</pubDate>
+      <guid>50699217</guid>
     </item>
     <item>
-      <title>Your family should have a shared two-factor authentication code</title>
-      <link>https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/</link>
-      <description>364 points • 124 comments • by robin_reala&#xA;https://news.ycombinator.com/item?id=50687538</description>
-      <pubDate>Mon, 30 Nov 2026 04:19:00 +0000</pubDate>
-      <guid>50687538</guid>
+      <title>Philip Emanuel Weidmann has died</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/</link>
+      <description>498 points • 221 comments • by theanonymousone&#xA;https://news.ycombinator.com/item?id=50704546</description>
+      <pubDate>Tue, 01 Dec 2026 09:05:35 +0000</pubDate>
+      <guid>50704546</guid>
     </item>
     <item>
-      <title>If you want failover to work well, use it often</title>
-      <link>https://bencane.com/posts/2026-11-25-failover-often/</link>
-      <description>334 points • 85 comments • by madflojo&#xA;https://news.ycombinator.com/item?id=50689816</description>
-      <pubDate>Mon, 30 Nov 2026 04:18:00 +0000</pubDate>
-      <guid>50689816</guid>
+      <title>We Must Pace the Frontier, Part 2</title>
+      <link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
+      <description>494 points • 977 comments • by denysvitali&#xA;https://news.ycombinator.com/item?id=50699609</description>
+      <pubDate>Tue, 01 Dec 2026 09:04:35 +0000</pubDate>
+      <guid>50699609</guid>
     </item>
     <item>
-      <title>Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege</title>
-      <link>https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/</link>
-      <description>319 points • 86 comments • by DeepLogin&#xA;https://news.ycombinator.com/item?id=50689389</description>
-      <pubDate>Mon, 30 Nov 2026 04:17:00 +0000</pubDate>
-      <guid>50689389</guid>
+      <title>Sudoku&#39;s Hidden Rule</title>
+      <link>https://cyrusjavan.com/posts/solving-with-uniqueness/</link>
+      <description>470 points • 212 comments • by multifasciatus&#xA;https://news.ycombinator.com/item?id=50695539</description>
+      <pubDate>Tue, 01 Dec 2026 09:03:35 +0000</pubDate>
+      <guid>50695539</guid>
     </item>
     <item>
-      <title>Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
-      <link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
-      <description>311 points • 270 comments • by bifftastic&#xA;https://news.ycombinator.com/item?id=50691466</description>
-      <pubDate>Mon, 30 Nov 2026 04:16:00 +0000</pubDate>
-      <guid>50691466</guid>
+      <title>Roc version 0.1.0, eight years in the making</title>
+      <link>https://rtfeldman.com/roc-0.1.0</link>
+      <description>466 points • 129 comments • by DrDeadCrash&#xA;https://news.ycombinator.com/item?id=50698834</description>
+      <pubDate>Tue, 01 Dec 2026 09:02:35 +0000</pubDate>
+      <guid>50698834</guid>
     </item>
   </channel>
 </rss>
