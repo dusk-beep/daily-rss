@@ -18,17 +18,6 @@
       <category>release</category>
     </item>
     <item>
-      <title>Post-quantum cryptography is breaking government censors</title>
-      <link>https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors</link>
-      <guid>https://lobste.rs/s/jjotej</guid>
-      <author>xetera.dev by xetera</author>
-      <pubDate>Sun, 29 Nov 2026 11:12:33 -0600</pubDate>
-      <comments>https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>networking</category>
-      <category>cryptography</category>
-    </item>
-    <item>
       <title>Why I can't sell you a €1 email inbox</title>
       <link>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</link>
       <guid>https://lobste.rs/s/foohpo</guid>
@@ -38,6 +27,27 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>law</category>
       <category>email</category>
+    </item>
+    <item>
+      <title>The Big List of Slop</title>
+      <link>https://ohadravid.github.io/posts/2026-11-list-of-slop/</link>
+      <guid>https://lobste.rs/s/5kmyma</guid>
+      <author>ohadravid.github.io by ohrv</author>
+      <pubDate>Tue, 01 Dec 2026 09:42:22 -0600</pubDate>
+      <comments>https://lobste.rs/s/5kmyma/big_list_slop</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/5kmyma/big_list_slop"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>practices</category>
+    </item>
+    <item>
+      <title>Post-quantum cryptography is breaking government censors</title>
+      <link>https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors</link>
+      <guid>https://lobste.rs/s/jjotej</guid>
+      <author>xetera.dev by xetera</author>
+      <pubDate>Sun, 29 Nov 2026 11:12:33 -0600</pubDate>
+      <comments>https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>networking</category>
+      <category>cryptography</category>
     </item>
     <item>
       <title>Slow Ubuntu security response times</title>
@@ -51,16 +61,15 @@
       <category>linux</category>
     </item>
     <item>
-      <title>Marginalia Search, Money, C++, Rust, AI, stuff</title>
-      <link>https://www.marginalia.nu/log/a_141_marginalia_update/</link>
-      <guid>https://lobste.rs/s/srb0dp</guid>
-      <author>marginalia.nu via brn</author>
-      <pubDate>Wed, 25 Nov 2026 00:20:29 -0600</pubDate>
-      <comments>https://lobste.rs/s/srb0dp/marginalia_search_money_c_rust_ai_stuff</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/srb0dp/marginalia_search_money_c_rust_ai_stuff"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>java</category>
-      <category>c++</category>
-      <category>performance</category>
+      <title>Advent of Code 2026</title>
+      <link>https://adventofcode.com/2026/</link>
+      <guid>https://lobste.rs/s/ckfcg1</guid>
+      <author>adventofcode.com via makishimu</author>
+      <pubDate>Mon, 30 Nov 2026 04:16:45 -0600</pubDate>
+      <comments>https://lobste.rs/s/ckfcg1/advent_code_2026</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ckfcg1/advent_code_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>event</category>
+      <category>programming</category>
     </item>
     <item>
       <title>Knuth: Moratorium on Bug Reports</title>
@@ -83,28 +92,6 @@
       <category>email</category>
     </item>
     <item>
-      <title>Advent of Code 2026</title>
-      <link>https://adventofcode.com/2026/</link>
-      <guid>https://lobste.rs/s/ckfcg1</guid>
-      <author>adventofcode.com via makishimu</author>
-      <pubDate>Mon, 30 Nov 2026 04:16:45 -0600</pubDate>
-      <comments>https://lobste.rs/s/ckfcg1/advent_code_2026</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ckfcg1/advent_code_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>event</category>
-      <category>programming</category>
-    </item>
-    <item>
-      <title>Why there are still no non-WebKit browsers on iOS</title>
-      <link>https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/</link>
-      <guid>https://lobste.rs/s/sv2flr</guid>
-      <author>blog.mozilla.org via riQ</author>
-      <pubDate>Tue, 24 Nov 2026 16:28:27 -0600</pubDate>
-      <comments>https://lobste.rs/s/sv2flr/why_there_are_still_no_non_webkit_browsers</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/sv2flr/why_there_are_still_no_non_webkit_browsers"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>browsers</category>
-      <category>ios</category>
-    </item>
-    <item>
       <title>Hard Drive pricing has gotten bad</title>
       <link>https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/</link>
       <guid>https://lobste.rs/s/96gu7o</guid>
@@ -115,37 +102,15 @@
       <category>hardware</category>
     </item>
     <item>
-      <title>I checked Clojure's core with Lean and found 17 unreported bugs</title>
-      <link>https://s.conao3.com/blog/2026/e4f733</link>
-      <guid>https://lobste.rs/s/yyktrz</guid>
-      <author>s.conao3.com via nathell</author>
-      <pubDate>Tue, 24 Nov 2026 09:22:24 -0600</pubDate>
-      <comments>https://lobste.rs/s/yyktrz/i_checked_clojure_s_core_with_lean_found_17</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yyktrz/i_checked_clojure_s_core_with_lean_found_17"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>clojure</category>
-    </item>
-    <item>
-      <title>Pokemon Childhood Version: A romhack where Mew is under the truck</title>
-      <link>https://wheybags.com/blog/pokemon_childhood_version.html</link>
-      <guid>https://lobste.rs/s/em9zdb</guid>
-      <author>wheybags.com by wheybags</author>
-      <pubDate>Tue, 24 Nov 2026 17:14:50 -0600</pubDate>
-      <comments>https://lobste.rs/s/em9zdb/pokemon_childhood_version_romhack_where</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/em9zdb/pokemon_childhood_version_romhack_where"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>assembly</category>
-      <category>games</category>
-    </item>
-    <item>
-      <title>Security incident on Hex.pm</title>
-      <link>https://hex.pm/blog/security-incident-on-hexpm</link>
-      <guid>https://lobste.rs/s/rfcgkx</guid>
-      <author>hex.pm via munksgaard</author>
-      <pubDate>Tue, 24 Nov 2026 08:52:19 -0600</pubDate>
-      <comments>https://lobste.rs/s/rfcgkx/security_incident_on_hex_pm</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rfcgkx/security_incident_on_hex_pm"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>erlang</category>
-      <category>elixir</category>
-      <category>gleam</category>
+      <title>A Better UTF-8 Automaton</title>
+      <link>https://orlp.net/blog/utf8-dfa/</link>
+      <guid>https://lobste.rs/s/mcodii</guid>
+      <author>orlp.net via eatonphil</author>
+      <pubDate>Mon, 30 Nov 2026 10:55:17 -0600</pubDate>
+      <comments>https://lobste.rs/s/mcodii/better_utf_8_automaton</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mcodii/better_utf_8_automaton"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>c</category>
+      <category>performance</category>
     </item>
     <item>
       <title>Atari Homebrew Awards Cancelled</title>
@@ -169,6 +134,16 @@
       <category>historical</category>
     </item>
     <item>
+      <title>“…and the proof is checked in Lean”</title>
+      <link>https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/</link>
+      <guid>https://lobste.rs/s/bmrool</guid>
+      <author>xenaproject.wordpress.com via freddyb</author>
+      <pubDate>Tue, 01 Dec 2026 06:26:10 -0600</pubDate>
+      <comments>https://lobste.rs/s/bmrool/proof_is_checked_lean</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bmrool/proof_is_checked_lean"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>formalmethods</category>
+    </item>
+    <item>
       <title>The State of Allocators in 2026 - Finally Stabilised</title>
       <link>https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</link>
       <guid>https://lobste.rs/s/u746hs</guid>
@@ -179,18 +154,6 @@
       <category>rust</category>
     </item>
     <item>
-      <title>Optimizing Rustc's next trait solver</title>
-      <link>https://donsz.nl/blog/optimizing-rustcs-next-trait-solver</link>
-      <guid>https://lobste.rs/s/lyyksp</guid>
-      <author>donsz.nl by jana</author>
-      <pubDate>Wed, 25 Nov 2026 07:09:22 -0600</pubDate>
-      <comments>https://lobste.rs/s/lyyksp/optimizing_rustc_s_next_trait_solver</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/lyyksp/optimizing_rustc_s_next_trait_solver"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>rust</category>
-      <category>compilers</category>
-      <category>performance</category>
-    </item>
-    <item>
       <title>Objections to .php application being published on ICANN site</title>
       <link>https://pub.roddie.digital/3n3aavxi6hc2g</link>
       <guid>https://lobste.rs/s/d0phlt</guid>
@@ -199,6 +162,28 @@
       <comments>https://lobste.rs/s/d0phlt/objections_php_application_being</comments>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/d0phlt/objections_php_application_being"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>web</category>
+    </item>
+    <item>
+      <title>age and post-quantum cryptography</title>
+      <link>https://age-encryption.org/pq-warning</link>
+      <guid>https://lobste.rs/s/r3jksp</guid>
+      <author>age-encryption.org via asymmetric</author>
+      <pubDate>Tue, 01 Dec 2026 08:56:05 -0600</pubDate>
+      <comments>https://lobste.rs/s/r3jksp/age_post_quantum_cryptography</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/r3jksp/age_post_quantum_cryptography"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>security</category>
+      <category>cryptography</category>
+    </item>
+    <item>
+      <title>Take care redacting WebP images</title>
+      <link>https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html</link>
+      <guid>https://lobste.rs/s/pyhph5</guid>
+      <author>octet-stream.net by thombles</author>
+      <pubDate>Wed, 02 Dec 2026 01:16:08 -0600</pubDate>
+      <comments>https://lobste.rs/s/pyhph5/take_care_redacting_webp_images</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pyhph5/take_care_redacting_webp_images"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>privacy</category>
+      <category>graphics</category>
     </item>
     <item>
       <title>Garage v2.6.0 released with web admin, v1.x EoL &amp; other news</title>
@@ -224,28 +209,15 @@
       <category>culture</category>
     </item>
     <item>
-      <title>October in Servo: video captions and inert content</title>
-      <link>https://servo.org/blog/2026/11/25/october-in-servo/</link>
-      <guid>https://lobste.rs/s/tf9ldm</guid>
-      <author>servo.org via gnafuthegreat</author>
-      <pubDate>Wed, 25 Nov 2026 08:31:31 -0600</pubDate>
-      <comments>https://lobste.rs/s/tf9ldm/october_servo_video_captions_inert</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tf9ldm/october_servo_video_captions_inert"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>browsers</category>
+      <title>ty 1.0: an extremely fast Python type checker and language server</title>
+      <link>https://astral.sh/blog/ty-1.0</link>
+      <guid>https://lobste.rs/s/iwhqyc</guid>
+      <author>astral.sh via bezdomni</author>
+      <pubDate>Tue, 01 Dec 2026 11:11:20 -0600</pubDate>
+      <comments>https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>python</category>
       <category>release</category>
-      <category>web</category>
-      <category>rust</category>
-    </item>
-    <item>
-      <title>Scott Aaronson on recent complexity theory AI achievements</title>
-      <link>https://scottaaronson.blog/?p=10379</link>
-      <guid>https://lobste.rs/s/ilit8q</guid>
-      <author>scottaaronson.blog via gignico</author>
-      <pubDate>Wed, 25 Nov 2026 15:52:52 -0600</pubDate>
-      <comments>https://lobste.rs/s/ilit8q/scott_aaronson_on_recent_complexity</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ilit8q/scott_aaronson_on_recent_complexity"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>compsci</category>
-      <category>math</category>
     </item>
     <item>
       <title>Why optimistic updates are corrosive</title>
@@ -257,6 +229,28 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>design</category>
       <category>web</category>
+    </item>
+    <item>
+      <title>Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free</title>
+      <link>https://www.cs.cmu.edu/learn/index</link>
+      <guid>https://lobste.rs/s/nahfmq</guid>
+      <author>cs.cmu.edu via asteroid</author>
+      <pubDate>Mon, 30 Nov 2026 10:40:55 -0600</pubDate>
+      <comments>https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>compsci</category>
+      <category>education</category>
+    </item>
+    <item>
+      <title>Scott Aaronson on recent complexity theory AI achievements</title>
+      <link>https://scottaaronson.blog/?p=10379</link>
+      <guid>https://lobste.rs/s/ilit8q</guid>
+      <author>scottaaronson.blog via gignico</author>
+      <pubDate>Wed, 25 Nov 2026 15:52:52 -0600</pubDate>
+      <comments>https://lobste.rs/s/ilit8q/scott_aaronson_on_recent_complexity</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ilit8q/scott_aaronson_on_recent_complexity"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>compsci</category>
+      <category>math</category>
     </item>
     <item>
       <title>Generalized Riemann Hypothesis proof in Lean 4, in 76k lines (down from 17M)</title>

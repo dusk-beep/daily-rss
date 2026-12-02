@@ -4,11 +4,19 @@
     <title>Firefox for Android</title>
     <link>https://www.mozilla.org/en-US/firefox/android/notes/</link>
     <description>Firefox for Android Release Notes</description>
-    <lastBuildDate>Tue, 01 Dec 2026 11:59:52 +0000</lastBuildDate>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:05:45 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <language>en-US</language>
     <generator>Go</generator>
     <ttl>180</ttl>
+    <item>
+      <title>Firefox for Android 161.0.1 Release</title>
+      <description>Version 161.0.1, first offered to Release channel users on December 2, 2026</description>
+      <link>https://www.mozilla.org/en-US/firefox/android/161.0.1/releasenotes/</link>
+      <guid isPermaLink="false">firefox-for-android-161.0.1-release</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
+    </item>
     <item>
       <title>Firefox for Android 161.0 Release</title>
       <description>Version 161.0, first offered to Release channel users on November 24, 2026</description>
@@ -159,14 +167,6 @@
       <link>https://www.mozilla.org/en-US/firefox/android/153.0.2/releasenotes/</link>
       <guid isPermaLink="false">firefox-for-android-153.0.2-release</guid>
       <pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
-      <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
-    </item>
-    <item>
-      <title>Firefox for Android 153.0.1 Release</title>
-      <description>Version 153.0.1, first offered to Release channel users on July 28, 2026</description>
-      <link>https://www.mozilla.org/en-US/firefox/android/153.0.1/releasenotes/</link>
-      <guid isPermaLink="false">firefox-for-android-153.0.1-release</guid>
-      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
       <media:thumbnail url="https://dusk-beep.github.io/firefox-release-notes-feed/thumbnails/firefox-android.png" width="960" height="540"></media:thumbnail>
     </item>
   </channel>
