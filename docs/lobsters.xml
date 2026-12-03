@@ -39,6 +39,17 @@
       <category>email</category>
     </item>
     <item>
+      <title>NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
+      <guid>https://lobste.rs/s/ysw16u</guid>
+      <author>nsa.gov via boramalper</author>
+      <pubDate>Wed, 02 Dec 2026 10:29:47 -0600</pubDate>
+      <comments>https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>security</category>
+      <category>cryptography</category>
+    </item>
+    <item>
       <title>Post-quantum cryptography is breaking government censors</title>
       <link>https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors</link>
       <guid>https://lobste.rs/s/jjotej</guid>
@@ -50,17 +61,6 @@
       <category>cryptography</category>
     </item>
     <item>
-      <title>Slow Ubuntu security response times</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/11/25/9</link>
-      <guid>https://lobste.rs/s/wzlzlh</guid>
-      <author>openwall.com by hanno</author>
-      <pubDate>Wed, 25 Nov 2026 14:10:24 -0600</pubDate>
-      <comments>https://lobste.rs/s/wzlzlh/slow_ubuntu_security_response_times</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wzlzlh/slow_ubuntu_security_response_times"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>security</category>
-      <category>linux</category>
-    </item>
-    <item>
       <title>Advent of Code 2026</title>
       <link>https://adventofcode.com/2026/</link>
       <guid>https://lobste.rs/s/ckfcg1</guid>
@@ -70,6 +70,17 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ckfcg1/advent_code_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>event</category>
       <category>programming</category>
+    </item>
+    <item>
+      <title>Take care redacting WebP images</title>
+      <link>https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html</link>
+      <guid>https://lobste.rs/s/pyhph5</guid>
+      <author>octet-stream.net by thombles</author>
+      <pubDate>Wed, 02 Dec 2026 01:16:08 -0600</pubDate>
+      <comments>https://lobste.rs/s/pyhph5/take_care_redacting_webp_images</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pyhph5/take_care_redacting_webp_images"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>privacy</category>
+      <category>graphics</category>
     </item>
     <item>
       <title>Knuth: Moratorium on Bug Reports</title>
@@ -113,17 +124,6 @@
       <category>performance</category>
     </item>
     <item>
-      <title>Atari Homebrew Awards Cancelled</title>
-      <link>https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</link>
-      <guid>https://lobste.rs/s/3dinjq</guid>
-      <author>forums.atariage.com via sanqui</author>
-      <pubDate>Sat, 28 Nov 2026 09:50:53 -0600</pubDate>
-      <comments>https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>games</category>
-      <category>retrocomputing</category>
-    </item>
-    <item>
       <title>“This message has been on the screen for almost two hours now.”</title>
       <link>https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/</link>
       <guid>https://lobste.rs/s/thxyni</guid>
@@ -134,17 +134,6 @@
       <category>historical</category>
     </item>
     <item>
-      <title>Take care redacting WebP images</title>
-      <link>https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html</link>
-      <guid>https://lobste.rs/s/pyhph5</guid>
-      <author>octet-stream.net by thombles</author>
-      <pubDate>Wed, 02 Dec 2026 01:16:08 -0600</pubDate>
-      <comments>https://lobste.rs/s/pyhph5/take_care_redacting_webp_images</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pyhph5/take_care_redacting_webp_images"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>privacy</category>
-      <category>graphics</category>
-    </item>
-    <item>
       <title>“…and the proof is checked in Lean”</title>
       <link>https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/</link>
       <guid>https://lobste.rs/s/bmrool</guid>
@@ -153,6 +142,17 @@
       <comments>https://lobste.rs/s/bmrool/proof_is_checked_lean</comments>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bmrool/proof_is_checked_lean"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>formalmethods</category>
+    </item>
+    <item>
+      <title>Atari Homebrew Awards Cancelled</title>
+      <link>https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</link>
+      <guid>https://lobste.rs/s/3dinjq</guid>
+      <author>forums.atariage.com via sanqui</author>
+      <pubDate>Sat, 28 Nov 2026 09:50:53 -0600</pubDate>
+      <comments>https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>games</category>
+      <category>retrocomputing</category>
     </item>
     <item>
       <title>The State of Allocators in 2026 - Finally Stabilised</title>
@@ -176,28 +176,6 @@
       <category>cryptography</category>
     </item>
     <item>
-      <title>Objections to .php application being published on ICANN site</title>
-      <link>https://pub.roddie.digital/3n3aavxi6hc2g</link>
-      <guid>https://lobste.rs/s/d0phlt</guid>
-      <author>pub.roddie.digital via misty</author>
-      <pubDate>Fri, 27 Nov 2026 12:16:09 -0600</pubDate>
-      <comments>https://lobste.rs/s/d0phlt/objections_php_application_being</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/d0phlt/objections_php_application_being"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>web</category>
-    </item>
-    <item>
-      <title>Garage v2.6.0 released with web admin, v1.x EoL &amp; other news</title>
-      <link>https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/</link>
-      <guid>https://lobste.rs/s/2gfpu3</guid>
-      <author>garagehq.deuxfleurs.fr via armael</author>
-      <pubDate>Thu, 26 Nov 2026 06:40:23 -0600</pubDate>
-      <comments>https://lobste.rs/s/2gfpu3/garage_v2_6_0_released_with_web_admin_v1_x</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/2gfpu3/garage_v2_6_0_released_with_web_admin_v1_x"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>release</category>
-      <category>web</category>
-      <category>distributed</category>
-    </item>
-    <item>
       <title>ty 1.0: an extremely fast Python type checker and language server</title>
       <link>https://astral.sh/blog/ty-1.0</link>
       <guid>https://lobste.rs/s/iwhqyc</guid>
@@ -209,6 +187,16 @@
       <category>release</category>
     </item>
     <item>
+      <title>Objections to .php application being published on ICANN site</title>
+      <link>https://pub.roddie.digital/3n3aavxi6hc2g</link>
+      <guid>https://lobste.rs/s/d0phlt</guid>
+      <author>pub.roddie.digital via misty</author>
+      <pubDate>Fri, 27 Nov 2026 12:16:09 -0600</pubDate>
+      <comments>https://lobste.rs/s/d0phlt/objections_php_application_being</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/d0phlt/objections_php_application_being"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>web</category>
+    </item>
+    <item>
       <title>Company Culture = Slack Emoji ÷ sqrt(Headcount)</title>
       <link>https://lia.mg/posts/measuring-company-culture-with-slack-emoji/</link>
       <guid>https://lobste.rs/s/fin7at</guid>
@@ -218,6 +206,17 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>satire</category>
       <category>culture</category>
+    </item>
+    <item>
+      <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
+      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
+      <guid>https://lobste.rs/s/mvjmqo</guid>
+      <author>lists.zx2c4.com via giffengrabber</author>
+      <pubDate>Wed, 02 Dec 2026 16:25:01 -0600</pubDate>
+      <comments>https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>security</category>
+      <category>cryptography</category>
     </item>
     <item>
       <title>Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free</title>
@@ -242,39 +241,39 @@
       <category>web</category>
     </item>
     <item>
-      <title>Scott Aaronson on recent complexity theory AI achievements</title>
-      <link>https://scottaaronson.blog/?p=10379</link>
-      <guid>https://lobste.rs/s/ilit8q</guid>
-      <author>scottaaronson.blog via gignico</author>
-      <pubDate>Wed, 25 Nov 2026 15:52:52 -0600</pubDate>
-      <comments>https://lobste.rs/s/ilit8q/scott_aaronson_on_recent_complexity</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ilit8q/scott_aaronson_on_recent_complexity"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>compsci</category>
-      <category>math</category>
+      <title>BugStage - Git web server and discussions board for single-maintainers</title>
+      <link>https://bugstage.dev</link>
+      <guid>https://lobste.rs/s/eri4yk</guid>
+      <author>bugstage.dev via telemachus</author>
+      <pubDate>Sat, 28 Nov 2026 21:00:00 -0600</pubDate>
+      <comments>https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>vcs</category>
     </item>
     <item>
-      <title>Generalized Riemann Hypothesis proof in Lean 4, in 76k lines (down from 17M)</title>
-      <link>https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/Cleaning.20up.20the.20proof/near/643702366</link>
-      <guid>https://lobste.rs/s/tlwot6</guid>
-      <author>leanprover.zulipchat.com via mikedanese</author>
-      <pubDate>Wed, 25 Nov 2026 16:26:56 -0600</pubDate>
-      <comments>https://lobste.rs/s/tlwot6/generalized_riemann_hypothesis_proof</comments>
-      <description>&lt;p&gt;This is a shortened version of Alpöge's Lean proof of RH and GRH for Dirichlet L-functions (&lt;a href="https://alpo.ge/remark.pdf" rel="ugc"&gt;https://alpo.ge/remark.pdf&lt;/a&gt;), which was about 17 million lines.&lt;/p&gt;
-&lt;p&gt;There are two editions proving the same five theorems: a readable one at about 300,000 lines (start at grh/GUIDE.md) and a compact one at about 76,000.&lt;/p&gt;
-&lt;p&gt;Github repo: &lt;a href="https://github.com/lsernau/grh-lean" rel="ugc"&gt;https://github.com/lsernau/grh-lean&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://lobste.rs/s/tlwot6/generalized_riemann_hypothesis_proof"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>math</category>
+      <title>Now It Can Be Told</title>
+      <link>https://scottaaronson.blog/?p=10405</link>
+      <guid>https://lobste.rs/s/jm6vtf</guid>
+      <author>scottaaronson.blog via aphaelion</author>
+      <pubDate>Mon, 30 Nov 2026 14:51:01 -0600</pubDate>
+      <comments>https://lobste.rs/s/jm6vtf/now_it_can_be_told</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jm6vtf/now_it_can_be_told"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>cryptography</category>
     </item>
     <item>
-      <title>UI style guides</title>
-      <link>https://aresluna.org/ui-style-guides/</link>
-      <guid>https://lobste.rs/s/pbfhis</guid>
-      <author>aresluna.org via lorddimwit</author>
-      <pubDate>Wed, 25 Nov 2026 18:54:10 -0600</pubDate>
-      <comments>https://lobste.rs/s/pbfhis/ui_style_guides</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pbfhis/ui_style_guides"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>graphics</category>
-      <category>historical</category>
+      <title>Tiny Hat: a new Linux distro dedicated to retro gamedev</title>
+      <link>https://roboticoverlords.org/tinyhat</link>
+      <guid>https://lobste.rs/s/mbm7xw</guid>
+      <author>roboticoverlords.org by xyproto</author>
+      <pubDate>Fri, 27 Nov 2026 03:11:13 -0600</pubDate>
+      <comments>https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro</comments>
+      <description>&lt;p&gt;Tiny Hat uses only around 100MB of RAM after booting, and can be booted from a &amp;gt;= 1GB memory stick. It comes with a few small games, an easy way to install and run more games and several example programs for getting into retro game development. It also uses a modern stack of libraries, with dwl / Wayland, SDL3 and GTK4.&lt;/p&gt;
+&lt;p&gt;One possible use is to buy a cheap x86 machine for younger members of a family, to &lt;del&gt;completely brain wash&lt;/del&gt; inspire them into getting into graphics programming and appreciating retro games, perhaps as a Christmas present.&lt;/p&gt;
+&lt;p&gt;At least a few people have found it fun so far, so I wanted to share it.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>linux</category>
+      <category>games</category>
+      <category>retrocomputing</category>
     </item>
   </channel>
 </rss>
