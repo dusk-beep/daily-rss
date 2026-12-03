@@ -28,17 +28,6 @@
       <category>practices</category>
     </item>
     <item>
-      <title>Why I can't sell you a €1 email inbox</title>
-      <link>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</link>
-      <guid>https://lobste.rs/s/foohpo</guid>
-      <author>jannis.io via ahobson</author>
-      <pubDate>Sun, 29 Nov 2026 14:18:12 -0600</pubDate>
-      <comments>https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>law</category>
-      <category>email</category>
-    </item>
-    <item>
       <title>NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security</title>
       <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
       <guid>https://lobste.rs/s/ysw16u</guid>
@@ -48,6 +37,17 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>security</category>
       <category>cryptography</category>
+    </item>
+    <item>
+      <title>Why I can't sell you a €1 email inbox</title>
+      <link>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</link>
+      <guid>https://lobste.rs/s/foohpo</guid>
+      <author>jannis.io via ahobson</author>
+      <pubDate>Sun, 29 Nov 2026 14:18:12 -0600</pubDate>
+      <comments>https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>law</category>
+      <category>email</category>
     </item>
     <item>
       <title>Post-quantum cryptography is breaking government censors</title>
@@ -61,17 +61,6 @@
       <category>cryptography</category>
     </item>
     <item>
-      <title>Advent of Code 2026</title>
-      <link>https://adventofcode.com/2026/</link>
-      <guid>https://lobste.rs/s/ckfcg1</guid>
-      <author>adventofcode.com via makishimu</author>
-      <pubDate>Mon, 30 Nov 2026 04:16:45 -0600</pubDate>
-      <comments>https://lobste.rs/s/ckfcg1/advent_code_2026</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ckfcg1/advent_code_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>event</category>
-      <category>programming</category>
-    </item>
-    <item>
       <title>Take care redacting WebP images</title>
       <link>https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html</link>
       <guid>https://lobste.rs/s/pyhph5</guid>
@@ -83,6 +72,17 @@
       <category>graphics</category>
     </item>
     <item>
+      <title>Advent of Code 2026</title>
+      <link>https://adventofcode.com/2026/</link>
+      <guid>https://lobste.rs/s/ckfcg1</guid>
+      <author>adventofcode.com via makishimu</author>
+      <pubDate>Mon, 30 Nov 2026 04:16:45 -0600</pubDate>
+      <comments>https://lobste.rs/s/ckfcg1/advent_code_2026</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ckfcg1/advent_code_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>event</category>
+      <category>programming</category>
+    </item>
+    <item>
       <title>Knuth: Moratorium on Bug Reports</title>
       <link>https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</link>
       <guid>https://lobste.rs/s/xkvuyy</guid>
@@ -91,16 +91,6 @@
       <comments>https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports</comments>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>art</category>
-    </item>
-    <item>
-      <title>Taking Email Back</title>
-      <link>http://www.linux-magazine.com/Online/Features/Taking-Email-Back</link>
-      <guid>https://lobste.rs/s/afxeri</guid>
-      <author>linux-magazine.com via lim</author>
-      <pubDate>Thu, 26 Nov 2026 13:51:21 -0600</pubDate>
-      <comments>https://lobste.rs/s/afxeri/taking_email_back</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/afxeri/taking_email_back"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>email</category>
     </item>
     <item>
       <title>Hard Drive pricing has gotten bad</title>
@@ -122,6 +112,17 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mcodii/better_utf_8_automaton"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>c</category>
       <category>performance</category>
+    </item>
+    <item>
+      <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
+      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
+      <guid>https://lobste.rs/s/mvjmqo</guid>
+      <author>lists.zx2c4.com via giffengrabber</author>
+      <pubDate>Wed, 02 Dec 2026 16:25:01 -0600</pubDate>
+      <comments>https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>security</category>
+      <category>cryptography</category>
     </item>
     <item>
       <title>“This message has been on the screen for almost two hours now.”</title>
@@ -155,6 +156,17 @@
       <category>retrocomputing</category>
     </item>
     <item>
+      <title>ty 1.0: an extremely fast Python type checker and language server</title>
+      <link>https://astral.sh/blog/ty-1.0</link>
+      <guid>https://lobste.rs/s/iwhqyc</guid>
+      <author>astral.sh via bezdomni</author>
+      <pubDate>Tue, 01 Dec 2026 11:11:20 -0600</pubDate>
+      <comments>https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>python</category>
+      <category>release</category>
+    </item>
+    <item>
       <title>The State of Allocators in 2026 - Finally Stabilised</title>
       <link>https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</link>
       <guid>https://lobste.rs/s/u746hs</guid>
@@ -176,15 +188,15 @@
       <category>cryptography</category>
     </item>
     <item>
-      <title>ty 1.0: an extremely fast Python type checker and language server</title>
-      <link>https://astral.sh/blog/ty-1.0</link>
-      <guid>https://lobste.rs/s/iwhqyc</guid>
-      <author>astral.sh via bezdomni</author>
-      <pubDate>Tue, 01 Dec 2026 11:11:20 -0600</pubDate>
-      <comments>https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>python</category>
+      <title>NixOS 26.11 released</title>
+      <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
+      <guid>https://lobste.rs/s/pqbxd3</guid>
+      <author>nixos.org via hugoarnal</author>
+      <pubDate>Thu, 03 Dec 2026 04:40:52 -0600</pubDate>
+      <comments>https://lobste.rs/s/pqbxd3/nixos_26_11_released</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pqbxd3/nixos_26_11_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>release</category>
+      <category>nix</category>
     </item>
     <item>
       <title>Objections to .php application being published on ICANN site</title>
@@ -206,17 +218,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>satire</category>
       <category>culture</category>
-    </item>
-    <item>
-      <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
-      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
-      <guid>https://lobste.rs/s/mvjmqo</guid>
-      <author>lists.zx2c4.com via giffengrabber</author>
-      <pubDate>Wed, 02 Dec 2026 16:25:01 -0600</pubDate>
-      <comments>https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>security</category>
-      <category>cryptography</category>
     </item>
     <item>
       <title>Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free</title>
