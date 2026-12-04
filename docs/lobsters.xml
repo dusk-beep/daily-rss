@@ -103,6 +103,17 @@
       <category>hardware</category>
     </item>
     <item>
+      <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
+      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
+      <guid>https://lobste.rs/s/mvjmqo</guid>
+      <author>lists.zx2c4.com via giffengrabber</author>
+      <pubDate>Wed, 02 Dec 2026 16:25:01 -0600</pubDate>
+      <comments>https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>security</category>
+      <category>cryptography</category>
+    </item>
+    <item>
       <title>A Better UTF-8 Automaton</title>
       <link>https://orlp.net/blog/utf8-dfa/</link>
       <guid>https://lobste.rs/s/mcodii</guid>
@@ -114,15 +125,15 @@
       <category>performance</category>
     </item>
     <item>
-      <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
-      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
-      <guid>https://lobste.rs/s/mvjmqo</guid>
-      <author>lists.zx2c4.com via giffengrabber</author>
-      <pubDate>Wed, 02 Dec 2026 16:25:01 -0600</pubDate>
-      <comments>https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>security</category>
-      <category>cryptography</category>
+      <title>NixOS 26.11 released</title>
+      <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
+      <guid>https://lobste.rs/s/pqbxd3</guid>
+      <author>nixos.org via hugoarnal</author>
+      <pubDate>Thu, 03 Dec 2026 04:40:52 -0600</pubDate>
+      <comments>https://lobste.rs/s/pqbxd3/nixos_26_11_released</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pqbxd3/nixos_26_11_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>release</category>
+      <category>nix</category>
     </item>
     <item>
       <title>“…and the proof is checked in Lean”</title>
@@ -156,17 +167,6 @@
       <category>retrocomputing</category>
     </item>
     <item>
-      <title>NixOS 26.11 released</title>
-      <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
-      <guid>https://lobste.rs/s/pqbxd3</guid>
-      <author>nixos.org via hugoarnal</author>
-      <pubDate>Thu, 03 Dec 2026 04:40:52 -0600</pubDate>
-      <comments>https://lobste.rs/s/pqbxd3/nixos_26_11_released</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pqbxd3/nixos_26_11_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>release</category>
-      <category>nix</category>
-    </item>
-    <item>
       <title>ty 1.0: an extremely fast Python type checker and language server</title>
       <link>https://astral.sh/blog/ty-1.0</link>
       <guid>https://lobste.rs/s/iwhqyc</guid>
@@ -176,16 +176,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>python</category>
       <category>release</category>
-    </item>
-    <item>
-      <title>The State of Allocators in 2026 - Finally Stabilised</title>
-      <link>https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</link>
-      <guid>https://lobste.rs/s/u746hs</guid>
-      <author>cetra3.github.io via fanf</author>
-      <pubDate>Fri, 27 Nov 2026 10:09:11 -0600</pubDate>
-      <comments>https://lobste.rs/s/u746hs/state_allocators_2026_finally</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/u746hs/state_allocators_2026_finally"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>rust</category>
     </item>
     <item>
       <title>age and post-quantum cryptography</title>
@@ -199,6 +189,26 @@
       <category>cryptography</category>
     </item>
     <item>
+      <title>The State of Allocators in 2026 - Finally Stabilised</title>
+      <link>https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</link>
+      <guid>https://lobste.rs/s/u746hs</guid>
+      <author>cetra3.github.io via fanf</author>
+      <pubDate>Fri, 27 Nov 2026 10:09:11 -0600</pubDate>
+      <comments>https://lobste.rs/s/u746hs/state_allocators_2026_finally</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/u746hs/state_allocators_2026_finally"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>rust</category>
+    </item>
+    <item>
+      <title>Rex is now available to everyone</title>
+      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
+      <guid>https://lobste.rs/s/hfgpx2</guid>
+      <author>superlogical.com via philocalyst</author>
+      <pubDate>Thu, 03 Dec 2026 12:37:43 -0600</pubDate>
+      <comments>https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>release</category>
+    </item>
+    <item>
       <title>Objections to .php application being published on ICANN site</title>
       <link>https://pub.roddie.digital/3n3aavxi6hc2g</link>
       <guid>https://lobste.rs/s/d0phlt</guid>
@@ -207,17 +217,6 @@
       <comments>https://lobste.rs/s/d0phlt/objections_php_application_being</comments>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/d0phlt/objections_php_application_being"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>web</category>
-    </item>
-    <item>
-      <title>Company Culture = Slack Emoji ÷ sqrt(Headcount)</title>
-      <link>https://lia.mg/posts/measuring-company-culture-with-slack-emoji/</link>
-      <guid>https://lobste.rs/s/fin7at</guid>
-      <author>lia.mg via ducdetronquito</author>
-      <pubDate>Fri, 27 Nov 2026 01:35:52 -0600</pubDate>
-      <comments>https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>satire</category>
-      <category>culture</category>
     </item>
     <item>
       <title>Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free</title>
@@ -262,19 +261,16 @@
       <category>cryptography</category>
     </item>
     <item>
-      <title>Tiny Hat: a new Linux distro dedicated to retro gamedev</title>
-      <link>https://roboticoverlords.org/tinyhat</link>
-      <guid>https://lobste.rs/s/mbm7xw</guid>
-      <author>roboticoverlords.org by xyproto</author>
-      <pubDate>Fri, 27 Nov 2026 03:11:13 -0600</pubDate>
-      <comments>https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro</comments>
-      <description>&lt;p&gt;Tiny Hat uses only around 100MB of RAM after booting, and can be booted from a &amp;gt;= 1GB memory stick. It comes with a few small games, an easy way to install and run more games and several example programs for getting into retro game development. It also uses a modern stack of libraries, with dwl / Wayland, SDL3 and GTK4.&lt;/p&gt;
-&lt;p&gt;One possible use is to buy a cheap x86 machine for younger members of a family, to &lt;del&gt;completely brain wash&lt;/del&gt; inspire them into getting into graphics programming and appreciating retro games, perhaps as a Christmas present.&lt;/p&gt;
-&lt;p&gt;At least a few people have found it fun so far, so I wanted to share it.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <title>1.1.1.1 is a palindrome</title>
+      <link>https://cachebag.sh/journal/palindrome/</link>
+      <guid>https://lobste.rs/s/fyhs2z</guid>
+      <author>cachebag.sh via fanf</author>
+      <pubDate>Thu, 03 Dec 2026 07:56:27 -0600</pubDate>
+      <comments>https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>linux</category>
-      <category>games</category>
-      <category>retrocomputing</category>
+      <category>networking</category>
+      <category>rust</category>
     </item>
   </channel>
 </rss>
