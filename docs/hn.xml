@@ -5,74 +5,74 @@
     <link>https://news.ycombinator.com/</link>
     <description>Top Hacker News stories from yesterday (sorted by points)</description>
     <item>
-      <title>I wish we’d stop talking about how we’re going to cure cancer</title>
-      <link>https://www.science.org/content/blog-post/stop-it-just-stop-it</link>
-      <description>1272 points • 810 comments • by surprisetalk&#xA;https://news.ycombinator.com/item?id=50744748</description>
-      <pubDate>Fri, 04 Dec 2026 11:37:33 +0000</pubDate>
-      <guid>50744748</guid>
+      <title>Qwen4-35B-A3B</title>
+      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
+      <description>972 points • 238 comments • by Philpax&#xA;https://news.ycombinator.com/item?id=50755448</description>
+      <pubDate>Sat, 05 Dec 2026 02:24:55 +0000</pubDate>
+      <guid>50755448</guid>
     </item>
     <item>
-      <title>Prelude 9B open European model</title>
-      <link>https://openeurollm.eu/blog/prelude-announcement</link>
-      <description>910 points • 234 comments • by magru&#xA;https://news.ycombinator.com/item?id=50749376</description>
-      <pubDate>Fri, 04 Dec 2026 11:36:33 +0000</pubDate>
-      <guid>50749376</guid>
+      <title>I quit big tech to build with AI</title>
+      <link>https://drawsolve.com/blog/building-with-ai</link>
+      <description>837 points • 462 comments • by James_Stryker_D&#xA;https://news.ycombinator.com/item?id=50754860</description>
+      <pubDate>Sat, 05 Dec 2026 02:23:55 +0000</pubDate>
+      <guid>50754860</guid>
     </item>
     <item>
-      <title>Rex is now available to everyone</title>
-      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
-      <description>901 points • 303 comments • by kylebarron&#xA;https://news.ycombinator.com/item?id=50749139</description>
-      <pubDate>Fri, 04 Dec 2026 11:35:33 +0000</pubDate>
-      <guid>50749139</guid>
+      <title>Did AI rediscover a cryptographic attack NSA had known since 2015?</title>
+      <link>https://an.dywa.ng/ecc.html</link>
+      <description>780 points • 548 comments • by cbeuw&#xA;https://news.ycombinator.com/item?id=50762585</description>
+      <pubDate>Sat, 05 Dec 2026 02:22:55 +0000</pubDate>
+      <guid>50762585</guid>
     </item>
     <item>
-      <title>Cloudflare will be fully post-quantum in 2027</title>
-      <link>https://blog.cloudflare.com/project-quantum-leap/</link>
-      <description>867 points • 430 comments • by jupenur&#xA;https://news.ycombinator.com/item?id=50744609</description>
-      <pubDate>Fri, 04 Dec 2026 11:34:33 +0000</pubDate>
-      <guid>50744609</guid>
+      <title>Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit</title>
+      <link>https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/</link>
+      <description>666 points • 258 comments • by DeepLogin&#xA;https://news.ycombinator.com/item?id=50759957</description>
+      <pubDate>Sat, 05 Dec 2026 02:21:55 +0000</pubDate>
+      <guid>50759957</guid>
     </item>
     <item>
-      <title>How far behind are open-weight models?</title>
-      <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
-      <description>684 points • 547 comments • by ModelForge&#xA;https://news.ycombinator.com/item?id=50748168</description>
-      <pubDate>Fri, 04 Dec 2026 11:33:33 +0000</pubDate>
-      <guid>50748168</guid>
+      <title>Google sent me to collections: GCP&#39;s 20-min AI alert fired 10h late ($76K bill)</title>
+      <link>https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</link>
+      <description>571 points • 321 comments • by sheep1165&#xA;https://news.ycombinator.com/item?id=50760520</description>
+      <pubDate>Sat, 05 Dec 2026 02:20:55 +0000</pubDate>
+      <guid>50760520</guid>
     </item>
     <item>
-      <title>A fictional, and simplified, account of an AI-enabled attack</title>
-      <link>https://ai-killchain.airwars.org</link>
-      <description>541 points • 433 comments • by tastyface&#xA;https://news.ycombinator.com/item?id=50742477</description>
-      <pubDate>Fri, 04 Dec 2026 11:32:33 +0000</pubDate>
-      <guid>50742477</guid>
+      <title>Richest 0.01% of Americans now hold more than in 1929</title>
+      <link>https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j</link>
+      <description>557 points • 420 comments • by afavour&#xA;https://news.ycombinator.com/item?id=50761388</description>
+      <pubDate>Sat, 05 Dec 2026 02:19:55 +0000</pubDate>
+      <guid>50761388</guid>
     </item>
     <item>
-      <title>Bayer&#39;s &#39;Feed a Bee&#39; campaign was used to fight bee protections</title>
-      <link>https://www.grilled.media/feed-a-bee/</link>
-      <description>526 points • 185 comments • by randycupertino&#xA;https://news.ycombinator.com/item?id=50746447</description>
-      <pubDate>Fri, 04 Dec 2026 11:31:33 +0000</pubDate>
-      <guid>50746447</guid>
+      <title>Keeping HTTPS Connections Safe in Chrome</title>
+      <link>https://blog.google/security/keeping-https-connections-safe-in-chrome/</link>
+      <description>507 points • 278 comments • by arwt&#xA;https://news.ycombinator.com/item?id=50756729</description>
+      <pubDate>Sat, 05 Dec 2026 02:18:55 +0000</pubDate>
+      <guid>50756729</guid>
     </item>
     <item>
-      <title>MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</title>
-      <link>https://github.com/MiniMax-AI/MiniMax-M4</link>
-      <description>513 points • 174 comments • by cmrdporcupine&#xA;https://news.ycombinator.com/item?id=50747624</description>
-      <pubDate>Fri, 04 Dec 2026 11:30:33 +0000</pubDate>
-      <guid>50747624</guid>
+      <title>Intellectual Debt After Generative AI</title>
+      <link>https://www.noemamag.com/intellectual-debt-after-generative-ai/</link>
+      <description>489 points • 345 comments • by theanonymousone&#xA;https://news.ycombinator.com/item?id=50757517</description>
+      <pubDate>Sat, 05 Dec 2026 02:17:55 +0000</pubDate>
+      <guid>50757517</guid>
     </item>
     <item>
-      <title>NixOS 26.11</title>
-      <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
-      <description>471 points • 210 comments • by lostmsu&#xA;https://news.ycombinator.com/item?id=50751083</description>
-      <pubDate>Fri, 04 Dec 2026 11:29:33 +0000</pubDate>
-      <guid>50751083</guid>
+      <title>Avoiding embarrassment is getting expensive</title>
+      <link>https://tornikeo.com/avoiding-embarrassment/</link>
+      <description>452 points • 254 comments • by tornikeo&#xA;https://news.ycombinator.com/item?id=50757548</description>
+      <pubDate>Sat, 05 Dec 2026 02:16:55 +0000</pubDate>
+      <guid>50757548</guid>
     </item>
     <item>
-      <title>Joint statement on transition to post-quantum cryptography</title>
-      <link>https://openai.com/index/joint-statement-post-quantum-cryptography/</link>
-      <description>468 points • 432 comments • by thomasm6m6&#xA;https://news.ycombinator.com/item?id=50740554</description>
-      <pubDate>Fri, 04 Dec 2026 11:28:33 +0000</pubDate>
-      <guid>50740554</guid>
+      <title>CleanYourTV: Remove Ads and Bloat from Android TV and Google TV</title>
+      <link>https://cleanyour.tv</link>
+      <description>421 points • 155 comments • by kls0e&#xA;https://news.ycombinator.com/item?id=50762368</description>
+      <pubDate>Sat, 05 Dec 2026 02:15:55 +0000</pubDate>
+      <guid>50762368</guid>
     </item>
   </channel>
 </rss>

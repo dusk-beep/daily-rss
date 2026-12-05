@@ -18,16 +18,6 @@
       <category>release</category>
     </item>
     <item>
-      <title>The Big List of Slop</title>
-      <link>https://ohadravid.github.io/posts/2026-11-list-of-slop/</link>
-      <guid>https://lobste.rs/s/5kmyma</guid>
-      <author>ohadravid.github.io by ohrv</author>
-      <pubDate>Tue, 01 Dec 2026 09:42:22 -0600</pubDate>
-      <comments>https://lobste.rs/s/5kmyma/big_list_slop</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/5kmyma/big_list_slop"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>practices</category>
-    </item>
-    <item>
       <title>NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security</title>
       <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
       <guid>https://lobste.rs/s/ysw16u</guid>
@@ -37,6 +27,16 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>security</category>
       <category>cryptography</category>
+    </item>
+    <item>
+      <title>The Big List of Slop</title>
+      <link>https://ohadravid.github.io/posts/2026-11-list-of-slop/</link>
+      <guid>https://lobste.rs/s/5kmyma</guid>
+      <author>ohadravid.github.io by ohrv</author>
+      <pubDate>Tue, 01 Dec 2026 09:42:22 -0600</pubDate>
+      <comments>https://lobste.rs/s/5kmyma/big_list_slop</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/5kmyma/big_list_slop"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>practices</category>
     </item>
     <item>
       <title>Why I can't sell you a €1 email inbox</title>
@@ -93,14 +93,15 @@
       <category>art</category>
     </item>
     <item>
-      <title>Hard Drive pricing has gotten bad</title>
-      <link>https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/</link>
-      <guid>https://lobste.rs/s/96gu7o</guid>
-      <author>blog.ktz.me via drmorr</author>
-      <pubDate>Fri, 27 Nov 2026 10:15:23 -0600</pubDate>
-      <comments>https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>hardware</category>
+      <title>NixOS 26.11 released</title>
+      <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
+      <guid>https://lobste.rs/s/pqbxd3</guid>
+      <author>nixos.org via hugoarnal</author>
+      <pubDate>Thu, 03 Dec 2026 04:40:52 -0600</pubDate>
+      <comments>https://lobste.rs/s/pqbxd3/nixos_26_11_released</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pqbxd3/nixos_26_11_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>release</category>
+      <category>nix</category>
     </item>
     <item>
       <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
@@ -125,15 +126,14 @@
       <category>performance</category>
     </item>
     <item>
-      <title>NixOS 26.11 released</title>
-      <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
-      <guid>https://lobste.rs/s/pqbxd3</guid>
-      <author>nixos.org via hugoarnal</author>
-      <pubDate>Thu, 03 Dec 2026 04:40:52 -0600</pubDate>
-      <comments>https://lobste.rs/s/pqbxd3/nixos_26_11_released</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pqbxd3/nixos_26_11_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Rex is now available to everyone</title>
+      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
+      <guid>https://lobste.rs/s/hfgpx2</guid>
+      <author>superlogical.com via philocalyst</author>
+      <pubDate>Thu, 03 Dec 2026 12:37:43 -0600</pubDate>
+      <comments>https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>release</category>
-      <category>nix</category>
     </item>
     <item>
       <title>“…and the proof is checked in Lean”</title>
@@ -189,34 +189,37 @@
       <category>cryptography</category>
     </item>
     <item>
-      <title>The State of Allocators in 2026 - Finally Stabilised</title>
-      <link>https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</link>
-      <guid>https://lobste.rs/s/u746hs</guid>
-      <author>cetra3.github.io via fanf</author>
-      <pubDate>Fri, 27 Nov 2026 10:09:11 -0600</pubDate>
-      <comments>https://lobste.rs/s/u746hs/state_allocators_2026_finally</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/u746hs/state_allocators_2026_finally"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <title>1.1.1.1 is a palindrome</title>
+      <link>https://cachebag.sh/journal/palindrome/</link>
+      <guid>https://lobste.rs/s/fyhs2z</guid>
+      <author>cachebag.sh via fanf</author>
+      <pubDate>Thu, 03 Dec 2026 07:56:27 -0600</pubDate>
+      <comments>https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>linux</category>
+      <category>networking</category>
       <category>rust</category>
     </item>
     <item>
-      <title>Rex is now available to everyone</title>
-      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
-      <guid>https://lobste.rs/s/hfgpx2</guid>
-      <author>superlogical.com via philocalyst</author>
-      <pubDate>Thu, 03 Dec 2026 12:37:43 -0600</pubDate>
-      <comments>https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>release</category>
+      <title>Wax: A User-Friendly Syntax for WebAssembly</title>
+      <link>https://tarides.com/blog/2026-11-26-wax/</link>
+      <guid>https://lobste.rs/s/qdmolf</guid>
+      <author>tarides.com via rs86</author>
+      <pubDate>Thu, 03 Dec 2026 16:42:18 -0600</pubDate>
+      <comments>https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>wasm</category>
     </item>
     <item>
-      <title>Objections to .php application being published on ICANN site</title>
-      <link>https://pub.roddie.digital/3n3aavxi6hc2g</link>
-      <guid>https://lobste.rs/s/d0phlt</guid>
-      <author>pub.roddie.digital via misty</author>
-      <pubDate>Fri, 27 Nov 2026 12:16:09 -0600</pubDate>
-      <comments>https://lobste.rs/s/d0phlt/objections_php_application_being</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/d0phlt/objections_php_application_being"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>web</category>
+      <title>I can’t type Hindustani into my terminal emulator, and that makes me very sad</title>
+      <link>https://ankursethi.com/blog/terminal-emulators-complex-scripts/</link>
+      <guid>https://lobste.rs/s/o2hrj6</guid>
+      <author>ankursethi.com via josephjnk</author>
+      <pubDate>Thu, 03 Dec 2026 14:56:06 -0600</pubDate>
+      <comments>https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>culture</category>
+      <category>a11y</category>
     </item>
     <item>
       <title>Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free</title>
@@ -228,17 +231,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>compsci</category>
       <category>education</category>
-    </item>
-    <item>
-      <title>Why optimistic updates are corrosive</title>
-      <link>https://datastar-instant-intent.ndyg.cross.stream/corrosive/</link>
-      <guid>https://lobste.rs/s/amjski</guid>
-      <author>datastar-instant-intent.ndyg.cross.stream via TeddyDD</author>
-      <pubDate>Fri, 27 Nov 2026 14:01:50 -0600</pubDate>
-      <comments>https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>design</category>
-      <category>web</category>
     </item>
     <item>
       <title>BugStage - Git web server and discussions board for single-maintainers</title>
@@ -261,16 +253,26 @@
       <category>cryptography</category>
     </item>
     <item>
-      <title>1.1.1.1 is a palindrome</title>
-      <link>https://cachebag.sh/journal/palindrome/</link>
-      <guid>https://lobste.rs/s/fyhs2z</guid>
-      <author>cachebag.sh via fanf</author>
-      <pubDate>Thu, 03 Dec 2026 07:56:27 -0600</pubDate>
-      <comments>https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>linux</category>
-      <category>networking</category>
-      <category>rust</category>
+      <title>Would you reconsider your Tufte CSS sidenotes?</title>
+      <link>https://kyo.iroiro.party/en/posts/why-not-tufte-css/</link>
+      <guid>https://lobste.rs/s/i4igjb</guid>
+      <author>kyo.iroiro.party by kana</author>
+      <pubDate>Sun, 29 Nov 2026 10:39:03 -0600</pubDate>
+      <comments>https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>design</category>
+      <category>css</category>
+      <category>a11y</category>
+    </item>
+    <item>
+      <title>Tecolot - Native terminal for macOS</title>
+      <link>https://tecolot.com/</link>
+      <guid>https://lobste.rs/s/ayjx8b</guid>
+      <author>tecolot.com via atmosx</author>
+      <pubDate>Tue, 01 Dec 2026 14:14:09 -0600</pubDate>
+      <comments>https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>mac</category>
     </item>
   </channel>
 </rss>
