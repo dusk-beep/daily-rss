@@ -189,6 +189,16 @@
       <category>cryptography</category>
     </item>
     <item>
+      <title>Wax: A User-Friendly Syntax for WebAssembly</title>
+      <link>https://tarides.com/blog/2026-11-26-wax/</link>
+      <guid>https://lobste.rs/s/qdmolf</guid>
+      <author>tarides.com via rs86</author>
+      <pubDate>Thu, 03 Dec 2026 16:42:18 -0600</pubDate>
+      <comments>https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>wasm</category>
+    </item>
+    <item>
       <title>1.1.1.1 is a palindrome</title>
       <link>https://cachebag.sh/journal/palindrome/</link>
       <guid>https://lobste.rs/s/fyhs2z</guid>
@@ -199,16 +209,6 @@
       <category>linux</category>
       <category>networking</category>
       <category>rust</category>
-    </item>
-    <item>
-      <title>Wax: A User-Friendly Syntax for WebAssembly</title>
-      <link>https://tarides.com/blog/2026-11-26-wax/</link>
-      <guid>https://lobste.rs/s/qdmolf</guid>
-      <author>tarides.com via rs86</author>
-      <pubDate>Thu, 03 Dec 2026 16:42:18 -0600</pubDate>
-      <comments>https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>wasm</category>
     </item>
     <item>
       <title>I can’t type Hindustani into my terminal emulator, and that makes me very sad</title>
@@ -231,6 +231,16 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>compsci</category>
       <category>education</category>
+    </item>
+    <item>
+      <title>Post-Quantum GitHub SSH</title>
+      <link>https://bauer.codes/post/2026/12/post-quantum-github-ssh/</link>
+      <guid>https://lobste.rs/s/xibh7v</guid>
+      <author>bauer.codes by pmbauer</author>
+      <pubDate>Fri, 04 Dec 2026 14:34:00 -0600</pubDate>
+      <comments>https://lobste.rs/s/xibh7v/post_quantum_github_ssh</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xibh7v/post_quantum_github_ssh"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>security</category>
     </item>
     <item>
       <title>BugStage - Git web server and discussions board for single-maintainers</title>
@@ -263,16 +273,6 @@
       <category>design</category>
       <category>css</category>
       <category>a11y</category>
-    </item>
-    <item>
-      <title>Tecolot - Native terminal for macOS</title>
-      <link>https://tecolot.com/</link>
-      <guid>https://lobste.rs/s/ayjx8b</guid>
-      <author>tecolot.com via atmosx</author>
-      <pubDate>Tue, 01 Dec 2026 14:14:09 -0600</pubDate>
-      <comments>https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>mac</category>
     </item>
   </channel>
 </rss>
