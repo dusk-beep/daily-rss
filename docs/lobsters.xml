@@ -146,6 +146,16 @@
       <category>historical</category>
     </item>
     <item>
+      <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
+      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
+      <guid>https://lobste.rs/s/zr7ndo</guid>
+      <author>blog.euhe.eu via mtlynch</author>
+      <pubDate>Sat, 05 Dec 2026 07:59:52 -0600</pubDate>
+      <comments>https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>security</category>
+    </item>
+    <item>
       <title>ty 1.0: an extremely fast Python type checker and language server</title>
       <link>https://astral.sh/blog/ty-1.0</link>
       <guid>https://lobste.rs/s/iwhqyc</guid>
@@ -165,16 +175,6 @@
       <comments>https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly</comments>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>wasm</category>
-    </item>
-    <item>
-      <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
-      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
-      <guid>https://lobste.rs/s/zr7ndo</guid>
-      <author>blog.euhe.eu via mtlynch</author>
-      <pubDate>Sat, 05 Dec 2026 07:59:52 -0600</pubDate>
-      <comments>https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>security</category>
     </item>
     <item>
       <title>age and post-quantum cryptography</title>
