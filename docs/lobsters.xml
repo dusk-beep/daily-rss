@@ -83,16 +83,6 @@
       <category>programming</category>
     </item>
     <item>
-      <title>Knuth: Moratorium on Bug Reports</title>
-      <link>https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</link>
-      <guid>https://lobste.rs/s/xkvuyy</guid>
-      <author>www-cs-faculty.stanford.edu via reverendpaco</author>
-      <pubDate>Sat, 28 Nov 2026 15:55:08 -0600</pubDate>
-      <comments>https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>art</category>
-    </item>
-    <item>
       <title>NixOS 26.11 released</title>
       <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
       <guid>https://lobste.rs/s/pqbxd3</guid>
@@ -102,6 +92,16 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pqbxd3/nixos_26_11_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>release</category>
       <category>nix</category>
+    </item>
+    <item>
+      <title>Rex is now available to everyone</title>
+      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
+      <guid>https://lobste.rs/s/hfgpx2</guid>
+      <author>superlogical.com via philocalyst</author>
+      <pubDate>Thu, 03 Dec 2026 12:37:43 -0600</pubDate>
+      <comments>https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>release</category>
     </item>
     <item>
       <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
@@ -126,16 +126,6 @@
       <category>performance</category>
     </item>
     <item>
-      <title>Rex is now available to everyone</title>
-      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
-      <guid>https://lobste.rs/s/hfgpx2</guid>
-      <author>superlogical.com via philocalyst</author>
-      <pubDate>Thu, 03 Dec 2026 12:37:43 -0600</pubDate>
-      <comments>https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>release</category>
-    </item>
-    <item>
       <title>“…and the proof is checked in Lean”</title>
       <link>https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/</link>
       <guid>https://lobste.rs/s/bmrool</guid>
@@ -156,17 +146,6 @@
       <category>historical</category>
     </item>
     <item>
-      <title>Atari Homebrew Awards Cancelled</title>
-      <link>https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</link>
-      <guid>https://lobste.rs/s/3dinjq</guid>
-      <author>forums.atariage.com via sanqui</author>
-      <pubDate>Sat, 28 Nov 2026 09:50:53 -0600</pubDate>
-      <comments>https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>games</category>
-      <category>retrocomputing</category>
-    </item>
-    <item>
       <title>ty 1.0: an extremely fast Python type checker and language server</title>
       <link>https://astral.sh/blog/ty-1.0</link>
       <guid>https://lobste.rs/s/iwhqyc</guid>
@@ -176,6 +155,26 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>python</category>
       <category>release</category>
+    </item>
+    <item>
+      <title>Wax: A User-Friendly Syntax for WebAssembly</title>
+      <link>https://tarides.com/blog/2026-11-26-wax/</link>
+      <guid>https://lobste.rs/s/qdmolf</guid>
+      <author>tarides.com via rs86</author>
+      <pubDate>Thu, 03 Dec 2026 16:42:18 -0600</pubDate>
+      <comments>https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>wasm</category>
+    </item>
+    <item>
+      <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
+      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
+      <guid>https://lobste.rs/s/zr7ndo</guid>
+      <author>blog.euhe.eu via mtlynch</author>
+      <pubDate>Sat, 05 Dec 2026 07:59:52 -0600</pubDate>
+      <comments>https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>security</category>
     </item>
     <item>
       <title>age and post-quantum cryptography</title>
@@ -189,14 +188,15 @@
       <category>cryptography</category>
     </item>
     <item>
-      <title>Wax: A User-Friendly Syntax for WebAssembly</title>
-      <link>https://tarides.com/blog/2026-11-26-wax/</link>
-      <guid>https://lobste.rs/s/qdmolf</guid>
-      <author>tarides.com via rs86</author>
-      <pubDate>Thu, 03 Dec 2026 16:42:18 -0600</pubDate>
-      <comments>https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>wasm</category>
+      <title>I can’t type Hindustani into my terminal emulator, and that makes me very sad</title>
+      <link>https://ankursethi.com/blog/terminal-emulators-complex-scripts/</link>
+      <guid>https://lobste.rs/s/o2hrj6</guid>
+      <author>ankursethi.com via josephjnk</author>
+      <pubDate>Thu, 03 Dec 2026 14:56:06 -0600</pubDate>
+      <comments>https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>culture</category>
+      <category>a11y</category>
     </item>
     <item>
       <title>1.1.1.1 is a palindrome</title>
@@ -211,17 +211,6 @@
       <category>rust</category>
     </item>
     <item>
-      <title>I can’t type Hindustani into my terminal emulator, and that makes me very sad</title>
-      <link>https://ankursethi.com/blog/terminal-emulators-complex-scripts/</link>
-      <guid>https://lobste.rs/s/o2hrj6</guid>
-      <author>ankursethi.com via josephjnk</author>
-      <pubDate>Thu, 03 Dec 2026 14:56:06 -0600</pubDate>
-      <comments>https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>culture</category>
-      <category>a11y</category>
-    </item>
-    <item>
       <title>Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free</title>
       <link>https://www.cs.cmu.edu/learn/index</link>
       <guid>https://lobste.rs/s/nahfmq</guid>
@@ -233,24 +222,14 @@
       <category>education</category>
     </item>
     <item>
-      <title>Post-Quantum GitHub SSH</title>
-      <link>https://bauer.codes/post/2026/12/post-quantum-github-ssh/</link>
-      <guid>https://lobste.rs/s/xibh7v</guid>
-      <author>bauer.codes by pmbauer</author>
-      <pubDate>Fri, 04 Dec 2026 14:34:00 -0600</pubDate>
-      <comments>https://lobste.rs/s/xibh7v/post_quantum_github_ssh</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xibh7v/post_quantum_github_ssh"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>security</category>
-    </item>
-    <item>
-      <title>BugStage - Git web server and discussions board for single-maintainers</title>
-      <link>https://bugstage.dev</link>
-      <guid>https://lobste.rs/s/eri4yk</guid>
-      <author>bugstage.dev via telemachus</author>
-      <pubDate>Sat, 28 Nov 2026 21:00:00 -0600</pubDate>
-      <comments>https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>vcs</category>
+      <title>How I almost found the eMudhra d=4 Private Key</title>
+      <link>https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</link>
+      <guid>https://lobste.rs/s/rwi43l</guid>
+      <author>blog.hboeck.de via fanf</author>
+      <pubDate>Thu, 03 Dec 2026 16:33:57 -0600</pubDate>
+      <comments>https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>cryptography</category>
     </item>
     <item>
       <title>Now It Can Be Told</title>
@@ -273,6 +252,27 @@
       <category>design</category>
       <category>css</category>
       <category>a11y</category>
+    </item>
+    <item>
+      <title>Tecolot - Native terminal for macOS</title>
+      <link>https://tecolot.com/</link>
+      <guid>https://lobste.rs/s/ayjx8b</guid>
+      <author>tecolot.com via atmosx</author>
+      <pubDate>Tue, 01 Dec 2026 14:14:09 -0600</pubDate>
+      <comments>https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>mac</category>
+    </item>
+    <item>
+      <title>The Math Behind Counter-Strike Surfing</title>
+      <link>https://healeycodes.com/the-math-behind-counter-strike-surfing</link>
+      <guid>https://lobste.rs/s/8tyiy7</guid>
+      <author>healeycodes.com via ettolrach</author>
+      <pubDate>Mon, 30 Nov 2026 07:58:44 -0600</pubDate>
+      <comments>https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>math</category>
+      <category>games</category>
     </item>
   </channel>
 </rss>

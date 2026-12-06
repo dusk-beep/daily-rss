@@ -5,74 +5,74 @@
     <link>https://news.ycombinator.com/</link>
     <description>Top Hacker News stories from yesterday (sorted by points)</description>
     <item>
-      <title>Qwen4-35B-A3B</title>
-      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
-      <description>976 points • 239 comments • by Philpax&#xA;https://news.ycombinator.com/item?id=50755448</description>
-      <pubDate>Sat, 05 Dec 2026 04:36:49 +0000</pubDate>
-      <guid>50755448</guid>
+      <title>Your Attention Costs $100k</title>
+      <link>https://tornikeo.com/your-attention-costs-100k/</link>
+      <description>1069 points • 451 comments • by tornikeo&#xA;https://news.ycombinator.com/item?id=50772169</description>
+      <pubDate>Sun, 06 Dec 2026 03:20:57 +0000</pubDate>
+      <guid>50772169</guid>
     </item>
     <item>
-      <title>I quit big tech to build with AI</title>
-      <link>https://drawsolve.com/blog/building-with-ai</link>
-      <description>844 points • 462 comments • by James_Stryker_D&#xA;https://news.ycombinator.com/item?id=50754860</description>
-      <pubDate>Sat, 05 Dec 2026 04:35:49 +0000</pubDate>
-      <guid>50754860</guid>
+      <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <description>947 points • 682 comments • by aghuang&#xA;https://news.ycombinator.com/item?id=50775641</description>
+      <pubDate>Sun, 06 Dec 2026 03:19:57 +0000</pubDate>
+      <guid>50775641</guid>
     </item>
     <item>
-      <title>Did AI rediscover a cryptographic attack NSA had known since 2015?</title>
-      <link>https://an.dywa.ng/ecc.html</link>
-      <description>818 points • 577 comments • by cbeuw&#xA;https://news.ycombinator.com/item?id=50762585</description>
-      <pubDate>Sat, 05 Dec 2026 04:34:49 +0000</pubDate>
-      <guid>50762585</guid>
+      <title>Google Play Integrity locks out alternative operating systems</title>
+      <link>https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</link>
+      <description>814 points • 433 comments • by DeepLogin&#xA;https://news.ycombinator.com/item?id=50770970</description>
+      <pubDate>Sun, 06 Dec 2026 03:18:57 +0000</pubDate>
+      <guid>50770970</guid>
     </item>
     <item>
-      <title>Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit</title>
-      <link>https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/</link>
-      <description>674 points • 267 comments • by DeepLogin&#xA;https://news.ycombinator.com/item?id=50759957</description>
-      <pubDate>Sat, 05 Dec 2026 04:33:49 +0000</pubDate>
-      <guid>50759957</guid>
+      <title>My OpenAI Dot made a discovery without me asking</title>
+      <link>https://echo.ls/dots-cwc/</link>
+      <description>797 points • 411 comments • by maplet&#xA;https://news.ycombinator.com/item?id=50768834</description>
+      <pubDate>Sun, 06 Dec 2026 03:17:57 +0000</pubDate>
+      <guid>50768834</guid>
     </item>
     <item>
-      <title>Google sent me to collections: GCP&#39;s 20-min AI alert fired 10h late ($76K bill)</title>
-      <link>https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</link>
-      <description>583 points • 324 comments • by sheep1165&#xA;https://news.ycombinator.com/item?id=50760520</description>
-      <pubDate>Sat, 05 Dec 2026 04:32:49 +0000</pubDate>
-      <guid>50760520</guid>
+      <title>California to require businesses to provide customers with human support</title>
+      <link>https://calmatters.digitaldemocracy.org/bills/b-29278</link>
+      <description>649 points • 381 comments • by DeepLogin&#xA;https://news.ycombinator.com/item?id=50771319</description>
+      <pubDate>Sun, 06 Dec 2026 03:16:57 +0000</pubDate>
+      <guid>50771319</guid>
     </item>
     <item>
-      <title>Richest 0.01% of Americans now hold more than in 1929</title>
-      <link>https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j</link>
-      <description>562 points • 426 comments • by afavour&#xA;https://news.ycombinator.com/item?id=50761388</description>
-      <pubDate>Sat, 05 Dec 2026 04:31:49 +0000</pubDate>
-      <guid>50761388</guid>
+      <title>OpenSSH: &#34;switch default key type generated to ECDSA NISTP384&#34;</title>
+      <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
+      <description>567 points • 290 comments • by throw0101d&#xA;https://news.ycombinator.com/item?id=50772977</description>
+      <pubDate>Sun, 06 Dec 2026 03:15:57 +0000</pubDate>
+      <guid>50772977</guid>
     </item>
     <item>
-      <title>Intellectual Debt After Generative AI</title>
-      <link>https://www.noemamag.com/intellectual-debt-after-generative-ai/</link>
-      <description>518 points • 361 comments • by theanonymousone&#xA;https://news.ycombinator.com/item?id=50757517</description>
-      <pubDate>Sat, 05 Dec 2026 04:30:49 +0000</pubDate>
-      <guid>50757517</guid>
+      <title>FreeHand</title>
+      <link>https://microsoft.github.io/FreeHand/</link>
+      <description>395 points • 186 comments • by jhack&#xA;https://news.ycombinator.com/item?id=50770612</description>
+      <pubDate>Sun, 06 Dec 2026 03:14:57 +0000</pubDate>
+      <guid>50770612</guid>
     </item>
     <item>
-      <title>Keeping HTTPS Connections Safe in Chrome</title>
-      <link>https://blog.google/security/keeping-https-connections-safe-in-chrome/</link>
-      <description>511 points • 279 comments • by arwt&#xA;https://news.ycombinator.com/item?id=50756729</description>
-      <pubDate>Sat, 05 Dec 2026 04:29:49 +0000</pubDate>
-      <guid>50756729</guid>
+      <title>Mistral Vibe: The coding agent for chonky codebases</title>
+      <link>https://mistral.ai/products/vibe/</link>
+      <description>343 points • 120 comments • by doener&#xA;https://news.ycombinator.com/item?id=50774578</description>
+      <pubDate>Sun, 06 Dec 2026 03:13:57 +0000</pubDate>
+      <guid>50774578</guid>
     </item>
     <item>
-      <title>Avoiding embarrassment is getting expensive</title>
-      <link>https://tornikeo.com/avoiding-embarrassment/</link>
-      <description>465 points • 259 comments • by tornikeo&#xA;https://news.ycombinator.com/item?id=50757548</description>
-      <pubDate>Sat, 05 Dec 2026 04:28:49 +0000</pubDate>
-      <guid>50757548</guid>
+      <title>Anthropic is not living up to its ideals</title>
+      <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
+      <description>309 points • 208 comments • by eatitraw&#xA;https://news.ycombinator.com/item?id=50777628</description>
+      <pubDate>Sun, 06 Dec 2026 03:12:57 +0000</pubDate>
+      <guid>50777628</guid>
     </item>
     <item>
-      <title>CleanYourTV: Remove Ads and Bloat from Android TV and Google TV</title>
-      <link>https://cleanyour.tv</link>
-      <description>451 points • 164 comments • by kls0e&#xA;https://news.ycombinator.com/item?id=50762368</description>
-      <pubDate>Sat, 05 Dec 2026 04:27:49 +0000</pubDate>
-      <guid>50762368</guid>
+      <title>Make Me a Million-Bench: a benchmark where AIs build companies in the real world</title>
+      <link>https://andonlabs.com/evals/mmm-bench</link>
+      <description>269 points • 185 comments • by lukaspetersson&#xA;https://news.ycombinator.com/item?id=50769052</description>
+      <pubDate>Sun, 06 Dec 2026 03:11:57 +0000</pubDate>
+      <guid>50769052</guid>
     </item>
   </channel>
 </rss>
