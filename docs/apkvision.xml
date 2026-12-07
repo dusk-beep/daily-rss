@@ -12,7 +12,7 @@
 	<atom:link href="https://apkvision.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://apkvision.org/</link>
 	<description></description>
-	<lastBuildDate>Sun, 06 Dec 2026 19:04:26 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 07 Dec 2026 03:56:24 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=6.6.12</generator>
 	<item>
+		<title>MONOMOON</title>
+		<link>https://apkvision.org/games/adventure/monomoon-136298/</link>
+					<comments>https://apkvision.org/games/adventure/monomoon-136298/#comments</comments>
+		
+		<dc:creator><![CDATA[Our_Memories]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 03:56:24 +0000</pubDate>
+				<category><![CDATA[Adventure]]></category>
+		<category><![CDATA[Offline]]></category>
+		<guid isPermaLink="false">https://apkvision.org/?p=136298</guid>
+
+					<description><![CDATA[<p><img width="560" height="560" src="https://apkvision.org/wp-content/uploads/2026/12/monomoon-square_1.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Monomoon Square 1" decoding="async" fetchpriority="high" loading="lazy" />MONOMOON is a 2D pixel-art adventure game centered around exploration, puzzle-solving, and uncovering hidden mysteries in a small, interconnected open world. Guided by moonlight, players must explore mysterious environments, discover unusual items, decipher cryptic clues, and figure out how the world works without relying on traditional tutorials or explicit instructions. Combining platforming elements with point-and-click</p>
+<p><a href="https://apkvision.org/games/adventure/monomoon-136298/">MONOMOON</a></p>
+]]></description>
+		
+					<wfw:commentRss>https://apkvision.org/games/adventure/monomoon-136298/feed/</wfw:commentRss>
+			<slash:comments>12</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Asura&#8217;s Wrath</title>
 		<link>https://apkvision.org/games/action/asuras-wrath-136296/</link>
 					<comments>https://apkvision.org/games/action/asuras-wrath-136296/#comments</comments>
@@ -30,12 +50,12 @@
 		<category><![CDATA[Offline]]></category>
 		<guid isPermaLink="false">https://apkvision.org/?p=136296</guid>
 
-					<description><![CDATA[<p><img width="560" height="560" src="https://apkvision.org/wp-content/uploads/2026/12/asura_s_wrath-square.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Asura S Wrath Square" decoding="async" fetchpriority="high" loading="lazy" />Asura&#8217;s Wrath is a cinematic action game that follows Asura, a powerful demigod and former Guardian General who is betrayed by his fellow gods and stripped of his powers. Framed for treason and separated from his beloved daughter Mithra, Asura embarks on a relentless quest for revenge against those who betrayed him, battling gods, monstrous</p>
+					<description><![CDATA[<p><img width="560" height="560" src="https://apkvision.org/wp-content/uploads/2026/12/asura_s_wrath-square.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Asura S Wrath Square" decoding="async" loading="lazy" />Asura&#8217;s Wrath is a cinematic action game that follows Asura, a powerful demigod and former Guardian General who is betrayed by his fellow gods and stripped of his powers. Framed for treason and separated from his beloved daughter Mithra, Asura embarks on a relentless quest for revenge against those who betrayed him, battling gods, monstrous</p>
 <p><a href="https://apkvision.org/games/action/asuras-wrath-136296/">Asura&#8217;s Wrath</a></p>
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/asuras-wrath-136296/feed/</wfw:commentRss>
-			<slash:comments>198</slash:comments>
+			<slash:comments>238</slash:comments>
 		
 		
 			</item>
@@ -55,7 +75,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/adventure/laceys-flash-games-136294/feed/</wfw:commentRss>
-			<slash:comments>55</slash:comments>
+			<slash:comments>64</slash:comments>
 		
 		
 			</item>
@@ -74,7 +94,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/battlefield-2-136292/feed/</wfw:commentRss>
-			<slash:comments>188</slash:comments>
+			<slash:comments>210</slash:comments>
 		
 		
 			</item>
@@ -95,7 +115,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/shovel-knight-treasure-trove-136290/feed/</wfw:commentRss>
-			<slash:comments>58</slash:comments>
+			<slash:comments>65</slash:comments>
 		
 		
 			</item>
@@ -116,7 +136,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/fable-the-lost-chapters-136288/feed/</wfw:commentRss>
-			<slash:comments>171</slash:comments>
+			<slash:comments>182</slash:comments>
 		
 		
 			</item>
@@ -136,7 +156,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/street-fighter-x-tekken-136285/feed/</wfw:commentRss>
-			<slash:comments>221</slash:comments>
+			<slash:comments>229</slash:comments>
 		
 		
 			</item>
@@ -156,7 +176,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/singularity-136283/feed/</wfw:commentRss>
-			<slash:comments>131</slash:comments>
+			<slash:comments>135</slash:comments>
 		
 		
 			</item>
@@ -176,7 +196,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/monster-hunter-stories-2-wings-of-ruin-136281/feed/</wfw:commentRss>
-			<slash:comments>190</slash:comments>
+			<slash:comments>199</slash:comments>
 		
 		
 			</item>
@@ -215,7 +235,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/castlevania-grimoire-of-souls-apk-51394/feed/</wfw:commentRss>
-			<slash:comments>193</slash:comments>
+			<slash:comments>194</slash:comments>
 		
 		
 			</item>
@@ -235,7 +255,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/world-of-demons-136268/feed/</wfw:commentRss>
-			<slash:comments>114</slash:comments>
+			<slash:comments>118</slash:comments>
 		
 		
 			</item>
@@ -255,7 +275,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/arcade/super-meat-boy-136265/feed/</wfw:commentRss>
-			<slash:comments>125</slash:comments>
+			<slash:comments>127</slash:comments>
 		
 		
 			</item>
@@ -276,7 +296,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/deadpool-136262/feed/</wfw:commentRss>
-			<slash:comments>523</slash:comments>
+			<slash:comments>524</slash:comments>
 		
 		
 			</item>
@@ -296,7 +316,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/adventure/no-im-not-a-human-136259/feed/</wfw:commentRss>
-			<slash:comments>332</slash:comments>
+			<slash:comments>338</slash:comments>
 		
 		
 			</item>
@@ -316,7 +336,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/x-men-origins-wolverine-136256/feed/</wfw:commentRss>
-			<slash:comments>402</slash:comments>
+			<slash:comments>404</slash:comments>
 		
 		
 			</item>
@@ -335,7 +355,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/dusk-136248/feed/</wfw:commentRss>
-			<slash:comments>68</slash:comments>
+			<slash:comments>69</slash:comments>
 		
 		
 			</item>
@@ -374,7 +394,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/role-playing/gothic-ii-complete-classic-136254/feed/</wfw:commentRss>
-			<slash:comments>133</slash:comments>
+			<slash:comments>134</slash:comments>
 		
 		
 			</item>
@@ -393,26 +413,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/fallout-new-vegas-136238/feed/</wfw:commentRss>
-			<slash:comments>395</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Fallout 3: Game of the Year Edition</title>
-		<link>https://apkvision.org/games/action/fallout-3-game-of-the-year-edition-136243/</link>
-					<comments>https://apkvision.org/games/action/fallout-3-game-of-the-year-edition-136243/#comments</comments>
-		
-		<dc:creator><![CDATA[ApkVision]]></dc:creator>
-		<pubDate>Fri, 04 Dec 2026 15:00:26 +0000</pubDate>
-				<category><![CDATA[Action]]></category>
-		<guid isPermaLink="false">https://apkvision.org/?p=136243</guid>
-
-					<description><![CDATA[<p><img width="448" height="448" src="https://apkvision.org/wp-content/uploads/2026/12/fallout-3-game-of-the-year-edition.avif" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Fallout 3 Game Of The Year Edition" decoding="async" loading="lazy" />Fallout 3: Game of the Year Edition is an open-world action RPG set in a post-apocalyptic Washington, D.C., devastated by nuclear war. Play as a Vault 101 survivor searching for their missing father while exploring the dangerous Capital Wasteland. Battle mutants, raiders, and other deadly enemies, discover hidden locations, and complete quests that shape your</p>
-<p><a href="https://apkvision.org/games/action/fallout-3-game-of-the-year-edition-136243/">Fallout 3: Game of the Year Edition</a></p>
-]]></description>
-		
-					<wfw:commentRss>https://apkvision.org/games/action/fallout-3-game-of-the-year-edition-136243/feed/</wfw:commentRss>
-			<slash:comments>261</slash:comments>
+			<slash:comments>399</slash:comments>
 		
 		
 			</item>

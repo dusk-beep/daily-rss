@@ -50,6 +50,16 @@
       <category>graphics</category>
     </item>
     <item>
+      <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
+      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
+      <guid>https://lobste.rs/s/zr7ndo</guid>
+      <author>blog.euhe.eu via mtlynch</author>
+      <pubDate>Sat, 05 Dec 2026 07:59:52 -0600</pubDate>
+      <comments>https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>security</category>
+    </item>
+    <item>
       <title>Advent of Code 2026</title>
       <link>https://adventofcode.com/2026/</link>
       <guid>https://lobste.rs/s/ckfcg1</guid>
@@ -59,16 +69,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ckfcg1/advent_code_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>event</category>
       <category>programming</category>
-    </item>
-    <item>
-      <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
-      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
-      <guid>https://lobste.rs/s/zr7ndo</guid>
-      <author>blog.euhe.eu via mtlynch</author>
-      <pubDate>Sat, 05 Dec 2026 07:59:52 -0600</pubDate>
-      <comments>https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>security</category>
     </item>
     <item>
       <title>NixOS 26.11 released</title>
@@ -122,16 +122,6 @@
       <comments>https://lobste.rs/s/bmrool/proof_is_checked_lean</comments>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bmrool/proof_is_checked_lean"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>formalmethods</category>
-    </item>
-    <item>
-      <title>“This message has been on the screen for almost two hours now.”</title>
-      <link>https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/</link>
-      <guid>https://lobste.rs/s/thxyni</guid>
-      <author>unsung.aresluna.org via hijinks</author>
-      <pubDate>Sun, 29 Nov 2026 21:38:45 -0600</pubDate>
-      <comments>https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>historical</category>
     </item>
     <item>
       <title>Wax: A User-Friendly Syntax for WebAssembly</title>
@@ -220,6 +210,16 @@
       <category>cryptography</category>
     </item>
     <item>
+      <title>Software purpose built for Nix</title>
+      <link>https://fzakaria.com/2026/12/04/software-purpose-built-for-nix</link>
+      <guid>https://lobste.rs/s/9brqxl</guid>
+      <author>fzakaria.com via diktomat</author>
+      <pubDate>Sat, 05 Dec 2026 01:57:55 -0600</pubDate>
+      <comments>https://lobste.rs/s/9brqxl/software_purpose_built_for_nix</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9brqxl/software_purpose_built_for_nix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>nix</category>
+    </item>
+    <item>
       <title>Now It Can Be Told</title>
       <link>https://scottaaronson.blog/?p=10405</link>
       <guid>https://lobste.rs/s/jm6vtf</guid>
@@ -242,16 +242,6 @@
       <category>osdev</category>
     </item>
     <item>
-      <title>Software purpose built for Nix</title>
-      <link>https://fzakaria.com/2026/12/04/software-purpose-built-for-nix</link>
-      <guid>https://lobste.rs/s/9brqxl</guid>
-      <author>fzakaria.com via diktomat</author>
-      <pubDate>Sat, 05 Dec 2026 01:57:55 -0600</pubDate>
-      <comments>https://lobste.rs/s/9brqxl/software_purpose_built_for_nix</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9brqxl/software_purpose_built_for_nix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>nix</category>
-    </item>
-    <item>
       <title>Tecolot - Native terminal for macOS</title>
       <link>https://tecolot.com/</link>
       <guid>https://lobste.rs/s/ayjx8b</guid>
@@ -271,6 +261,17 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>math</category>
       <category>games</category>
+    </item>
+    <item>
+      <title>The Last Human Release of SQLite</title>
+      <link>https://hackernoon.com/the-last-human-release-of-sqlite</link>
+      <guid>https://lobste.rs/s/cljmxt</guid>
+      <author>hackernoon.com via ahobson</author>
+      <pubDate>Sun, 06 Dec 2026 15:35:36 -0600</pubDate>
+      <comments>https://lobste.rs/s/cljmxt/last_human_release_sqlite</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cljmxt/last_human_release_sqlite"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>person</category>
+      <category>databases</category>
     </item>
   </channel>
 </rss>
