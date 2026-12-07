@@ -39,28 +39,6 @@
       <category>practices</category>
     </item>
     <item>
-      <title>Why I can't sell you a €1 email inbox</title>
-      <link>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</link>
-      <guid>https://lobste.rs/s/foohpo</guid>
-      <author>jannis.io via ahobson</author>
-      <pubDate>Sun, 29 Nov 2026 14:18:12 -0600</pubDate>
-      <comments>https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>law</category>
-      <category>email</category>
-    </item>
-    <item>
-      <title>Post-quantum cryptography is breaking government censors</title>
-      <link>https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors</link>
-      <guid>https://lobste.rs/s/jjotej</guid>
-      <author>xetera.dev by xetera</author>
-      <pubDate>Sun, 29 Nov 2026 11:12:33 -0600</pubDate>
-      <comments>https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>networking</category>
-      <category>cryptography</category>
-    </item>
-    <item>
       <title>Take care redacting WebP images</title>
       <link>https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html</link>
       <guid>https://lobste.rs/s/pyhph5</guid>
@@ -81,6 +59,16 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ckfcg1/advent_code_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>event</category>
       <category>programming</category>
+    </item>
+    <item>
+      <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
+      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
+      <guid>https://lobste.rs/s/zr7ndo</guid>
+      <author>blog.euhe.eu via mtlynch</author>
+      <pubDate>Sat, 05 Dec 2026 07:59:52 -0600</pubDate>
+      <comments>https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>security</category>
     </item>
     <item>
       <title>NixOS 26.11 released</title>
@@ -146,14 +134,14 @@
       <category>historical</category>
     </item>
     <item>
-      <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
-      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
-      <guid>https://lobste.rs/s/zr7ndo</guid>
-      <author>blog.euhe.eu via mtlynch</author>
-      <pubDate>Sat, 05 Dec 2026 07:59:52 -0600</pubDate>
-      <comments>https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>security</category>
+      <title>Wax: A User-Friendly Syntax for WebAssembly</title>
+      <link>https://tarides.com/blog/2026-11-26-wax/</link>
+      <guid>https://lobste.rs/s/qdmolf</guid>
+      <author>tarides.com via rs86</author>
+      <pubDate>Thu, 03 Dec 2026 16:42:18 -0600</pubDate>
+      <comments>https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>wasm</category>
     </item>
     <item>
       <title>ty 1.0: an extremely fast Python type checker and language server</title>
@@ -167,16 +155,6 @@
       <category>release</category>
     </item>
     <item>
-      <title>Wax: A User-Friendly Syntax for WebAssembly</title>
-      <link>https://tarides.com/blog/2026-11-26-wax/</link>
-      <guid>https://lobste.rs/s/qdmolf</guid>
-      <author>tarides.com via rs86</author>
-      <pubDate>Thu, 03 Dec 2026 16:42:18 -0600</pubDate>
-      <comments>https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>wasm</category>
-    </item>
-    <item>
       <title>age and post-quantum cryptography</title>
       <link>https://age-encryption.org/pq-warning</link>
       <guid>https://lobste.rs/s/r3jksp</guid>
@@ -186,6 +164,18 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/r3jksp/age_post_quantum_cryptography"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>security</category>
       <category>cryptography</category>
+    </item>
+    <item>
+      <title>1.1.1.1 is a palindrome</title>
+      <link>https://cachebag.sh/journal/palindrome/</link>
+      <guid>https://lobste.rs/s/fyhs2z</guid>
+      <author>cachebag.sh via fanf</author>
+      <pubDate>Thu, 03 Dec 2026 07:56:27 -0600</pubDate>
+      <comments>https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>linux</category>
+      <category>networking</category>
+      <category>rust</category>
     </item>
     <item>
       <title>I can’t type Hindustani into my terminal emulator, and that makes me very sad</title>
@@ -199,16 +189,14 @@
       <category>a11y</category>
     </item>
     <item>
-      <title>1.1.1.1 is a palindrome</title>
-      <link>https://cachebag.sh/journal/palindrome/</link>
-      <guid>https://lobste.rs/s/fyhs2z</guid>
-      <author>cachebag.sh via fanf</author>
-      <pubDate>Thu, 03 Dec 2026 07:56:27 -0600</pubDate>
-      <comments>https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>linux</category>
-      <category>networking</category>
-      <category>rust</category>
+      <title>Minisign 2 is here</title>
+      <link>https://00f.net/2026/12/04/minisign2/</link>
+      <guid>https://lobste.rs/s/iczq80</guid>
+      <author>00f.net via trousers</author>
+      <pubDate>Sat, 05 Dec 2026 15:49:17 -0600</pubDate>
+      <comments>https://lobste.rs/s/iczq80/minisign_2_is_here</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iczq80/minisign_2_is_here"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>cryptography</category>
     </item>
     <item>
       <title>Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free</title>
@@ -242,16 +230,26 @@
       <category>cryptography</category>
     </item>
     <item>
-      <title>Would you reconsider your Tufte CSS sidenotes?</title>
-      <link>https://kyo.iroiro.party/en/posts/why-not-tufte-css/</link>
-      <guid>https://lobste.rs/s/i4igjb</guid>
-      <author>kyo.iroiro.party by kana</author>
-      <pubDate>Sun, 29 Nov 2026 10:39:03 -0600</pubDate>
-      <comments>https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>design</category>
-      <category>css</category>
-      <category>a11y</category>
+      <title>An OS with no threads - The Actor Model</title>
+      <link>https://www.timdbg.com/posts/dbgos-actor-model/</link>
+      <guid>https://lobste.rs/s/kr9sku</guid>
+      <author>timdbg.com via xyproto</author>
+      <pubDate>Fri, 04 Dec 2026 06:13:36 -0600</pubDate>
+      <comments>https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>compsci</category>
+      <category>rust</category>
+      <category>osdev</category>
+    </item>
+    <item>
+      <title>Software purpose built for Nix</title>
+      <link>https://fzakaria.com/2026/12/04/software-purpose-built-for-nix</link>
+      <guid>https://lobste.rs/s/9brqxl</guid>
+      <author>fzakaria.com via diktomat</author>
+      <pubDate>Sat, 05 Dec 2026 01:57:55 -0600</pubDate>
+      <comments>https://lobste.rs/s/9brqxl/software_purpose_built_for_nix</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9brqxl/software_purpose_built_for_nix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>nix</category>
     </item>
     <item>
       <title>Tecolot - Native terminal for macOS</title>
