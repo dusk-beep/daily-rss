@@ -242,6 +242,16 @@
       <category>networking</category>
     </item>
     <item>
+      <title>Sans AI reads fine to AI. It doesn't read at all to me</title>
+      <link>https://xogium.me/sans-ai-reads-fine-to-ai</link>
+      <guid>https://lobste.rs/s/zvdlk0</guid>
+      <author>xogium.me via ettolrach</author>
+      <pubDate>Mon, 07 Dec 2026 07:32:28 -0600</pubDate>
+      <comments>https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>a11y</category>
+    </item>
+    <item>
       <title>Embedded Rust from Scratch</title>
       <link>https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html</link>
       <guid>https://lobste.rs/s/m5f4ly</guid>
@@ -251,16 +261,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>hardware</category>
       <category>rust</category>
-    </item>
-    <item>
-      <title>Sans AI reads fine to AI. It doesn't read at all to me</title>
-      <link>https://xogium.me/sans-ai-reads-fine-to-ai</link>
-      <guid>https://lobste.rs/s/zvdlk0</guid>
-      <author>xogium.me via ettolrach</author>
-      <pubDate>Mon, 07 Dec 2026 07:32:28 -0600</pubDate>
-      <comments>https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>a11y</category>
     </item>
     <item>
       <title>Aseprite Model Maker 3D</title>
