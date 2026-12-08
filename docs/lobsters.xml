@@ -5,18 +5,8 @@
     <link>https://lobste.rs/</link>
     <atom:link href="https://lobste.rs/top/1w.rss" rel="self"/>
     <description>Top Stories of the Past Week</description>
-    <pubDate>Mon, 30 Nov 2026 06:52:37 -0600</pubDate>
+    <pubDate>Wed, 02 Dec 2026 10:29:47 -0600</pubDate>
     <ttl>120</ttl>
-    <item>
-      <title>Roc version 0.1.0, eight years in the making</title>
-      <link>https://rtfeldman.com/roc-0.1.0</link>
-      <guid>https://lobste.rs/s/bbo39t</guid>
-      <author>rtfeldman.com by rtfeldman</author>
-      <pubDate>Mon, 30 Nov 2026 06:52:37 -0600</pubDate>
-      <comments>https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>release</category>
-    </item>
     <item>
       <title>NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security</title>
       <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
@@ -39,17 +29,6 @@
       <category>practices</category>
     </item>
     <item>
-      <title>Take care redacting WebP images</title>
-      <link>https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html</link>
-      <guid>https://lobste.rs/s/pyhph5</guid>
-      <author>octet-stream.net by thombles</author>
-      <pubDate>Wed, 02 Dec 2026 01:16:08 -0600</pubDate>
-      <comments>https://lobste.rs/s/pyhph5/take_care_redacting_webp_images</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pyhph5/take_care_redacting_webp_images"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>privacy</category>
-      <category>graphics</category>
-    </item>
-    <item>
       <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
       <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
       <guid>https://lobste.rs/s/zr7ndo</guid>
@@ -60,15 +39,15 @@
       <category>security</category>
     </item>
     <item>
-      <title>Advent of Code 2026</title>
-      <link>https://adventofcode.com/2026/</link>
-      <guid>https://lobste.rs/s/ckfcg1</guid>
-      <author>adventofcode.com via makishimu</author>
-      <pubDate>Mon, 30 Nov 2026 04:16:45 -0600</pubDate>
-      <comments>https://lobste.rs/s/ckfcg1/advent_code_2026</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ckfcg1/advent_code_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>event</category>
-      <category>programming</category>
+      <title>Take care redacting WebP images</title>
+      <link>https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html</link>
+      <guid>https://lobste.rs/s/pyhph5</guid>
+      <author>octet-stream.net by thombles</author>
+      <pubDate>Wed, 02 Dec 2026 01:16:08 -0600</pubDate>
+      <comments>https://lobste.rs/s/pyhph5/take_care_redacting_webp_images</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pyhph5/take_care_redacting_webp_images"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>privacy</category>
+      <category>graphics</category>
     </item>
     <item>
       <title>NixOS 26.11 released</title>
@@ -103,17 +82,6 @@
       <category>cryptography</category>
     </item>
     <item>
-      <title>A Better UTF-8 Automaton</title>
-      <link>https://orlp.net/blog/utf8-dfa/</link>
-      <guid>https://lobste.rs/s/mcodii</guid>
-      <author>orlp.net via eatonphil</author>
-      <pubDate>Mon, 30 Nov 2026 10:55:17 -0600</pubDate>
-      <comments>https://lobste.rs/s/mcodii/better_utf_8_automaton</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mcodii/better_utf_8_automaton"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>c</category>
-      <category>performance</category>
-    </item>
-    <item>
       <title>“…and the proof is checked in Lean”</title>
       <link>https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/</link>
       <guid>https://lobste.rs/s/bmrool</guid>
@@ -134,6 +102,16 @@
       <category>wasm</category>
     </item>
     <item>
+      <title>Minisign 2 is here</title>
+      <link>https://00f.net/2026/12/04/minisign2/</link>
+      <guid>https://lobste.rs/s/iczq80</guid>
+      <author>00f.net via trousers</author>
+      <pubDate>Sat, 05 Dec 2026 15:49:17 -0600</pubDate>
+      <comments>https://lobste.rs/s/iczq80/minisign_2_is_here</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iczq80/minisign_2_is_here"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>cryptography</category>
+    </item>
+    <item>
       <title>ty 1.0: an extremely fast Python type checker and language server</title>
       <link>https://astral.sh/blog/ty-1.0</link>
       <guid>https://lobste.rs/s/iwhqyc</guid>
@@ -143,17 +121,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>python</category>
       <category>release</category>
-    </item>
-    <item>
-      <title>age and post-quantum cryptography</title>
-      <link>https://age-encryption.org/pq-warning</link>
-      <guid>https://lobste.rs/s/r3jksp</guid>
-      <author>age-encryption.org via asymmetric</author>
-      <pubDate>Tue, 01 Dec 2026 08:56:05 -0600</pubDate>
-      <comments>https://lobste.rs/s/r3jksp/age_post_quantum_cryptography</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/r3jksp/age_post_quantum_cryptography"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>security</category>
-      <category>cryptography</category>
     </item>
     <item>
       <title>1.1.1.1 is a palindrome</title>
@@ -168,6 +135,17 @@
       <category>rust</category>
     </item>
     <item>
+      <title>age and post-quantum cryptography</title>
+      <link>https://age-encryption.org/pq-warning</link>
+      <guid>https://lobste.rs/s/r3jksp</guid>
+      <author>age-encryption.org via asymmetric</author>
+      <pubDate>Tue, 01 Dec 2026 08:56:05 -0600</pubDate>
+      <comments>https://lobste.rs/s/r3jksp/age_post_quantum_cryptography</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/r3jksp/age_post_quantum_cryptography"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>security</category>
+      <category>cryptography</category>
+    </item>
+    <item>
       <title>I can’t type Hindustani into my terminal emulator, and that makes me very sad</title>
       <link>https://ankursethi.com/blog/terminal-emulators-complex-scripts/</link>
       <guid>https://lobste.rs/s/o2hrj6</guid>
@@ -177,27 +155,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>culture</category>
       <category>a11y</category>
-    </item>
-    <item>
-      <title>Minisign 2 is here</title>
-      <link>https://00f.net/2026/12/04/minisign2/</link>
-      <guid>https://lobste.rs/s/iczq80</guid>
-      <author>00f.net via trousers</author>
-      <pubDate>Sat, 05 Dec 2026 15:49:17 -0600</pubDate>
-      <comments>https://lobste.rs/s/iczq80/minisign_2_is_here</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iczq80/minisign_2_is_here"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>cryptography</category>
-    </item>
-    <item>
-      <title>Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free</title>
-      <link>https://www.cs.cmu.edu/learn/index</link>
-      <guid>https://lobste.rs/s/nahfmq</guid>
-      <author>cs.cmu.edu via asteroid</author>
-      <pubDate>Mon, 30 Nov 2026 10:40:55 -0600</pubDate>
-      <comments>https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>compsci</category>
-      <category>education</category>
     </item>
     <item>
       <title>How I almost found the eMudhra d=4 Private Key</title>
@@ -218,16 +175,6 @@
       <comments>https://lobste.rs/s/9brqxl/software_purpose_built_for_nix</comments>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9brqxl/software_purpose_built_for_nix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>nix</category>
-    </item>
-    <item>
-      <title>Now It Can Be Told</title>
-      <link>https://scottaaronson.blog/?p=10405</link>
-      <guid>https://lobste.rs/s/jm6vtf</guid>
-      <author>scottaaronson.blog via aphaelion</author>
-      <pubDate>Mon, 30 Nov 2026 14:51:01 -0600</pubDate>
-      <comments>https://lobste.rs/s/jm6vtf/now_it_can_be_told</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jm6vtf/now_it_can_be_told"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>cryptography</category>
     </item>
     <item>
       <title>An OS with no threads - The Actor Model</title>
@@ -252,26 +199,79 @@
       <category>mac</category>
     </item>
     <item>
-      <title>The Math Behind Counter-Strike Surfing</title>
-      <link>https://healeycodes.com/the-math-behind-counter-strike-surfing</link>
-      <guid>https://lobste.rs/s/8tyiy7</guid>
-      <author>healeycodes.com via ettolrach</author>
-      <pubDate>Mon, 30 Nov 2026 07:58:44 -0600</pubDate>
-      <comments>https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>math</category>
-      <category>games</category>
+      <title>Hare 0.26.3 released</title>
+      <link>https://harelang.org/blog/2026-12-01-hare-0.26.3-released/</link>
+      <guid>https://lobste.rs/s/ilslmt</guid>
+      <author>harelang.org via seb</author>
+      <pubDate>Tue, 01 Dec 2026 21:05:05 -0600</pubDate>
+      <comments>https://lobste.rs/s/ilslmt/hare_0_26_3_released</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ilslmt/hare_0_26_3_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>release</category>
+      <category>programming</category>
     </item>
     <item>
-      <title>The Last Human Release of SQLite</title>
-      <link>https://hackernoon.com/the-last-human-release-of-sqlite</link>
-      <guid>https://lobste.rs/s/cljmxt</guid>
-      <author>hackernoon.com via ahobson</author>
-      <pubDate>Sun, 06 Dec 2026 15:35:36 -0600</pubDate>
-      <comments>https://lobste.rs/s/cljmxt/last_human_release_sqlite</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cljmxt/last_human_release_sqlite"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>person</category>
-      <category>databases</category>
+      <title>An interactive reading of the leaked Windows XP source code</title>
+      <link>https://lr0.org/blog/p/winxp/</link>
+      <guid>https://lobste.rs/s/9evvol</guid>
+      <author>lr0.org via dgv</author>
+      <pubDate>Thu, 03 Dec 2026 13:04:00 -0600</pubDate>
+      <comments>https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>windows</category>
+      <category>historical</category>
+    </item>
+    <item>
+      <title>Continuwuity v26.11.0</title>
+      <link>https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0</link>
+      <guid>https://lobste.rs/s/qn9kvg</guid>
+      <author>forgejo.ellis.link by JadedBlueEyes</author>
+      <pubDate>Wed, 02 Dec 2026 07:26:41 -0600</pubDate>
+      <comments>https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>release</category>
+      <category>distributed</category>
+    </item>
+    <item>
+      <title>Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop</title>
+      <link>https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/</link>
+      <guid>https://lobste.rs/s/cytisv</guid>
+      <author>kyle.cascade.family via coxley</author>
+      <pubDate>Wed, 02 Dec 2026 21:49:09 -0600</pubDate>
+      <comments>https://lobste.rs/s/cytisv/solving_1_billion_concurrent</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cytisv/solving_1_billion_concurrent"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>networking</category>
+    </item>
+    <item>
+      <title>Embedded Rust from Scratch</title>
+      <link>https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html</link>
+      <guid>https://lobste.rs/s/m5f4ly</guid>
+      <author>rodrigodd.github.io via dimonomid</author>
+      <pubDate>Sun, 06 Dec 2026 00:52:30 -0600</pubDate>
+      <comments>https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>hardware</category>
+      <category>rust</category>
+    </item>
+    <item>
+      <title>Sans AI reads fine to AI. It doesn't read at all to me</title>
+      <link>https://xogium.me/sans-ai-reads-fine-to-ai</link>
+      <guid>https://lobste.rs/s/zvdlk0</guid>
+      <author>xogium.me via ettolrach</author>
+      <pubDate>Mon, 07 Dec 2026 07:32:28 -0600</pubDate>
+      <comments>https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>a11y</category>
+    </item>
+    <item>
+      <title>Aseprite Model Maker 3D</title>
+      <link>https://puszke.itch.io/asepritemodelmaker</link>
+      <guid>https://lobste.rs/s/lzzjns</guid>
+      <author>puszke.itch.io via linkdd</author>
+      <pubDate>Sun, 06 Dec 2026 00:13:39 -0600</pubDate>
+      <comments>https://lobste.rs/s/lzzjns/aseprite_model_maker_3d</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/lzzjns/aseprite_model_maker_3d"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>games</category>
+      <category>art</category>
     </item>
   </channel>
 </rss>
