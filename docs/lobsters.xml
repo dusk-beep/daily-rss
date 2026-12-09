@@ -29,17 +29,6 @@
       <category>security</category>
     </item>
     <item>
-      <title>Take care redacting WebP images</title>
-      <link>https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html</link>
-      <guid>https://lobste.rs/s/pyhph5</guid>
-      <author>octet-stream.net by thombles</author>
-      <pubDate>Wed, 02 Dec 2026 01:16:08 -0600</pubDate>
-      <comments>https://lobste.rs/s/pyhph5/take_care_redacting_webp_images</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pyhph5/take_care_redacting_webp_images"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>privacy</category>
-      <category>graphics</category>
-    </item>
-    <item>
       <title>NixOS 26.11 released</title>
       <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
       <guid>https://lobste.rs/s/pqbxd3</guid>
@@ -115,6 +104,16 @@
       <category>a11y</category>
     </item>
     <item>
+      <title>Sans AI reads fine to AI. It doesn't read at all to me</title>
+      <link>https://xogium.me/sans-ai-reads-fine-to-ai</link>
+      <guid>https://lobste.rs/s/zvdlk0</guid>
+      <author>xogium.me via ettolrach</author>
+      <pubDate>Mon, 07 Dec 2026 07:32:28 -0600</pubDate>
+      <comments>https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>a11y</category>
+    </item>
+    <item>
       <title>How I almost found the eMudhra d=4 Private Key</title>
       <link>https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</link>
       <guid>https://lobste.rs/s/rwi43l</guid>
@@ -133,16 +132,6 @@
       <comments>https://lobste.rs/s/9brqxl/software_purpose_built_for_nix</comments>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9brqxl/software_purpose_built_for_nix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>nix</category>
-    </item>
-    <item>
-      <title>Sans AI reads fine to AI. It doesn't read at all to me</title>
-      <link>https://xogium.me/sans-ai-reads-fine-to-ai</link>
-      <guid>https://lobste.rs/s/zvdlk0</guid>
-      <author>xogium.me via ettolrach</author>
-      <pubDate>Mon, 07 Dec 2026 07:32:28 -0600</pubDate>
-      <comments>https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>a11y</category>
     </item>
     <item>
       <title>An OS with no threads - The Actor Model</title>
@@ -164,17 +153,6 @@
       <pubDate>Mon, 07 Dec 2026 09:58:54 -0600</pubDate>
       <comments>https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book</comments>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>programming</category>
-    </item>
-    <item>
-      <title>Hare 0.26.3 released</title>
-      <link>https://harelang.org/blog/2026-12-01-hare-0.26.3-released/</link>
-      <guid>https://lobste.rs/s/ilslmt</guid>
-      <author>harelang.org via seb</author>
-      <pubDate>Tue, 01 Dec 2026 21:05:05 -0600</pubDate>
-      <comments>https://lobste.rs/s/ilslmt/hare_0_26_3_released</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ilslmt/hare_0_26_3_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>release</category>
       <category>programming</category>
     </item>
     <item>
@@ -242,16 +220,6 @@
       <category>art</category>
     </item>
     <item>
-      <title>The Cabinet of Keyboard Curiosities</title>
-      <link>https://www.datagubbe.se/keycurcab/</link>
-      <guid>https://lobste.rs/s/m91a8e</guid>
-      <author>datagubbe.se via kryptiskt</author>
-      <pubDate>Wed, 02 Dec 2026 03:04:44 -0600</pubDate>
-      <comments>https://lobste.rs/s/m91a8e/cabinet_keyboard_curiosities</comments>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m91a8e/cabinet_keyboard_curiosities"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>hardware</category>
-    </item>
-    <item>
       <title>Gödel’s letter to von Neumann (1956)</title>
       <link>https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf</link>
       <guid>https://lobste.rs/s/7v6byd</guid>
@@ -266,6 +234,16 @@ no sense to think more about the problem”&lt;/p&gt;
       <category>math</category>
     </item>
     <item>
+      <title>The Cabinet of Keyboard Curiosities</title>
+      <link>https://www.datagubbe.se/keycurcab/</link>
+      <guid>https://lobste.rs/s/m91a8e</guid>
+      <author>datagubbe.se via kryptiskt</author>
+      <pubDate>Wed, 02 Dec 2026 03:04:44 -0600</pubDate>
+      <comments>https://lobste.rs/s/m91a8e/cabinet_keyboard_curiosities</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m91a8e/cabinet_keyboard_curiosities"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>hardware</category>
+    </item>
+    <item>
       <title>Implementing 128-bit atomics in Cranelift</title>
       <link>https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/</link>
       <guid>https://lobste.rs/s/51e1sh</guid>
@@ -275,6 +253,28 @@ no sense to think more about the problem”&lt;/p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/51e1sh/implementing_128_bit_atomics_cranelift"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>rust</category>
       <category>compilers</category>
+    </item>
+    <item>
+      <title>The Demise of Deno</title>
+      <link>https://kitsonkelly.com/posts/demise-of-deno</link>
+      <guid>https://lobste.rs/s/ikt7eo</guid>
+      <author>kitsonkelly.com via hongminhee</author>
+      <pubDate>Thu, 03 Dec 2026 09:23:49 -0600</pubDate>
+      <comments>https://lobste.rs/s/ikt7eo/demise_deno</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ikt7eo/demise_deno"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>javascript</category>
+    </item>
+    <item>
+      <title>Snapshot tests in Gleam: smarter testing, less work</title>
+      <link>https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW</link>
+      <guid>https://lobste.rs/s/xeds0u</guid>
+      <author>youtu.be by giacomo_cavalieri</author>
+      <pubDate>Sat, 05 Dec 2026 01:20:33 -0600</pubDate>
+      <comments>https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>video</category>
+      <category>testing</category>
+      <category>gleam</category>
     </item>
   </channel>
 </rss>
