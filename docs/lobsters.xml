@@ -18,17 +18,6 @@
   <category>security</category>
 </item>
 <item>
-  <title>NixOS 26.11 released</title>
-  <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
-  <guid>https://lobste.rs/s/pqbxd3</guid>
-  <author>nixos.org via hugoarnal</author>
-  <pubDate>Thu, 03 Dec 2026 04:40:52 -0600</pubDate>
-  <comments>https://lobste.rs/s/pqbxd3/nixos_26_11_released</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pqbxd3/nixos_26_11_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>release</category>
-  <category>nix</category>
-</item>
-<item>
   <title>Rex is now available to everyone</title>
   <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
   <guid>https://lobste.rs/s/hfgpx2</guid>
@@ -92,14 +81,14 @@
   <category>a11y</category>
 </item>
 <item>
-  <title>Software purpose built for Nix</title>
-  <link>https://fzakaria.com/2026/12/04/software-purpose-built-for-nix</link>
-  <guid>https://lobste.rs/s/9brqxl</guid>
-  <author>fzakaria.com via diktomat</author>
-  <pubDate>Sat, 05 Dec 2026 01:57:55 -0600</pubDate>
-  <comments>https://lobste.rs/s/9brqxl/software_purpose_built_for_nix</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9brqxl/software_purpose_built_for_nix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>nix</category>
+  <title>Proofs for free</title>
+  <link>https://elm-lang.org/news/proofs-for-free</link>
+  <guid>https://lobste.rs/s/rdrc21</guid>
+  <author>elm-lang.org via giacomo_cavalieri</author>
+  <pubDate>Wed, 09 Dec 2026 08:33:41 -0600</pubDate>
+  <comments>https://lobste.rs/s/rdrc21/proofs_for_free</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rdrc21/proofs_for_free"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>programming</category>
 </item>
 <item>
   <title>How I almost found the eMudhra d=4 Private Key</title>
@@ -112,6 +101,16 @@
   <category>cryptography</category>
 </item>
 <item>
+  <title>Software purpose built for Nix</title>
+  <link>https://fzakaria.com/2026/12/04/software-purpose-built-for-nix</link>
+  <guid>https://lobste.rs/s/9brqxl</guid>
+  <author>fzakaria.com via diktomat</author>
+  <pubDate>Sat, 05 Dec 2026 01:57:55 -0600</pubDate>
+  <comments>https://lobste.rs/s/9brqxl/software_purpose_built_for_nix</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9brqxl/software_purpose_built_for_nix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>nix</category>
+</item>
+<item>
   <title>The Tech Stack for My First Book</title>
   <link>https://refactoringenglish.com/blog/tech-stack-first-book/</link>
   <guid>https://lobste.rs/s/kffzv8</guid>
@@ -122,14 +121,15 @@
   <category>programming</category>
 </item>
 <item>
-  <title>Proofs for free</title>
-  <link>https://elm-lang.org/news/proofs-for-free</link>
-  <guid>https://lobste.rs/s/rdrc21</guid>
-  <author>elm-lang.org via giacomo_cavalieri</author>
-  <pubDate>Wed, 09 Dec 2026 08:33:41 -0600</pubDate>
-  <comments>https://lobste.rs/s/rdrc21/proofs_for_free</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rdrc21/proofs_for_free"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>programming</category>
+  <title>Making rustc faster with TPDE</title>
+  <link>https://technop.org/blog/tpde/</link>
+  <guid>https://lobste.rs/s/xtgdzi</guid>
+  <author>technop.org via itamarst</author>
+  <pubDate>Tue, 08 Dec 2026 17:03:28 -0600</pubDate>
+  <comments>https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>rust</category>
+  <category>performance</category>
 </item>
 <item>
   <title>An OS with no threads - The Actor Model</title>
@@ -144,15 +144,14 @@
   <category>osdev</category>
 </item>
 <item>
-  <title>Making rustc faster with TPDE</title>
-  <link>https://technop.org/blog/tpde/</link>
-  <guid>https://lobste.rs/s/xtgdzi</guid>
-  <author>technop.org via itamarst</author>
-  <pubDate>Tue, 08 Dec 2026 17:03:28 -0600</pubDate>
-  <comments>https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>rust</category>
-  <category>performance</category>
+  <title>Neovim 0.13: Multicursor, Remote-SSH, vim.async</title>
+  <link>https://neovim.io/news/release-0.13/</link>
+  <guid>https://lobste.rs/s/caqnj4</guid>
+  <author>neovim.io via lukasmwerner</author>
+  <pubDate>Wed, 09 Dec 2026 12:36:16 -0600</pubDate>
+  <comments>https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>editors</category>
 </item>
 <item>
   <title>Zig, C, Rust and Go: Which One for Which Job</title>
@@ -187,16 +186,6 @@
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>windows</category>
   <category>historical</category>
-</item>
-<item>
-  <title>Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop</title>
-  <link>https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/</link>
-  <guid>https://lobste.rs/s/cytisv</guid>
-  <author>kyle.cascade.family via coxley</author>
-  <pubDate>Wed, 02 Dec 2026 21:49:09 -0600</pubDate>
-  <comments>https://lobste.rs/s/cytisv/solving_1_billion_concurrent</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cytisv/solving_1_billion_concurrent"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>networking</category>
 </item>
 <item>
   <title>Embedded Rust from Scratch</title>
@@ -235,6 +224,18 @@ no sense to think more about the problem”&lt;/p&gt;
   <category>art</category>
 </item>
 <item>
+  <title>What is your personal infosec setup?</title>
+  <link>https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup</link>
+  <guid>https://lobste.rs/s/l9iu1f</guid>
+  <author> by dhruvp</author>
+  <pubDate>Wed, 09 Dec 2026 04:38:00 -0600</pubDate>
+  <comments>https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup</comments>
+  <description>&lt;p&gt;With all the recent breaches and lots more to come, what are you all doing for your personal security?&lt;/p&gt;
+</description>
+  <category>security</category>
+  <category>ask</category>
+</item>
+<item>
   <title>Finding a zero-day RCE in Zoom's custom video codec</title>
   <link>https://mrbruh.com/zoom/</link>
   <guid>https://lobste.rs/s/8fy0mt</guid>
@@ -243,6 +244,17 @@ no sense to think more about the problem”&lt;/p&gt;
   <comments>https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>security</category>
+</item>
+<item>
+  <title>The Last Human Release of SQLite</title>
+  <link>https://hackernoon.com/the-last-human-release-of-sqlite</link>
+  <guid>https://lobste.rs/s/cljmxt</guid>
+  <author>hackernoon.com via ahobson</author>
+  <pubDate>Sun, 06 Dec 2026 15:35:36 -0600</pubDate>
+  <comments>https://lobste.rs/s/cljmxt/last_human_release_sqlite</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cljmxt/last_human_release_sqlite"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>person</category>
+  <category>databases</category>
 </item>
 <item>
   <title>The Demise of Deno</title>
@@ -265,17 +277,6 @@ no sense to think more about the problem”&lt;/p&gt;
   <category>video</category>
   <category>testing</category>
   <category>gleam</category>
-</item>
-<item>
-  <title>The Last Human Release of SQLite</title>
-  <link>https://hackernoon.com/the-last-human-release-of-sqlite</link>
-  <guid>https://lobste.rs/s/cljmxt</guid>
-  <author>hackernoon.com via ahobson</author>
-  <pubDate>Sun, 06 Dec 2026 15:35:36 -0600</pubDate>
-  <comments>https://lobste.rs/s/cljmxt/last_human_release_sqlite</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cljmxt/last_human_release_sqlite"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>person</category>
-  <category>databases</category>
 </item>
   </channel>
 </rss>
