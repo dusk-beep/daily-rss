@@ -18,24 +18,14 @@
   <category>security</category>
 </item>
 <item>
-  <title>Rex is now available to everyone</title>
-  <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
-  <guid>https://lobste.rs/s/hfgpx2</guid>
-  <author>superlogical.com via philocalyst</author>
-  <pubDate>Thu, 03 Dec 2026 12:37:43 -0600</pubDate>
-  <comments>https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>release</category>
-</item>
-<item>
-  <title>Wax: A User-Friendly Syntax for WebAssembly</title>
-  <link>https://tarides.com/blog/2026-11-26-wax/</link>
-  <guid>https://lobste.rs/s/qdmolf</guid>
-  <author>tarides.com via rs86</author>
-  <pubDate>Thu, 03 Dec 2026 16:42:18 -0600</pubDate>
-  <comments>https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>wasm</category>
+  <title>Proofs for free</title>
+  <link>https://elm-lang.org/news/proofs-for-free</link>
+  <guid>https://lobste.rs/s/rdrc21</guid>
+  <author>elm-lang.org via giacomo_cavalieri</author>
+  <pubDate>Wed, 09 Dec 2026 08:33:41 -0600</pubDate>
+  <comments>https://lobste.rs/s/rdrc21/proofs_for_free</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rdrc21/proofs_for_free"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>programming</category>
 </item>
 <item>
   <title>Minisign 2 is here</title>
@@ -48,29 +38,6 @@
   <category>cryptography</category>
 </item>
 <item>
-  <title>1.1.1.1 is a palindrome</title>
-  <link>https://cachebag.sh/journal/palindrome/</link>
-  <guid>https://lobste.rs/s/fyhs2z</guid>
-  <author>cachebag.sh via fanf</author>
-  <pubDate>Thu, 03 Dec 2026 07:56:27 -0600</pubDate>
-  <comments>https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>linux</category>
-  <category>networking</category>
-  <category>rust</category>
-</item>
-<item>
-  <title>I can’t type Hindustani into my terminal emulator, and that makes me very sad</title>
-  <link>https://ankursethi.com/blog/terminal-emulators-complex-scripts/</link>
-  <guid>https://lobste.rs/s/o2hrj6</guid>
-  <author>ankursethi.com via josephjnk</author>
-  <pubDate>Thu, 03 Dec 2026 14:56:06 -0600</pubDate>
-  <comments>https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>culture</category>
-  <category>a11y</category>
-</item>
-<item>
   <title>Sans AI reads fine to AI. It doesn't read at all to me</title>
   <link>https://xogium.me/sans-ai-reads-fine-to-ai</link>
   <guid>https://lobste.rs/s/zvdlk0</guid>
@@ -81,24 +48,14 @@
   <category>a11y</category>
 </item>
 <item>
-  <title>Proofs for free</title>
-  <link>https://elm-lang.org/news/proofs-for-free</link>
-  <guid>https://lobste.rs/s/rdrc21</guid>
-  <author>elm-lang.org via giacomo_cavalieri</author>
-  <pubDate>Wed, 09 Dec 2026 08:33:41 -0600</pubDate>
-  <comments>https://lobste.rs/s/rdrc21/proofs_for_free</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rdrc21/proofs_for_free"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>programming</category>
-</item>
-<item>
-  <title>How I almost found the eMudhra d=4 Private Key</title>
-  <link>https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</link>
-  <guid>https://lobste.rs/s/rwi43l</guid>
-  <author>blog.hboeck.de via fanf</author>
-  <pubDate>Thu, 03 Dec 2026 16:33:57 -0600</pubDate>
-  <comments>https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>cryptography</category>
+  <title>Neovim 0.13: Multicursor, Remote-SSH, vim.async</title>
+  <link>https://neovim.io/news/release-0.13/</link>
+  <guid>https://lobste.rs/s/caqnj4</guid>
+  <author>neovim.io via lukasmwerner</author>
+  <pubDate>Wed, 09 Dec 2026 12:36:16 -0600</pubDate>
+  <comments>https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>editors</category>
 </item>
 <item>
   <title>Software purpose built for Nix</title>
@@ -119,6 +76,17 @@
   <comments>https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>programming</category>
+</item>
+<item>
+  <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
+  <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+  <guid>https://lobste.rs/s/ezlwzo</guid>
+  <author>blog.cloudflare.com via robalex</author>
+  <pubDate>Thu, 10 Dec 2026 07:34:29 -0600</pubDate>
+  <comments>https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>networking</category>
+  <category>law</category>
 </item>
 <item>
   <title>Making rustc faster with TPDE</title>
@@ -144,14 +112,14 @@
   <category>osdev</category>
 </item>
 <item>
-  <title>Neovim 0.13: Multicursor, Remote-SSH, vim.async</title>
-  <link>https://neovim.io/news/release-0.13/</link>
-  <guid>https://lobste.rs/s/caqnj4</guid>
-  <author>neovim.io via lukasmwerner</author>
-  <pubDate>Wed, 09 Dec 2026 12:36:16 -0600</pubDate>
-  <comments>https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>editors</category>
+  <title>libexpat and Sorona.xyz are not on the same team</title>
+  <link>https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/</link>
+  <guid>https://lobste.rs/s/dybvkn</guid>
+  <author>blog.hartwork.org via hanno</author>
+  <pubDate>Thu, 10 Dec 2026 07:45:45 -0600</pubDate>
+  <comments>https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
 </item>
 <item>
   <title>Zig, C, Rust and Go: Which One for Which Job</title>
@@ -177,17 +145,6 @@
   <category>practices</category>
 </item>
 <item>
-  <title>An interactive reading of the leaked Windows XP source code</title>
-  <link>https://lr0.org/blog/p/winxp/</link>
-  <guid>https://lobste.rs/s/9evvol</guid>
-  <author>lr0.org via dgv</author>
-  <pubDate>Thu, 03 Dec 2026 13:04:00 -0600</pubDate>
-  <comments>https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>windows</category>
-  <category>historical</category>
-</item>
-<item>
   <title>Embedded Rust from Scratch</title>
   <link>https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html</link>
   <guid>https://lobste.rs/s/m5f4ly</guid>
@@ -197,6 +154,18 @@
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>hardware</category>
   <category>rust</category>
+</item>
+<item>
+  <title>What is your personal infosec setup?</title>
+  <link>https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup</link>
+  <guid>https://lobste.rs/s/l9iu1f</guid>
+  <author> by dhruvp</author>
+  <pubDate>Wed, 09 Dec 2026 04:38:00 -0600</pubDate>
+  <comments>https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup</comments>
+  <description>&lt;p&gt;With all the recent breaches and lots more to come, what are you all doing for your personal security?&lt;/p&gt;
+</description>
+  <category>security</category>
+  <category>ask</category>
 </item>
 <item>
   <title>Gödel’s letter to von Neumann (1956)</title>
@@ -224,18 +193,6 @@ no sense to think more about the problem”&lt;/p&gt;
   <category>art</category>
 </item>
 <item>
-  <title>What is your personal infosec setup?</title>
-  <link>https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup</link>
-  <guid>https://lobste.rs/s/l9iu1f</guid>
-  <author> by dhruvp</author>
-  <pubDate>Wed, 09 Dec 2026 04:38:00 -0600</pubDate>
-  <comments>https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup</comments>
-  <description>&lt;p&gt;With all the recent breaches and lots more to come, what are you all doing for your personal security?&lt;/p&gt;
-</description>
-  <category>security</category>
-  <category>ask</category>
-</item>
-<item>
   <title>Finding a zero-day RCE in Zoom's custom video codec</title>
   <link>https://mrbruh.com/zoom/</link>
   <guid>https://lobste.rs/s/8fy0mt</guid>
@@ -257,16 +214,6 @@ no sense to think more about the problem”&lt;/p&gt;
   <category>databases</category>
 </item>
 <item>
-  <title>The Demise of Deno</title>
-  <link>https://kitsonkelly.com/posts/demise-of-deno</link>
-  <guid>https://lobste.rs/s/ikt7eo</guid>
-  <author>kitsonkelly.com via hongminhee</author>
-  <pubDate>Thu, 03 Dec 2026 09:23:49 -0600</pubDate>
-  <comments>https://lobste.rs/s/ikt7eo/demise_deno</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ikt7eo/demise_deno"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>javascript</category>
-</item>
-<item>
   <title>Snapshot tests in Gleam: smarter testing, less work</title>
   <link>https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW</link>
   <guid>https://lobste.rs/s/xeds0u</guid>
@@ -277,6 +224,61 @@ no sense to think more about the problem”&lt;/p&gt;
   <category>video</category>
   <category>testing</category>
   <category>gleam</category>
+</item>
+<item>
+  <title>Who compiled the compiler? Verifying the OCaml bootstrap</title>
+  <link>https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/</link>
+  <guid>https://lobste.rs/s/nx1gyj</guid>
+  <author>lexifi.com via tjammer</author>
+  <pubDate>Tue, 08 Dec 2026 14:27:03 -0600</pubDate>
+  <comments>https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>ml</category>
+  <category>plt</category>
+</item>
+<item>
+  <title>Security incident follow-up</title>
+  <link>https://hex.pm/blog/security-incident-follow-up</link>
+  <guid>https://lobste.rs/s/kyajp0</guid>
+  <author>hex.pm via pushcx</author>
+  <pubDate>Mon, 07 Dec 2026 10:25:49 -0600</pubDate>
+  <comments>https://lobste.rs/s/kyajp0/security_incident_follow_up</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kyajp0/security_incident_follow_up"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+  <category>erlang</category>
+  <category>elixir</category>
+  <category>gleam</category>
+</item>
+<item>
+  <title>Unpatched critical vulnerabilities in orjson</title>
+  <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
+  <guid>https://lobste.rs/s/ovxbaa</guid>
+  <author>blog.trailofbits.com via jo3_l</author>
+  <pubDate>Thu, 10 Dec 2026 09:16:49 -0600</pubDate>
+  <comments>https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>python</category>
+  <category>security</category>
+</item>
+<item>
+  <title>The x86-64 levels do not match the hardware</title>
+  <link>https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/</link>
+  <guid>https://lobste.rs/s/bgxpyc</guid>
+  <author>lemire.me via fanf</author>
+  <pubDate>Thu, 10 Dec 2026 11:56:27 -0600</pubDate>
+  <comments>https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>assembly</category>
+</item>
+<item>
+  <title>What are the filter / map / reduce of error handling?</title>
+  <link>https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/</link>
+  <guid>https://lobste.rs/s/s0vewy</guid>
+  <author>ryelang.org by refaktor</author>
+  <pubDate>Sun, 06 Dec 2026 12:51:47 -0600</pubDate>
+  <comments>https://lobste.rs/s/s0vewy/what_are_filter_map_reduce_error_handling</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/s0vewy/what_are_filter_map_reduce_error_handling"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>plt</category>
 </item>
   </channel>
 </rss>
