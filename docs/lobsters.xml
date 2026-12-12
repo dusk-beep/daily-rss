@@ -28,6 +28,17 @@
   <category>programming</category>
 </item>
 <item>
+  <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
+  <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+  <guid>https://lobste.rs/s/ezlwzo</guid>
+  <author>blog.cloudflare.com via robalex</author>
+  <pubDate>Thu, 10 Dec 2026 07:34:29 -0600</pubDate>
+  <comments>https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>networking</category>
+  <category>law</category>
+</item>
+<item>
   <title>Minisign 2 is here</title>
   <link>https://00f.net/2026/12/04/minisign2/</link>
   <guid>https://lobste.rs/s/iczq80</guid>
@@ -48,6 +59,30 @@
   <category>editors</category>
 </item>
 <item>
+  <title>God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems</title>
+  <link>https://eaton-works.com/2026/12/10/god-mode-at-the-border/</link>
+  <guid>https://lobste.rs/s/bxl8wi</guid>
+  <author>eaton-works.com via unlobito</author>
+  <pubDate>Thu, 10 Dec 2026 13:51:39 -0600</pubDate>
+  <comments>https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+</item>
+<item>
+  <title>jank is being renamed to ClojureNative</title>
+  <link>https://jank-lang.org/blog/2026-12-11-clojurenative/</link>
+  <guid>https://lobste.rs/s/dghvwf</guid>
+  <author>jank-lang.org by jeaye</author>
+  <pubDate>Fri, 11 Dec 2026 12:09:58 -0600</pubDate>
+  <comments>https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>lisp</category>
+  <category>compilers</category>
+  <category>c++</category>
+  <category>clojure</category>
+  <category>plt</category>
+</item>
+<item>
   <title>Sans AI reads fine to AI. It doesn't read at all to me</title>
   <link>https://xogium.me/sans-ai-reads-fine-to-ai</link>
   <guid>https://lobste.rs/s/zvdlk0</guid>
@@ -56,17 +91,6 @@
   <comments>https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>a11y</category>
-</item>
-<item>
-  <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
-  <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
-  <guid>https://lobste.rs/s/ezlwzo</guid>
-  <author>blog.cloudflare.com via robalex</author>
-  <pubDate>Thu, 10 Dec 2026 07:34:29 -0600</pubDate>
-  <comments>https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>networking</category>
-  <category>law</category>
 </item>
 <item>
   <title>libexpat and Sorona.xyz are not on the same team</title>
@@ -99,6 +123,18 @@
   <category>programming</category>
 </item>
 <item>
+  <title>Servo 0.9.0 (or November in Servo)</title>
+  <link>https://servo.org/blog/2026/12/11/servo-0.9.0-release/</link>
+  <guid>https://lobste.rs/s/9jz5ix</guid>
+  <author>servo.org via joshsharp</author>
+  <pubDate>Fri, 11 Dec 2026 05:58:35 -0600</pubDate>
+  <comments>https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>browsers</category>
+  <category>release</category>
+  <category>rust</category>
+</item>
+<item>
   <title>Making rustc faster with TPDE</title>
   <link>https://technop.org/blog/tpde/</link>
   <guid>https://lobste.rs/s/xtgdzi</guid>
@@ -110,16 +146,35 @@
   <category>performance</category>
 </item>
 <item>
-  <title>An OS with no threads - The Actor Model</title>
-  <link>https://www.timdbg.com/posts/dbgos-actor-model/</link>
-  <guid>https://lobste.rs/s/kr9sku</guid>
-  <author>timdbg.com via xyproto</author>
-  <pubDate>Fri, 04 Dec 2026 06:13:36 -0600</pubDate>
-  <comments>https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>compsci</category>
-  <category>rust</category>
-  <category>osdev</category>
+  <title>The x86-64 levels do not match the hardware</title>
+  <link>https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/</link>
+  <guid>https://lobste.rs/s/bgxpyc</guid>
+  <author>lemire.me via fanf</author>
+  <pubDate>Thu, 10 Dec 2026 11:56:27 -0600</pubDate>
+  <comments>https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>assembly</category>
+</item>
+<item>
+  <title>Unpatched critical vulnerabilities in orjson</title>
+  <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
+  <guid>https://lobste.rs/s/ovxbaa</guid>
+  <author>blog.trailofbits.com via jo3_l</author>
+  <pubDate>Thu, 10 Dec 2026 09:16:49 -0600</pubDate>
+  <comments>https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>python</category>
+  <category>security</category>
+</item>
+<item>
+  <title>Formal Methods Theater</title>
+  <link>https://buttondown.com/hillelwayne/archive/formal-methods-theater/</link>
+  <guid>https://lobste.rs/s/dzwut4</guid>
+  <author>buttondown.com via fanf</author>
+  <pubDate>Thu, 10 Dec 2026 19:32:30 -0600</pubDate>
+  <comments>https://lobste.rs/s/dzwut4/formal_methods_theater</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dzwut4/formal_methods_theater"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>formalmethods</category>
 </item>
 <item>
   <title>Zig, C, Rust and Go: Which One for Which Job</title>
@@ -133,6 +188,17 @@
   <category>go</category>
   <category>rust</category>
   <category>zig</category>
+</item>
+<item>
+  <title>A 10x faster Hebrew Date algorithm</title>
+  <link>https://www.benjoffe.com/fast-hebrew-date</link>
+  <guid>https://lobste.rs/s/kv2avv</guid>
+  <author>benjoffe.com by benjoffe</author>
+  <pubDate>Thu, 10 Dec 2026 15:14:46 -0600</pubDate>
+  <comments>https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>c++</category>
+  <category>performance</category>
 </item>
 <item>
   <title>Document Everything</title>
@@ -157,14 +223,16 @@
   <category>ask</category>
 </item>
 <item>
-  <title>The x86-64 levels do not match the hardware</title>
-  <link>https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/</link>
-  <guid>https://lobste.rs/s/bgxpyc</guid>
-  <author>lemire.me via fanf</author>
-  <pubDate>Thu, 10 Dec 2026 11:56:27 -0600</pubDate>
-  <comments>https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>assembly</category>
+  <title>Rebuild What, Exactly?</title>
+  <link>https://samhenri.gold/blog/20261209-rebuild-what-exactly/</link>
+  <guid>https://lobste.rs/s/d11dew</guid>
+  <author>samhenri.gold via krinkle</author>
+  <pubDate>Thu, 10 Dec 2026 05:42:37 -0600</pubDate>
+  <comments>https://lobste.rs/s/d11dew/rebuild_what_exactly</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/d11dew/rebuild_what_exactly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>ios</category>
+  <category>mac</category>
+  <category>building-ai-tooling</category>
 </item>
 <item>
   <title>Embedded Rust from Scratch</title>
@@ -176,17 +244,6 @@
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>hardware</category>
   <category>rust</category>
-</item>
-<item>
-  <title>Unpatched critical vulnerabilities in orjson</title>
-  <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
-  <guid>https://lobste.rs/s/ovxbaa</guid>
-  <author>blog.trailofbits.com via jo3_l</author>
-  <pubDate>Thu, 10 Dec 2026 09:16:49 -0600</pubDate>
-  <comments>https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>python</category>
-  <category>security</category>
 </item>
 <item>
   <title>Gödel’s letter to von Neumann (1956)</title>
@@ -203,6 +260,16 @@ no sense to think more about the problem”&lt;/p&gt;
   <category>math</category>
 </item>
 <item>
+  <title>VAGUE Desktop Project</title>
+  <link>https://vague-desktop.org/</link>
+  <guid>https://lobste.rs/s/loe1wi</guid>
+  <author>vague-desktop.org via lorddimwit</author>
+  <pubDate>Thu, 10 Dec 2026 15:43:13 -0600</pubDate>
+  <comments>https://lobste.rs/s/loe1wi/vague_desktop_project</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/loe1wi/vague_desktop_project"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>unix</category>
+</item>
+<item>
   <title>Aseprite Model Maker 3D</title>
   <link>https://puszke.itch.io/asepritemodelmaker</link>
   <guid>https://lobste.rs/s/lzzjns</guid>
@@ -212,72 +279,6 @@ no sense to think more about the problem”&lt;/p&gt;
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/lzzjns/aseprite_model_maker_3d"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>games</category>
   <category>art</category>
-</item>
-<item>
-  <title>God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems</title>
-  <link>https://eaton-works.com/2026/12/10/god-mode-at-the-border/</link>
-  <guid>https://lobste.rs/s/bxl8wi</guid>
-  <author>eaton-works.com via unlobito</author>
-  <pubDate>Thu, 10 Dec 2026 13:51:39 -0600</pubDate>
-  <comments>https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>security</category>
-</item>
-<item>
-  <title>Finding a zero-day RCE in Zoom's custom video codec</title>
-  <link>https://mrbruh.com/zoom/</link>
-  <guid>https://lobste.rs/s/8fy0mt</guid>
-  <author>mrbruh.com via mtlynch</author>
-  <pubDate>Mon, 07 Dec 2026 19:29:41 -0600</pubDate>
-  <comments>https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>security</category>
-</item>
-<item>
-  <title>Rebuild What, Exactly?</title>
-  <link>https://samhenri.gold/blog/20261209-rebuild-what-exactly/</link>
-  <guid>https://lobste.rs/s/d11dew</guid>
-  <author>samhenri.gold via krinkle</author>
-  <pubDate>Thu, 10 Dec 2026 05:42:37 -0600</pubDate>
-  <comments>https://lobste.rs/s/d11dew/rebuild_what_exactly</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/d11dew/rebuild_what_exactly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>ios</category>
-  <category>mac</category>
-  <category>building-ai-tooling</category>
-</item>
-<item>
-  <title>The Last Human Release of SQLite</title>
-  <link>https://hackernoon.com/the-last-human-release-of-sqlite</link>
-  <guid>https://lobste.rs/s/cljmxt</guid>
-  <author>hackernoon.com via ahobson</author>
-  <pubDate>Sun, 06 Dec 2026 15:35:36 -0600</pubDate>
-  <comments>https://lobste.rs/s/cljmxt/last_human_release_sqlite</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cljmxt/last_human_release_sqlite"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>person</category>
-  <category>databases</category>
-</item>
-<item>
-  <title>Who compiled the compiler? Verifying the OCaml bootstrap</title>
-  <link>https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/</link>
-  <guid>https://lobste.rs/s/nx1gyj</guid>
-  <author>lexifi.com via tjammer</author>
-  <pubDate>Tue, 08 Dec 2026 14:27:03 -0600</pubDate>
-  <comments>https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>ml</category>
-  <category>plt</category>
-</item>
-<item>
-  <title>Snapshot tests in Gleam: smarter testing, less work</title>
-  <link>https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW</link>
-  <guid>https://lobste.rs/s/xeds0u</guid>
-  <author>youtu.be by giacomo_cavalieri</author>
-  <pubDate>Sat, 05 Dec 2026 01:20:33 -0600</pubDate>
-  <comments>https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>video</category>
-  <category>testing</category>
-  <category>gleam</category>
 </item>
   </channel>
 </rss>
