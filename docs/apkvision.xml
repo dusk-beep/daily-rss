@@ -12,7 +12,7 @@
 	<atom:link href="https://apkvision.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://apkvision.org/</link>
 	<description></description>
-	<lastBuildDate>Fri, 11 Dec 2026 20:36:12 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 12 Dec 2026 09:42:41 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=6.6.12</generator>
 	<item>
+		<title>Tokyo Xanadu eX+</title>
+		<link>https://apkvision.org/games/role-playing/tokyo-xanadu-ex-136420/</link>
+					<comments>https://apkvision.org/games/role-playing/tokyo-xanadu-ex-136420/#comments</comments>
+		
+		<dc:creator><![CDATA[ApkVision]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 11:19:50 +0000</pubDate>
+				<category><![CDATA[Role Playing]]></category>
+		<guid isPermaLink="false">https://apkvision.org/?p=136420</guid>
+
+					<description><![CDATA[<p><img width="1024" height="1024" src="https://apkvision.org/wp-content/uploads/2026/12/tokyo-xanadu-ex.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Tokyo Xanadu Ex" decoding="async" fetchpriority="high" loading="lazy" />Tokyo Xanadu eX+ is an action RPG that blends modern Japanese school life with supernatural adventures. Follow Kou Tokisaka, a high school student who discovers a mysterious alternate dimension known as the Eclipse. Explore the city of Morimiya, build friendships, and enter dangerous dungeons filled with terrifying creatures and powerful bosses. Master fast-paced real-time combat,</p>
+<p><a href="https://apkvision.org/games/role-playing/tokyo-xanadu-ex-136420/">Tokyo Xanadu eX+</a></p>
+]]></description>
+		
+					<wfw:commentRss>https://apkvision.org/games/role-playing/tokyo-xanadu-ex-136420/feed/</wfw:commentRss>
+			<slash:comments>35</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>FlatOut 2</title>
 		<link>https://apkvision.org/games/racing/flatout-2-136418/</link>
 					<comments>https://apkvision.org/games/racing/flatout-2-136418/#comments</comments>
@@ -30,12 +49,12 @@
 		<category><![CDATA[Offline]]></category>
 		<guid isPermaLink="false">https://apkvision.org/?p=136418</guid>
 
-					<description><![CDATA[<p><img width="560" height="560" src="https://apkvision.org/wp-content/uploads/2026/12/flatout_2-square.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Flatout 2 Square" decoding="async" fetchpriority="high" loading="lazy" />FlatOut 2 is an adrenaline-fueled arcade racing game that combines high-speed competition with spectacular vehicular destruction. Players take part in intense races across a variety of environments, from city streets and industrial zones to dusty countryside tracks, where aggressive driving and crashing into opponents are just as important as crossing the finish line. Featuring a</p>
+					<description><![CDATA[<p><img width="560" height="560" src="https://apkvision.org/wp-content/uploads/2026/12/flatout_2-square.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Flatout 2 Square" decoding="async" loading="lazy" />FlatOut 2 is an adrenaline-fueled arcade racing game that combines high-speed competition with spectacular vehicular destruction. Players take part in intense races across a variety of environments, from city streets and industrial zones to dusty countryside tracks, where aggressive driving and crashing into opponents are just as important as crossing the finish line. Featuring a</p>
 <p><a href="https://apkvision.org/games/racing/flatout-2-136418/">FlatOut 2</a></p>
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/racing/flatout-2-136418/feed/</wfw:commentRss>
-			<slash:comments>87</slash:comments>
+			<slash:comments>139</slash:comments>
 		
 		
 			</item>
@@ -54,7 +73,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/casual/pukey-goddess-shot-trick-136413/feed/</wfw:commentRss>
-			<slash:comments>236</slash:comments>
+			<slash:comments>336</slash:comments>
 		
 		
 			</item>
@@ -73,7 +92,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/sports/fight-night-champion-136409/feed/</wfw:commentRss>
-			<slash:comments>155</slash:comments>
+			<slash:comments>229</slash:comments>
 		
 		
 			</item>
@@ -93,7 +112,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/racing/need-for-speed-hot-pursuit-remastered-136407/feed/</wfw:commentRss>
-			<slash:comments>180</slash:comments>
+			<slash:comments>244</slash:comments>
 		
 		
 			</item>
@@ -112,7 +131,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/horn-136405/feed/</wfw:commentRss>
-			<slash:comments>88</slash:comments>
+			<slash:comments>104</slash:comments>
 		
 		
 			</item>
@@ -131,7 +150,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/simulation/coffee-talk-episode-2-hibiscus-butterfly-136415/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>12</slash:comments>
 		
 		
 			</item>
@@ -150,7 +169,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/drakengard-3-136403/feed/</wfw:commentRss>
-			<slash:comments>82</slash:comments>
+			<slash:comments>101</slash:comments>
 		
 		
 			</item>
@@ -170,7 +189,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/mortal-kombat-1-136400/feed/</wfw:commentRss>
-			<slash:comments>476</slash:comments>
+			<slash:comments>498</slash:comments>
 		
 		
 			</item>
@@ -191,7 +210,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/doom-eternal-136229/feed/</wfw:commentRss>
-			<slash:comments>228</slash:comments>
+			<slash:comments>234</slash:comments>
 		
 		
 			</item>
@@ -211,7 +230,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/racing/burnout-paradise-remastered-136397/feed/</wfw:commentRss>
-			<slash:comments>268</slash:comments>
+			<slash:comments>299</slash:comments>
 		
 		
 			</item>
@@ -231,7 +250,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/bomb-rush-cyberfunk-136392/feed/</wfw:commentRss>
-			<slash:comments>141</slash:comments>
+			<slash:comments>153</slash:comments>
 		
 		
 			</item>
@@ -250,7 +269,26 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/mouthwashing-136394/feed/</wfw:commentRss>
-			<slash:comments>116</slash:comments>
+			<slash:comments>119</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>P.T.</title>
+		<link>https://apkvision.org/games/action/p-t-136411/</link>
+					<comments>https://apkvision.org/games/action/p-t-136411/#comments</comments>
+		
+		<dc:creator><![CDATA[ApkVision]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 00:30:24 +0000</pubDate>
+				<category><![CDATA[Action]]></category>
+		<guid isPermaLink="false">https://apkvision.org/?p=136411</guid>
+
+					<description><![CDATA[<p><img width="512" height="512" src="https://apkvision.org/wp-content/uploads/2026/12/p-t.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="P T" decoding="async" loading="lazy" />P.T. is a first-person psychological horror game developed by Kojima Productions as a playable teaser for the canceled Silent Hills project. Explore a mysterious house where the same hallway repeats endlessly, with each loop revealing new disturbing details and supernatural events. Solve cryptic puzzles, uncover hidden clues, and survive terrifying encounters with a ghostly presence</p>
+<p><a href="https://apkvision.org/games/action/p-t-136411/">P.T.</a></p>
+]]></description>
+		
+					<wfw:commentRss>https://apkvision.org/games/action/p-t-136411/feed/</wfw:commentRss>
+			<slash:comments>9</slash:comments>
 		
 		
 			</item>
@@ -270,7 +308,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/adventure/dispatch-135118/feed/</wfw:commentRss>
-			<slash:comments>1001</slash:comments>
+			<slash:comments>1063</slash:comments>
 		
 		
 			</item>
@@ -289,7 +327,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/god-eater-3-136371/feed/</wfw:commentRss>
-			<slash:comments>324</slash:comments>
+			<slash:comments>336</slash:comments>
 		
 		
 			</item>
@@ -308,7 +346,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/simulation/persona-3-fes-136343/feed/</wfw:commentRss>
-			<slash:comments>119</slash:comments>
+			<slash:comments>120</slash:comments>
 		
 		
 			</item>
@@ -328,7 +366,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/the-amazing-spider-man-pc-port-136353/feed/</wfw:commentRss>
-			<slash:comments>905</slash:comments>
+			<slash:comments>936</slash:comments>
 		
 		
 			</item>
@@ -348,7 +386,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/adventure/outlast-136314/feed/</wfw:commentRss>
-			<slash:comments>445</slash:comments>
+			<slash:comments>462</slash:comments>
 		
 		
 			</item>
@@ -368,46 +406,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/your-only-move-is-hustle-134190/feed/</wfw:commentRss>
-			<slash:comments>463</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>The Forest</title>
-		<link>https://apkvision.org/games/adventure/the-forest-136335/</link>
-					<comments>https://apkvision.org/games/adventure/the-forest-136335/#comments</comments>
-		
-		<dc:creator><![CDATA[ApkVision]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 15:25:57 +0000</pubDate>
-				<category><![CDATA[Adventure]]></category>
-		<guid isPermaLink="false">https://apkvision.org/?p=136335</guid>
-
-					<description><![CDATA[<p><img width="1024" height="1024" src="https://apkvision.org/wp-content/uploads/2026/12/the-forest.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="The Forest" decoding="async" loading="lazy" />The Forest is an open-world survival horror game that follows Eric LeBlanc, a plane crash survivor stranded on a mysterious island inhabited by hostile cannibals and terrifying mutants. Explore dense forests, dark caves, and abandoned camps while searching for your missing son. Gather resources, craft weapons, build shelters, and hunt for food to stay alive.</p>
-<p><a href="https://apkvision.org/games/adventure/the-forest-136335/">The Forest</a></p>
-]]></description>
-		
-					<wfw:commentRss>https://apkvision.org/games/adventure/the-forest-136335/feed/</wfw:commentRss>
-			<slash:comments>367</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Grand Theft Auto 2</title>
-		<link>https://apkvision.org/games/action/gta-2-96807/</link>
-					<comments>https://apkvision.org/games/action/gta-2-96807/#comments</comments>
-		
-		<dc:creator><![CDATA[Our_Memories]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 15:00:12 +0000</pubDate>
-				<category><![CDATA[Action]]></category>
-		<category><![CDATA[Offline]]></category>
-		<guid isPermaLink="false">https://apkvision.com/?p=96807</guid>
-
-					<description><![CDATA[<p><img width="512" height="512" src="https://apkvision.org/wp-content/uploads/2022/05/gta-2.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Gta 2" decoding="async" loading="lazy" />Grand Theft Auto 2 (reG2) is an enhanced reimplementation of the classic 1999 open-world action game, preserving the original gameplay while introducing a variety of modern improvements. Set in a vast futuristic metropolis divided into three distinct districts — Downtown, Residential, and Industrial — the game puts players in the role of a criminal seeking</p>
-<p><a href="https://apkvision.org/games/action/gta-2-96807/">Grand Theft Auto 2</a></p>
-]]></description>
-		
-					<wfw:commentRss>https://apkvision.org/games/action/gta-2-96807/feed/</wfw:commentRss>
-			<slash:comments>147</slash:comments>
+			<slash:comments>477</slash:comments>
 		
 		
 			</item>
