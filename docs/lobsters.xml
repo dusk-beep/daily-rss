@@ -5,18 +5,8 @@
     <link>https://lobste.rs/</link>
     <atom:link href="https://lobste.rs/top/1w.rss" rel="self"/>
     <description>Top Stories of the Past Week</description>
-    <pubDate>Sat, 05 Dec 2026 07:59:52 -0600</pubDate>
+    <pubDate>Fri, 11 Dec 2026 12:09:58 -0600</pubDate>
     <ttl>120</ttl>
-<item>
-  <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
-  <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
-  <guid>https://lobste.rs/s/zr7ndo</guid>
-  <author>blog.euhe.eu via mtlynch</author>
-  <pubDate>Sat, 05 Dec 2026 07:59:52 -0600</pubDate>
-  <comments>https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>security</category>
-</item>
 <item>
   <title>jank is being renamed to ClojureNative</title>
   <link>https://jank-lang.org/blog/2026-12-11-clojurenative/</link>
@@ -32,6 +22,26 @@
   <category>plt</category>
 </item>
 <item>
+  <title>Hundreds of papers report randomly generated numbers as data</title>
+  <link>https://blacklight.science/posts/papers-report-rng-data</link>
+  <guid>https://lobste.rs/s/jcvm3y</guid>
+  <author>blacklight.science via evmar</author>
+  <pubDate>Fri, 11 Dec 2026 17:37:49 -0600</pubDate>
+  <comments>https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>science</category>
+</item>
+<item>
+  <title>Zellij: Our position on Rex and Superlogical</title>
+  <link>https://zellij.dev/news/rex-closed-source</link>
+  <guid>https://lobste.rs/s/bmza6p</guid>
+  <author>zellij.dev via patrik</author>
+  <pubDate>Fri, 11 Dec 2026 20:55:44 -0600</pubDate>
+  <comments>https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>culture</category>
+</item>
+<item>
   <title>Proofs for free</title>
   <link>https://elm-lang.org/news/proofs-for-free</link>
   <guid>https://lobste.rs/s/rdrc21</guid>
@@ -40,17 +50,6 @@
   <comments>https://lobste.rs/s/rdrc21/proofs_for_free</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rdrc21/proofs_for_free"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>programming</category>
-</item>
-<item>
-  <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
-  <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
-  <guid>https://lobste.rs/s/ezlwzo</guid>
-  <author>blog.cloudflare.com via robalex</author>
-  <pubDate>Thu, 10 Dec 2026 07:34:29 -0600</pubDate>
-  <comments>https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>networking</category>
-  <category>law</category>
 </item>
 <item>
   <title>God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems</title>
@@ -63,14 +62,27 @@
   <category>security</category>
 </item>
 <item>
-  <title>Minisign 2 is here</title>
-  <link>https://00f.net/2026/12/04/minisign2/</link>
-  <guid>https://lobste.rs/s/iczq80</guid>
-  <author>00f.net via trousers</author>
-  <pubDate>Sat, 05 Dec 2026 15:49:17 -0600</pubDate>
-  <comments>https://lobste.rs/s/iczq80/minisign_2_is_here</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iczq80/minisign_2_is_here"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>cryptography</category>
+  <title>Servo 0.9.0 (or November in Servo)</title>
+  <link>https://servo.org/blog/2026/12/11/servo-0.9.0-release/</link>
+  <guid>https://lobste.rs/s/9jz5ix</guid>
+  <author>servo.org via joshsharp</author>
+  <pubDate>Fri, 11 Dec 2026 05:58:35 -0600</pubDate>
+  <comments>https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>browsers</category>
+  <category>release</category>
+  <category>rust</category>
+</item>
+<item>
+  <title>Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</title>
+  <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+  <guid>https://lobste.rs/s/ezlwzo</guid>
+  <author>blog.cloudflare.com via robalex</author>
+  <pubDate>Thu, 10 Dec 2026 07:34:29 -0600</pubDate>
+  <comments>https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>networking</category>
+  <category>law</category>
 </item>
 <item>
   <title>Neovim 0.13: Multicursor, Remote-SSH, vim.async</title>
@@ -103,16 +115,14 @@
   <category>security</category>
 </item>
 <item>
-  <title>Servo 0.9.0 (or November in Servo)</title>
-  <link>https://servo.org/blog/2026/12/11/servo-0.9.0-release/</link>
-  <guid>https://lobste.rs/s/9jz5ix</guid>
-  <author>servo.org via joshsharp</author>
-  <pubDate>Fri, 11 Dec 2026 05:58:35 -0600</pubDate>
-  <comments>https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>browsers</category>
-  <category>release</category>
-  <category>rust</category>
+  <title>Formal Methods Theater</title>
+  <link>https://buttondown.com/hillelwayne/archive/formal-methods-theater/</link>
+  <guid>https://lobste.rs/s/dzwut4</guid>
+  <author>buttondown.com via fanf</author>
+  <pubDate>Thu, 10 Dec 2026 19:32:30 -0600</pubDate>
+  <comments>https://lobste.rs/s/dzwut4/formal_methods_theater</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dzwut4/formal_methods_theater"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>formalmethods</category>
 </item>
 <item>
   <title>The Tech Stack for My First Book</title>
@@ -136,14 +146,15 @@
   <category>performance</category>
 </item>
 <item>
-  <title>Formal Methods Theater</title>
-  <link>https://buttondown.com/hillelwayne/archive/formal-methods-theater/</link>
-  <guid>https://lobste.rs/s/dzwut4</guid>
-  <author>buttondown.com via fanf</author>
-  <pubDate>Thu, 10 Dec 2026 19:32:30 -0600</pubDate>
-  <comments>https://lobste.rs/s/dzwut4/formal_methods_theater</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dzwut4/formal_methods_theater"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>formalmethods</category>
+  <title>Unpatched critical vulnerabilities in orjson</title>
+  <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
+  <guid>https://lobste.rs/s/ovxbaa</guid>
+  <author>blog.trailofbits.com via jo3_l</author>
+  <pubDate>Thu, 10 Dec 2026 09:16:49 -0600</pubDate>
+  <comments>https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>python</category>
+  <category>security</category>
 </item>
 <item>
   <title>The x86-64 levels do not match the hardware</title>
@@ -156,17 +167,6 @@
   <category>assembly</category>
 </item>
 <item>
-  <title>Unpatched critical vulnerabilities in orjson</title>
-  <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
-  <guid>https://lobste.rs/s/ovxbaa</guid>
-  <author>blog.trailofbits.com via jo3_l</author>
-  <pubDate>Thu, 10 Dec 2026 09:16:49 -0600</pubDate>
-  <comments>https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>python</category>
-  <category>security</category>
-</item>
-<item>
   <title>A 10x faster Hebrew Date algorithm</title>
   <link>https://www.benjoffe.com/fast-hebrew-date</link>
   <guid>https://lobste.rs/s/kv2avv</guid>
@@ -176,6 +176,16 @@
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>c++</category>
   <category>performance</category>
+</item>
+<item>
+  <title>Document Everything</title>
+  <link>https://gracefulliberty.com/articles/document-everything/</link>
+  <guid>https://lobste.rs/s/y9vqdq</guid>
+  <author>gracefulliberty.com by liberty</author>
+  <pubDate>Mon, 07 Dec 2026 07:58:27 -0600</pubDate>
+  <comments>https://lobste.rs/s/y9vqdq/document_everything</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y9vqdq/document_everything"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>practices</category>
 </item>
 <item>
   <title>Zig, C, Rust and Go: Which One for Which Job</title>
@@ -191,24 +201,16 @@
   <category>zig</category>
 </item>
 <item>
-  <title>Document Everything</title>
-  <link>https://gracefulliberty.com/articles/document-everything/</link>
-  <guid>https://lobste.rs/s/y9vqdq</guid>
-  <author>gracefulliberty.com by liberty</author>
-  <pubDate>Mon, 07 Dec 2026 07:58:27 -0600</pubDate>
-  <comments>https://lobste.rs/s/y9vqdq/document_everything</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y9vqdq/document_everything"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>practices</category>
-</item>
-<item>
-  <title>Zellij: Our position on Rex and Superlogical</title>
-  <link>https://zellij.dev/news/rex-closed-source</link>
-  <guid>https://lobste.rs/s/bmza6p</guid>
-  <author>zellij.dev via patrik</author>
-  <pubDate>Fri, 11 Dec 2026 20:55:44 -0600</pubDate>
-  <comments>https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>culture</category>
+  <title>What is your personal infosec setup?</title>
+  <link>https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup</link>
+  <guid>https://lobste.rs/s/l9iu1f</guid>
+  <author> by dhruvp</author>
+  <pubDate>Wed, 09 Dec 2026 04:38:00 -0600</pubDate>
+  <comments>https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup</comments>
+  <description>&lt;p&gt;With all the recent breaches and lots more to come, what are you all doing for your personal security?&lt;/p&gt;
+</description>
+  <category>security</category>
+  <category>ask</category>
 </item>
 <item>
   <title>Rebuild What, Exactly?</title>
@@ -223,29 +225,6 @@
   <category>building-ai-tooling</category>
 </item>
 <item>
-  <title>What is your personal infosec setup?</title>
-  <link>https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup</link>
-  <guid>https://lobste.rs/s/l9iu1f</guid>
-  <author> by dhruvp</author>
-  <pubDate>Wed, 09 Dec 2026 04:38:00 -0600</pubDate>
-  <comments>https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup</comments>
-  <description>&lt;p&gt;With all the recent breaches and lots more to come, what are you all doing for your personal security?&lt;/p&gt;
-</description>
-  <category>security</category>
-  <category>ask</category>
-</item>
-<item>
-  <title>Embedded Rust from Scratch</title>
-  <link>https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html</link>
-  <guid>https://lobste.rs/s/m5f4ly</guid>
-  <author>rodrigodd.github.io via dimonomid</author>
-  <pubDate>Sun, 06 Dec 2026 00:52:30 -0600</pubDate>
-  <comments>https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>hardware</category>
-  <category>rust</category>
-</item>
-<item>
   <title>VAGUE Desktop Project</title>
   <link>https://vague-desktop.org/</link>
   <guid>https://lobste.rs/s/loe1wi</guid>
@@ -254,16 +233,6 @@
   <comments>https://lobste.rs/s/loe1wi/vague_desktop_project</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/loe1wi/vague_desktop_project"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>unix</category>
-</item>
-<item>
-  <title>Hundreds of papers report randomly generated numbers as data</title>
-  <link>https://blacklight.science/posts/papers-report-rng-data</link>
-  <guid>https://lobste.rs/s/jcvm3y</guid>
-  <author>blacklight.science via evmar</author>
-  <pubDate>Fri, 11 Dec 2026 17:37:49 -0600</pubDate>
-  <comments>https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>science</category>
 </item>
 <item>
   <title>Gödel’s letter to von Neumann (1956)</title>
@@ -278,6 +247,38 @@ no sense to think more about the problem”&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>pdf</category>
   <category>math</category>
+</item>
+<item>
+  <title>1.111B Class .xyz domains</title>
+  <link>https://gowtham.dev/blog/1-111-class.html</link>
+  <guid>https://lobste.rs/s/w2b0wx</guid>
+  <author>gowtham.dev by gowthamgts</author>
+  <pubDate>Fri, 11 Dec 2026 02:36:33 -0600</pubDate>
+  <comments>https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>networking</category>
+  <category>web</category>
+</item>
+<item>
+  <title>A Statement from Cryptography Researchers</title>
+  <link>https://cryptography-letter.ai/</link>
+  <guid>https://lobste.rs/s/qtl2h5</guid>
+  <author>cryptography-letter.ai via connorboyle</author>
+  <pubDate>Fri, 11 Dec 2026 11:05:35 -0600</pubDate>
+  <comments>https://lobste.rs/s/qtl2h5/statement_from_cryptography</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qtl2h5/statement_from_cryptography"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>cryptography</category>
+  <category>ai</category>
+</item>
+<item>
+  <title>L4 In Small Pieces</title>
+  <link>https://tk.inc/blog/l4-in-small-pieces/</link>
+  <guid>https://lobste.rs/s/nfy9ny</guid>
+  <author>tk.inc via GrayGnome</author>
+  <pubDate>Fri, 11 Dec 2026 20:02:12 -0600</pubDate>
+  <comments>https://lobste.rs/s/nfy9ny/l4_small_pieces</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nfy9ny/l4_small_pieces"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>osdev</category>
 </item>
   </channel>
 </rss>
