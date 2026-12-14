@@ -12,7 +12,7 @@
 	<atom:link href="https://apkvision.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://apkvision.org/</link>
 	<description></description>
-	<lastBuildDate>Sun, 13 Dec 2026 08:02:09 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 14 Dec 2026 06:08:05 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,46 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=6.6.12</generator>
 	<item>
+		<title>Risen</title>
+		<link>https://apkvision.org/games/role-playing/risen-136435/</link>
+					<comments>https://apkvision.org/games/role-playing/risen-136435/#comments</comments>
+		
+		<dc:creator><![CDATA[ApkVision]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 19:51:31 +0000</pubDate>
+				<category><![CDATA[Role Playing]]></category>
+		<guid isPermaLink="false">https://apkvision.org/?p=136435</guid>
+
+					<description><![CDATA[<p><img width="512" height="512" src="https://apkvision.org/wp-content/uploads/2026/12/risen.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Risen" decoding="async" fetchpriority="high" loading="lazy" />Risen is an open-world fantasy RPG that takes players to a mysterious volcanic island filled with ancient ruins, dangerous creatures, and powerful magic. After surviving a shipwreck, you must explore the island, complete quests, and choose between rival factions, including the Inquisition, bandits, and mages. Develop your character, master sword fighting and magical abilities, and</p>
+<p><a href="https://apkvision.org/games/role-playing/risen-136435/">Risen</a></p>
+]]></description>
+		
+					<wfw:commentRss>https://apkvision.org/games/role-playing/risen-136435/feed/</wfw:commentRss>
+			<slash:comments>199</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Need for Speed: The Run</title>
+		<link>https://apkvision.org/games/need-for-speed-the-run-136437/</link>
+					<comments>https://apkvision.org/games/need-for-speed-the-run-136437/#comments</comments>
+		
+		<dc:creator><![CDATA[Our_Memories]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 18:45:45 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[Racing]]></category>
+		<category><![CDATA[Offline]]></category>
+		<guid isPermaLink="false">https://apkvision.org/?p=136437</guid>
+
+					<description><![CDATA[<p><img width="458" height="462" src="https://apkvision.org/wp-content/uploads/2026/12/NFS-The-Run.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="NFS The Run" decoding="async" loading="lazy" />Need for Speed: The Run is an action-packed racing game that follows Jackson “Jack” Rourke, a street racer caught in a dangerous situation after falling into debt with a powerful criminal organization. With a bounty on his head and nowhere left to turn, Jack enters The Run, an illegal cross-country race spanning 3,000 miles from</p>
+<p><a href="https://apkvision.org/games/need-for-speed-the-run-136437/">Need for Speed: The Run</a></p>
+]]></description>
+		
+					<wfw:commentRss>https://apkvision.org/games/need-for-speed-the-run-136437/feed/</wfw:commentRss>
+			<slash:comments>171</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Haiku the Robot</title>
 		<link>https://apkvision.org/games/adventure/haiku-the-robot-136425/</link>
 					<comments>https://apkvision.org/games/adventure/haiku-the-robot-136425/#comments</comments>
@@ -29,12 +69,12 @@
 				<category><![CDATA[Adventure]]></category>
 		<guid isPermaLink="false">https://apkvision.org/?p=136425</guid>
 
-					<description><![CDATA[<p><img width="250" height="250" src="https://apkvision.org/wp-content/uploads/2026/12/haiku-the-robot.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Haiku The Robot" decoding="async" fetchpriority="high" loading="lazy" />Haiku, the Robot is a charming 2D Metroidvania set in the mysterious mechanical world of Arcadia, where corrupted machines have taken over. Play as a small robot exploring abandoned factories, underground tunnels, and forgotten locations while uncovering the secrets of a fallen civilization. Battle dangerous robotic enemies, defeat powerful bosses, and unlock new abilities to</p>
+					<description><![CDATA[<p><img width="250" height="250" src="https://apkvision.org/wp-content/uploads/2026/12/haiku-the-robot.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Haiku The Robot" decoding="async" loading="lazy" />Haiku, the Robot is a charming 2D Metroidvania set in the mysterious mechanical world of Arcadia, where corrupted machines have taken over. Play as a small robot exploring abandoned factories, underground tunnels, and forgotten locations while uncovering the secrets of a fallen civilization. Battle dangerous robotic enemies, defeat powerful bosses, and unlock new abilities to</p>
 <p><a href="https://apkvision.org/games/adventure/haiku-the-robot-136425/">Haiku the Robot</a></p>
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/adventure/haiku-the-robot-136425/feed/</wfw:commentRss>
-			<slash:comments>184</slash:comments>
+			<slash:comments>273</slash:comments>
 		
 		
 			</item>
@@ -53,7 +93,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/role-playing/tokyo-xanadu-ex-136420/feed/</wfw:commentRss>
-			<slash:comments>137</slash:comments>
+			<slash:comments>157</slash:comments>
 		
 		
 			</item>
@@ -73,7 +113,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/racing/flatout-2-136418/feed/</wfw:commentRss>
-			<slash:comments>180</slash:comments>
+			<slash:comments>211</slash:comments>
 		
 		
 			</item>
@@ -92,7 +132,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/casual/pukey-goddess-shot-trick-136413/feed/</wfw:commentRss>
-			<slash:comments>479</slash:comments>
+			<slash:comments>574</slash:comments>
 		
 		
 			</item>
@@ -111,7 +151,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/sports/fight-night-champion-136409/feed/</wfw:commentRss>
-			<slash:comments>296</slash:comments>
+			<slash:comments>368</slash:comments>
 		
 		
 			</item>
@@ -131,7 +171,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/racing/need-for-speed-hot-pursuit-remastered-136407/feed/</wfw:commentRss>
-			<slash:comments>290</slash:comments>
+			<slash:comments>325</slash:comments>
 		
 		
 			</item>
@@ -150,7 +190,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/horn-136405/feed/</wfw:commentRss>
-			<slash:comments>115</slash:comments>
+			<slash:comments>118</slash:comments>
 		
 		
 			</item>
@@ -188,7 +228,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/drakengard-3-136403/feed/</wfw:commentRss>
-			<slash:comments>116</slash:comments>
+			<slash:comments>124</slash:comments>
 		
 		
 			</item>
@@ -208,7 +248,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/mortal-kombat-1-136400/feed/</wfw:commentRss>
-			<slash:comments>525</slash:comments>
+			<slash:comments>540</slash:comments>
 		
 		
 			</item>
@@ -229,7 +269,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/doom-eternal-136229/feed/</wfw:commentRss>
-			<slash:comments>251</slash:comments>
+			<slash:comments>259</slash:comments>
 		
 		
 			</item>
@@ -249,7 +289,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/racing/burnout-paradise-remastered-136397/feed/</wfw:commentRss>
-			<slash:comments>326</slash:comments>
+			<slash:comments>348</slash:comments>
 		
 		
 			</item>
@@ -269,7 +309,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/bomb-rush-cyberfunk-136392/feed/</wfw:commentRss>
-			<slash:comments>162</slash:comments>
+			<slash:comments>177</slash:comments>
 		
 		
 			</item>
@@ -307,7 +347,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/p-t-136411/feed/</wfw:commentRss>
-			<slash:comments>65</slash:comments>
+			<slash:comments>92</slash:comments>
 		
 		
 			</item>
@@ -327,7 +367,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/adventure/dispatch-135118/feed/</wfw:commentRss>
-			<slash:comments>1127</slash:comments>
+			<slash:comments>1164</slash:comments>
 		
 		
 			</item>
@@ -346,7 +386,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/god-eater-3-136371/feed/</wfw:commentRss>
-			<slash:comments>341</slash:comments>
+			<slash:comments>342</slash:comments>
 		
 		
 			</item>
@@ -365,47 +405,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/simulation/persona-3-fes-136343/feed/</wfw:commentRss>
-			<slash:comments>125</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>The Amazing Spider-Man (PC Port)</title>
-		<link>https://apkvision.org/games/action/the-amazing-spider-man-pc-port-136353/</link>
-					<comments>https://apkvision.org/games/action/the-amazing-spider-man-pc-port-136353/#comments</comments>
-		
-		<dc:creator><![CDATA[Our_Memories]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 20:10:03 +0000</pubDate>
-				<category><![CDATA[Action]]></category>
-		<category><![CDATA[Offline]]></category>
-		<guid isPermaLink="false">https://apkvision.org/?p=136353</guid>
-
-					<description><![CDATA[<p><img width="560" height="560" src="https://apkvision.org/wp-content/uploads/2026/12/amazing_spider-man_2012-square.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Amazing Spider Man 2012 Square" decoding="async" loading="lazy" />The Amazing Spider-Man (PC Port) is an action-adventure game based on the movie of the same name, continuing the story shortly after the events of the film. When a dangerous cross-species mutation virus developed by Oscorp spreads throughout Manhattan, infecting civilians and creating new threats, Spider-Man must find a way to stop the outbreak, save</p>
-<p><a href="https://apkvision.org/games/action/the-amazing-spider-man-pc-port-136353/">The Amazing Spider-Man (PC Port)</a></p>
-]]></description>
-		
-					<wfw:commentRss>https://apkvision.org/games/action/the-amazing-spider-man-pc-port-136353/feed/</wfw:commentRss>
-			<slash:comments>970</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Outlast</title>
-		<link>https://apkvision.org/games/adventure/outlast-136314/</link>
-					<comments>https://apkvision.org/games/adventure/outlast-136314/#comments</comments>
-		
-		<dc:creator><![CDATA[Our_Memories]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 20:09:43 +0000</pubDate>
-				<category><![CDATA[Adventure]]></category>
-		<category><![CDATA[Offline]]></category>
-		<guid isPermaLink="false">https://apkvision.org/?p=136314</guid>
-
-					<description><![CDATA[<p><img width="512" height="512" src="https://apkvision.org/wp-content/uploads/2026/12/outlast.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Outlast" decoding="async" loading="lazy" />Outlast follows investigative journalist Miles Upshur into Mount Massive Asylum after a tip points to illegal experiments. Once inside, he finds the wards in chaos and has to move through locked corridors, service tunnels and patient rooms while the asylum&#8217;s inhabitants hunt him. His camcorder records what happened, and its night vision makes the darkest</p>
-<p><a href="https://apkvision.org/games/adventure/outlast-136314/">Outlast</a></p>
-]]></description>
-		
-					<wfw:commentRss>https://apkvision.org/games/adventure/outlast-136314/feed/</wfw:commentRss>
-			<slash:comments>484</slash:comments>
+			<slash:comments>130</slash:comments>
 		
 		
 			</item>

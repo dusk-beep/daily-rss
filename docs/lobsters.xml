@@ -62,6 +62,16 @@
   <category>security</category>
 </item>
 <item>
+  <title>JXL Art Gallery – JPEG XL</title>
+  <link>https://jpegxl.info/art/</link>
+  <guid>https://lobste.rs/s/sc7ltz</guid>
+  <author>jpegxl.info via jrwren</author>
+  <pubDate>Sat, 12 Dec 2026 15:08:58 -0600</pubDate>
+  <comments>https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>art</category>
+</item>
+<item>
   <title>Servo 0.9.0 (or November in Servo)</title>
   <link>https://servo.org/blog/2026/12/11/servo-0.9.0-release/</link>
   <guid>https://lobste.rs/s/9jz5ix</guid>
@@ -82,6 +92,17 @@
   <comments>https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>networking</category>
+  <category>law</category>
+</item>
+<item>
+  <title>Stop the STOP CSAM Act</title>
+  <link>https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/</link>
+  <guid>https://lobste.rs/s/uw6jqr</guid>
+  <author>blog.cryptographyengineering.com via hijinks</author>
+  <pubDate>Sat, 12 Dec 2026 23:20:19 -0600</pubDate>
+  <comments>https://lobste.rs/s/uw6jqr/stop_stop_csam_act</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uw6jqr/stop_stop_csam_act"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>privacy</category>
   <category>law</category>
 </item>
 <item>
@@ -125,6 +146,17 @@
   <category>formalmethods</category>
 </item>
 <item>
+  <title>And now we are Rust</title>
+  <link>https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089</link>
+  <guid>https://lobste.rs/s/fo3c2p</guid>
+  <author>patreon.com via diktomat</author>
+  <pubDate>Sun, 13 Dec 2026 02:37:00 -0600</pubDate>
+  <comments>https://lobste.rs/s/fo3c2p/now_we_are_rust</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fo3c2p/now_we_are_rust"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>release</category>
+  <category>rust</category>
+</item>
+<item>
   <title>The Tech Stack for My First Book</title>
   <link>https://refactoringenglish.com/blog/tech-stack-first-book/</link>
   <guid>https://lobste.rs/s/kffzv8</guid>
@@ -157,6 +189,28 @@
   <category>security</category>
 </item>
 <item>
+  <title>A 10x faster Hebrew Date algorithm</title>
+  <link>https://www.benjoffe.com/fast-hebrew-date</link>
+  <guid>https://lobste.rs/s/kv2avv</guid>
+  <author>benjoffe.com by benjoffe</author>
+  <pubDate>Thu, 10 Dec 2026 15:14:46 -0600</pubDate>
+  <comments>https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>c++</category>
+  <category>performance</category>
+</item>
+<item>
+  <title>Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond</title>
+  <link>https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/</link>
+  <guid>https://lobste.rs/s/z9qzw8</guid>
+  <author>diff.wikimedia.org via nemoralis</author>
+  <pubDate>Sat, 12 Dec 2026 03:20:25 -0600</pubDate>
+  <comments>https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>hardware</category>
+  <category>web</category>
+</item>
+<item>
   <title>The x86-64 levels do not match the hardware</title>
   <link>https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/</link>
   <guid>https://lobste.rs/s/bgxpyc</guid>
@@ -167,15 +221,15 @@
   <category>assembly</category>
 </item>
 <item>
-  <title>A 10x faster Hebrew Date algorithm</title>
-  <link>https://www.benjoffe.com/fast-hebrew-date</link>
-  <guid>https://lobste.rs/s/kv2avv</guid>
-  <author>benjoffe.com by benjoffe</author>
-  <pubDate>Thu, 10 Dec 2026 15:14:46 -0600</pubDate>
-  <comments>https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>c++</category>
-  <category>performance</category>
+  <title>EmacsConf 2026</title>
+  <link>https://www.emacsconf.org/2026/</link>
+  <guid>https://lobste.rs/s/ocmtxq</guid>
+  <author>emacsconf.org via Shorden</author>
+  <pubDate>Sat, 12 Dec 2026 12:35:58 -0600</pubDate>
+  <comments>https://lobste.rs/s/ocmtxq/emacsconf_2026</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ocmtxq/emacsconf_2026"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>event</category>
+  <category>emacs</category>
 </item>
 <item>
   <title>Document Everything</title>
@@ -223,62 +277,6 @@
   <category>ios</category>
   <category>mac</category>
   <category>building-ai-tooling</category>
-</item>
-<item>
-  <title>VAGUE Desktop Project</title>
-  <link>https://vague-desktop.org/</link>
-  <guid>https://lobste.rs/s/loe1wi</guid>
-  <author>vague-desktop.org via lorddimwit</author>
-  <pubDate>Thu, 10 Dec 2026 15:43:13 -0600</pubDate>
-  <comments>https://lobste.rs/s/loe1wi/vague_desktop_project</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/loe1wi/vague_desktop_project"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>unix</category>
-</item>
-<item>
-  <title>Gödel’s letter to von Neumann (1956)</title>
-  <link>https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf</link>
-  <guid>https://lobste.rs/s/7v6byd</guid>
-  <author>cs.cmu.edu via artem</author>
-  <pubDate>Mon, 07 Dec 2026 21:14:49 -0600</pubDate>
-  <comments>https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956</comments>
-  <description>&lt;p&gt;“Namely, it would obviously mean that in spite of the undecidability of the Entscheidungsproblem, the mental work of a mathematician concerning Yes-or-No questions could be completely replaced by a machine. After all, one would simply have to
-choose the natural number n so large that when the machine does not deliver a result, it makes
-no sense to think more about the problem”&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>pdf</category>
-  <category>math</category>
-</item>
-<item>
-  <title>1.111B Class .xyz domains</title>
-  <link>https://gowtham.dev/blog/1-111-class.html</link>
-  <guid>https://lobste.rs/s/w2b0wx</guid>
-  <author>gowtham.dev by gowthamgts</author>
-  <pubDate>Fri, 11 Dec 2026 02:36:33 -0600</pubDate>
-  <comments>https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>networking</category>
-  <category>web</category>
-</item>
-<item>
-  <title>A Statement from Cryptography Researchers</title>
-  <link>https://cryptography-letter.ai/</link>
-  <guid>https://lobste.rs/s/qtl2h5</guid>
-  <author>cryptography-letter.ai via connorboyle</author>
-  <pubDate>Fri, 11 Dec 2026 11:05:35 -0600</pubDate>
-  <comments>https://lobste.rs/s/qtl2h5/statement_from_cryptography</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qtl2h5/statement_from_cryptography"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>cryptography</category>
-  <category>ai</category>
-</item>
-<item>
-  <title>L4 In Small Pieces</title>
-  <link>https://tk.inc/blog/l4-in-small-pieces/</link>
-  <guid>https://lobste.rs/s/nfy9ny</guid>
-  <author>tk.inc via GrayGnome</author>
-  <pubDate>Fri, 11 Dec 2026 20:02:12 -0600</pubDate>
-  <comments>https://lobste.rs/s/nfy9ny/l4_small_pieces</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nfy9ny/l4_small_pieces"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>osdev</category>
 </item>
   </channel>
 </rss>
