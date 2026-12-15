@@ -12,7 +12,7 @@
 	<atom:link href="https://apkvision.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://apkvision.org/</link>
 	<description></description>
-	<lastBuildDate>Tue, 15 Dec 2026 14:56:14 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 16:03:51 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=6.6.12</generator>
 	<item>
+		<title>Payback 3</title>
+		<link>https://apkvision.org/games/arcade/payback-3-136216/</link>
+					<comments>https://apkvision.org/games/arcade/payback-3-136216/#comments</comments>
+		
+		<dc:creator><![CDATA[Our_Memories]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 14:59:23 +0000</pubDate>
+				<category><![CDATA[Arcade]]></category>
+		<guid isPermaLink="false">https://apkvision.org/?p=136216</guid>
+
+					<description><![CDATA[<p><img width="512" height="512" src="https://apkvision.org/wp-content/uploads/2026/12/payback-3.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Payback 3" decoding="async" fetchpriority="high" loading="lazy" />Payback 3 is the expansive sequel to Payback 2, featuring an open world spanning over 1,000 km² that includes diverse environments like cities, villages, and mountainous terrains. The campaign challenges players to conquer gang territories by storming bases and defeating bosses to recruit their members. With a dozen game modes available, including Races and Brawls,</p>
+<p><a href="https://apkvision.org/games/arcade/payback-3-136216/">Payback 3</a></p>
+]]></description>
+		
+					<wfw:commentRss>https://apkvision.org/games/arcade/payback-3-136216/feed/</wfw:commentRss>
+			<slash:comments>41</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Dishonored</title>
 		<link>https://apkvision.org/games/action/dishonored-136472/</link>
 					<comments>https://apkvision.org/games/action/dishonored-136472/#comments</comments>
@@ -30,12 +49,12 @@
 		<category><![CDATA[Offline]]></category>
 		<guid isPermaLink="false">https://apkvision.org/?p=136472</guid>
 
-					<description><![CDATA[<p><img width="560" height="560" src="https://apkvision.org/wp-content/uploads/2026/12/dishonored-square_1.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Dishonored Square 1" decoding="async" fetchpriority="high" loading="lazy" />Dishonored is a first-person action-adventure game that combines stealth, supernatural abilities, and immersive storytelling in a dark, atmospheric world. Set in the industrial city of Dunwall, a plague-ridden metropolis where steampunk technology and mysterious forces coexist, the game follows Corvo Attano, a former royal bodyguard who is falsely accused of murdering the Empress and becomes</p>
+					<description><![CDATA[<p><img width="560" height="560" src="https://apkvision.org/wp-content/uploads/2026/12/dishonored-square_1.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Dishonored Square 1" decoding="async" loading="lazy" />Dishonored is a first-person action-adventure game that combines stealth, supernatural abilities, and immersive storytelling in a dark, atmospheric world. Set in the industrial city of Dunwall, a plague-ridden metropolis where steampunk technology and mysterious forces coexist, the game follows Corvo Attano, a former royal bodyguard who is falsely accused of murdering the Empress and becomes</p>
 <p><a href="https://apkvision.org/games/action/dishonored-136472/">Dishonored</a></p>
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/dishonored-136472/feed/</wfw:commentRss>
-			<slash:comments>26</slash:comments>
+			<slash:comments>121</slash:comments>
 		
 		
 			</item>
@@ -54,7 +73,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/adventure/darkphobia-136467/feed/</wfw:commentRss>
-			<slash:comments>18</slash:comments>
+			<slash:comments>25</slash:comments>
 		
 		
 			</item>
@@ -74,7 +93,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/adventure/sneaky-sasquatch-136463/feed/</wfw:commentRss>
-			<slash:comments>28</slash:comments>
+			<slash:comments>31</slash:comments>
 		
 		
 			</item>
@@ -95,7 +114,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/ori-and-the-blind-forest-definitive-edition-136460/feed/</wfw:commentRss>
-			<slash:comments>85</slash:comments>
+			<slash:comments>95</slash:comments>
 		
 		
 			</item>
@@ -114,7 +133,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/sports/ufc-undisputed-3-136449/feed/</wfw:commentRss>
-			<slash:comments>317</slash:comments>
+			<slash:comments>320</slash:comments>
 		
 		
 			</item>
@@ -133,7 +152,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/action/pathogenic-136156/feed/</wfw:commentRss>
-			<slash:comments>66</slash:comments>
+			<slash:comments>68</slash:comments>
 		
 		
 			</item>
@@ -192,7 +211,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/simulation/cast-n-chill-136452/feed/</wfw:commentRss>
-			<slash:comments>49</slash:comments>
+			<slash:comments>53</slash:comments>
 		
 		
 			</item>
@@ -230,7 +249,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/role-playing/tokyo-xanadu-ex-136420/feed/</wfw:commentRss>
-			<slash:comments>169</slash:comments>
+			<slash:comments>170</slash:comments>
 		
 		
 			</item>
@@ -269,7 +288,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/casual/pukey-goddess-shot-trick-136413/feed/</wfw:commentRss>
-			<slash:comments>633</slash:comments>
+			<slash:comments>636</slash:comments>
 		
 		
 			</item>
@@ -288,7 +307,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/sports/fight-night-champion-136409/feed/</wfw:commentRss>
-			<slash:comments>457</slash:comments>
+			<slash:comments>461</slash:comments>
 		
 		
 			</item>
@@ -365,7 +384,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://apkvision.org/games/drakengard-3-136403/feed/</wfw:commentRss>
-			<slash:comments>128</slash:comments>
+			<slash:comments>129</slash:comments>
 		
 		
 			</item>
@@ -386,27 +405,6 @@
 		
 					<wfw:commentRss>https://apkvision.org/games/action/mortal-kombat-1-136400/feed/</wfw:commentRss>
 			<slash:comments>548</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>DOOM Eternal</title>
-		<link>https://apkvision.org/games/doom-eternal-136229/</link>
-					<comments>https://apkvision.org/games/doom-eternal-136229/#comments</comments>
-		
-		<dc:creator><![CDATA[Our_Memories]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 18:26:32 +0000</pubDate>
-				<category><![CDATA[Action]]></category>
-		<category><![CDATA[Games]]></category>
-		<category><![CDATA[Offline]]></category>
-		<guid isPermaLink="false">https://apkvision.org/?p=136229</guid>
-
-					<description><![CDATA[<p><img width="889" height="889" src="https://apkvision.org/wp-content/uploads/2026/12/previewfile_2031143435.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Previewfile 2031143435" decoding="async" loading="lazy" />DOOM Eternal is a fast-paced first-person shooter developed by id Software, set in a world devastated by a demonic invasion. Players take on the role of the Doom Slayer, an unstoppable warrior tasked with fighting back against Hell&#8217;s armies and saving humanity from extinction. Armed with an extensive arsenal of powerful firearms, deadly upgrades, and</p>
-<p><a href="https://apkvision.org/games/doom-eternal-136229/">DOOM Eternal</a></p>
-]]></description>
-		
-					<wfw:commentRss>https://apkvision.org/games/doom-eternal-136229/feed/</wfw:commentRss>
-			<slash:comments>270</slash:comments>
 		
 		
 			</item>
