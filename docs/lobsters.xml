@@ -28,6 +28,16 @@
   <category>privacy</category>
 </item>
 <item>
+  <title>MNT Research: AI Policy</title>
+  <link>https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html</link>
+  <guid>https://lobste.rs/s/jtfdpl</guid>
+  <author>mntre.com via dgv</author>
+  <pubDate>Tue, 15 Dec 2026 07:21:48 -0600</pubDate>
+  <comments>https://lobste.rs/s/jtfdpl/mnt_research_ai_policy</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>practices</category>
+</item>
+<item>
   <title>Go Contributions in the LLM Era</title>
   <link>https://go.dev/blog/llm-era</link>
   <guid>https://lobste.rs/s/3dxee8</guid>
@@ -38,16 +48,6 @@
   <category>go</category>
 </item>
 <item>
-  <title>JXL Art Gallery – JPEG XL</title>
-  <link>https://jpegxl.info/art/</link>
-  <guid>https://lobste.rs/s/sc7ltz</guid>
-  <author>jpegxl.info via jrwren</author>
-  <pubDate>Sat, 12 Dec 2026 15:08:58 -0600</pubDate>
-  <comments>https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>art</category>
-</item>
-<item>
   <title>The Apparent End Of The Road For Oracle VirtualBox</title>
   <link>https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End</link>
   <guid>https://lobste.rs/s/wmzyo6</guid>
@@ -56,6 +56,16 @@
   <comments>https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>virtualization</category>
+</item>
+<item>
+  <title>JXL Art Gallery – JPEG XL</title>
+  <link>https://jpegxl.info/art/</link>
+  <guid>https://lobste.rs/s/sc7ltz</guid>
+  <author>jpegxl.info via jrwren</author>
+  <pubDate>Sat, 12 Dec 2026 15:08:58 -0600</pubDate>
+  <comments>https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>art</category>
 </item>
 <item>
   <title>Stop the STOP CSAM Act</title>
@@ -69,16 +79,6 @@
   <category>law</category>
 </item>
 <item>
-  <title>MNT Research: AI Policy</title>
-  <link>https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html</link>
-  <guid>https://lobste.rs/s/jtfdpl</guid>
-  <author>mntre.com via dgv</author>
-  <pubDate>Tue, 15 Dec 2026 07:21:48 -0600</pubDate>
-  <comments>https://lobste.rs/s/jtfdpl/mnt_research_ai_policy</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>practices</category>
-</item>
-<item>
   <title>Let's Code Like It's 1995</title>
   <link>https://www.htmhell.dev/adventcalendar/2026/11/</link>
   <guid>https://lobste.rs/s/emrmni</guid>
@@ -87,6 +87,16 @@
   <comments>https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>web</category>
+</item>
+<item>
+  <title>Neovim 0.13: Multicursor, Remote-SSH, vim.async</title>
+  <link>https://neovim.io/news/release-0.13/</link>
+  <guid>https://lobste.rs/s/caqnj4</guid>
+  <author>neovim.io via lukasmwerner</author>
+  <pubDate>Wed, 09 Dec 2026 12:36:16 -0600</pubDate>
+  <comments>https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>editors</category>
 </item>
 <item>
   <title>And now we are Rust</title>
@@ -121,6 +131,16 @@
   <category>web</category>
 </item>
 <item>
+  <title>RFD 801 Technical Review at Oxide</title>
+  <link>https://rfd.shared.oxide.computer/rfd/0801</link>
+  <guid>https://lobste.rs/s/eyhqyo</guid>
+  <author>rfd.shared.oxide.computer via typesanitizer</author>
+  <pubDate>Mon, 14 Dec 2026 14:18:12 -0600</pubDate>
+  <comments>https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>practices</category>
+</item>
+<item>
   <title>Unpatched critical vulnerabilities in orjson</title>
   <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
   <guid>https://lobste.rs/s/ovxbaa</guid>
@@ -130,16 +150,6 @@
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>python</category>
   <category>security</category>
-</item>
-<item>
-  <title>RFD 801 Technical Review at Oxide</title>
-  <link>https://rfd.shared.oxide.computer/rfd/0801</link>
-  <guid>https://lobste.rs/s/eyhqyo</guid>
-  <author>rfd.shared.oxide.computer via typesanitizer</author>
-  <pubDate>Mon, 14 Dec 2026 14:18:12 -0600</pubDate>
-  <comments>https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>practices</category>
 </item>
 <item>
   <title>horb of the mivvel</title>
@@ -193,15 +203,15 @@
   <category>cryptography</category>
 </item>
 <item>
-  <title>Advent of NT 4</title>
-  <link>https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html</link>
-  <guid>https://lobste.rs/s/rqretg</guid>
-  <author>movq.de via indigo</author>
-  <pubDate>Sat, 12 Dec 2026 13:49:52 -0600</pubDate>
-  <comments>https://lobste.rs/s/rqretg/advent_nt_4</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rqretg/advent_nt_4"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>programming</category>
-  <category>retrocomputing</category>
+  <title>FreeBSD 15.2</title>
+  <link>https://www.freebsd.org/releases/15.2R/relnotes/</link>
+  <guid>https://lobste.rs/s/1djqez</guid>
+  <author>freebsd.org via dgv</author>
+  <pubDate>Tue, 15 Dec 2026 07:41:36 -0600</pubDate>
+  <comments>https://lobste.rs/s/1djqez/freebsd_15_2</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/1djqez/freebsd_15_2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>freebsd</category>
+  <category>release</category>
 </item>
 <item>
   <title>I Already Had OpenSSH</title>
@@ -224,15 +234,15 @@
   <category>rust</category>
 </item>
 <item>
-  <title>FreeBSD 15.2</title>
-  <link>https://www.freebsd.org/releases/15.2R/relnotes/</link>
-  <guid>https://lobste.rs/s/1djqez</guid>
-  <author>freebsd.org via dgv</author>
-  <pubDate>Tue, 15 Dec 2026 07:41:36 -0600</pubDate>
-  <comments>https://lobste.rs/s/1djqez/freebsd_15_2</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/1djqez/freebsd_15_2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>freebsd</category>
-  <category>release</category>
+  <title>Advent of NT 4</title>
+  <link>https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html</link>
+  <guid>https://lobste.rs/s/rqretg</guid>
+  <author>movq.de via indigo</author>
+  <pubDate>Sat, 12 Dec 2026 13:49:52 -0600</pubDate>
+  <comments>https://lobste.rs/s/rqretg/advent_nt_4</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rqretg/advent_nt_4"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>programming</category>
+  <category>retrocomputing</category>
 </item>
 <item>
   <title>Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)</title>
@@ -246,24 +256,15 @@
   <category>graphics</category>
 </item>
 <item>
-  <title>goboscript is a text-based programming language that compiles to Scratch</title>
-  <link>https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html</link>
-  <guid>https://lobste.rs/s/ylj6dt</guid>
-  <author>aspiz.uk by aspizu</author>
-  <pubDate>Mon, 14 Dec 2026 00:23:34 -0600</pubDate>
-  <comments>https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>compilers</category>
-</item>
-<item>
-  <title>Common Lisp data structures</title>
-  <link>https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/</link>
-  <guid>https://lobste.rs/s/3pawso</guid>
-  <author>scotto.me by silcoon</author>
-  <pubDate>Sat, 12 Dec 2026 07:26:46 -0600</pubDate>
-  <comments>https://lobste.rs/s/3pawso/common_lisp_data_structures</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/3pawso/common_lisp_data_structures"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>lisp</category>
+  <title>Has TV firmware been optimised to illegitimately pass reviewer tests?</title>
+  <link>https://www.youtube.com/watch?v=1Lka-hNXP74</link>
+  <guid>https://lobste.rs/s/wagqkp</guid>
+  <author>youtube.com via juliethefoxcoon</author>
+  <pubDate>Tue, 15 Dec 2026 03:34:54 -0600</pubDate>
+  <comments>https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>video</category>
+  <category>reversing</category>
 </item>
   </channel>
 </rss>
