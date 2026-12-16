@@ -31,46 +31,7 @@ jobs:
           go run ./cmd/lobster > docs/lobsters.xml
           go run ./cmd/hn > docs/hn.xml
           go run ./cmd/firefox -feed android.xml > docs/firefox-android.xml
-          curl https://apkvision.org/feed/ > docs/apkvision.xml
 
-      - name: Fetch Ziperto feed
-        run: |
-          docker run -d --name flaresolverr -p 8191:8191 ghcr.io/flaresolverr/flaresolverr:latest
-
-          for i in {1..30}; do
-              if curl -sf http://localhost:8191/ >/dev/null; then
-                  break
-              fi
-              sleep 2
-          done
-
-          curl -sf http://localhost:8191/ >/dev/null || {
-              echo "FlareSolverr failed to start"
-              exit 1
-          }
-
-          echo "fetching ziperto html"
-          curl -s \
-            -X POST http://localhost:8191/v1 \
-            -H "Content-Type: application/json" \
-            -d '{
-              "cmd":"request.get",
-              "url":"https://ziperto.com/",
-              "maxTimeout":120000
-            }' \
-          | jq -r '.solution.response' > ziperto.html
-
-          echo "fetching ziperto rss"
-          curl -s \
-            -X POST http://localhost:8191/v1 \
-            -H "Content-Type: application/json" \
-            -d '{
-              "cmd":"request.get",
-              "url":"https://ziperto.com/feed/",
-              "maxTimeout":120000
-            }' > response.json
-
-          go run ./cmd/unescape response.json ziperto.html docs/ziperto.xml
 
       - uses: stefanzweifel/git-auto-commit-action@v7
         with:
