@@ -28,6 +28,20 @@
   <category>practices</category>
 </item>
 <item>
+  <title>jank is being renamed to ClojureNative</title>
+  <link>https://jank-lang.org/blog/2026-12-11-clojurenative/</link>
+  <guid>https://lobste.rs/s/dghvwf</guid>
+  <author>jank-lang.org by jeaye</author>
+  <pubDate>Fri, 11 Dec 2026 12:09:58 -0600</pubDate>
+  <comments>https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>lisp</category>
+  <category>compilers</category>
+  <category>c++</category>
+  <category>clojure</category>
+  <category>plt</category>
+</item>
+<item>
   <title>No home</title>
   <link>https://ethanmarcotte.com/wrote/no-home/</link>
   <guid>https://lobste.rs/s/ov9kqg</guid>
@@ -223,17 +237,6 @@
   <category>osdev</category>
 </item>
 <item>
-  <title>Rust needs to decentralize</title>
-  <link>https://jyn.dev/rust-needs-to-decentralize/</link>
-  <guid>https://lobste.rs/s/y0zb5t</guid>
-  <author>jyn.dev via wrs</author>
-  <pubDate>Sun, 13 Dec 2026 12:41:15 -0600</pubDate>
-  <comments>https://lobste.rs/s/y0zb5t/rust_needs_decentralize</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y0zb5t/rust_needs_decentralize"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>rust</category>
-  <category>culture</category>
-</item>
-<item>
   <title>Own Your Phone initiative</title>
   <link>https://www.ownyourphone.org/</link>
   <guid>https://lobste.rs/s/m1joiz</guid>
@@ -247,6 +250,17 @@
   <category>law</category>
 </item>
 <item>
+  <title>Rust needs to decentralize</title>
+  <link>https://jyn.dev/rust-needs-to-decentralize/</link>
+  <guid>https://lobste.rs/s/y0zb5t</guid>
+  <author>jyn.dev via wrs</author>
+  <pubDate>Sun, 13 Dec 2026 12:41:15 -0600</pubDate>
+  <comments>https://lobste.rs/s/y0zb5t/rust_needs_decentralize</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y0zb5t/rust_needs_decentralize"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>rust</category>
+  <category>culture</category>
+</item>
+<item>
   <title>Cube-root attacks</title>
   <link>https://projectbullrun.org/statements/20261214-cuberoot.html</link>
   <guid>https://lobste.rs/s/ur8sep</guid>
@@ -255,16 +269,6 @@
   <comments>https://lobste.rs/s/ur8sep/cube_root_attacks</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ur8sep/cube_root_attacks"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>cryptography</category>
-</item>
-<item>
-  <title>apfmt: A Pretty Expressive Rust formatter</title>
-  <link>https://spirali.github.io/blog/apfmt/</link>
-  <guid>https://lobste.rs/s/cj2gt3</guid>
-  <author>spirali.github.io via epidemian</author>
-  <pubDate>Mon, 14 Dec 2026 20:49:59 -0600</pubDate>
-  <comments>https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>rust</category>
 </item>
   </channel>
 </rss>
