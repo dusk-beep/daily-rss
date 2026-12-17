@@ -5,17 +5,27 @@
     <link>https://lobste.rs/</link>
     <atom:link href="https://lobste.rs/top/1w.rss" rel="self"/>
     <description>Top Stories of the Past Week</description>
-    <pubDate>Fri, 11 Dec 2026 20:55:44 -0600</pubDate>
+    <pubDate>Wed, 16 Dec 2026 13:57:12 -0600</pubDate>
     <ttl>120</ttl>
 <item>
-  <title>Zellij: Our position on Rex and Superlogical</title>
-  <link>https://zellij.dev/news/rex-closed-source</link>
-  <guid>https://lobste.rs/s/bmza6p</guid>
-  <author>zellij.dev via patrik</author>
-  <pubDate>Fri, 11 Dec 2026 20:55:44 -0600</pubDate>
-  <comments>https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <title>Internet Friends</title>
+  <link>https://xkcd.com/3338/</link>
+  <guid>https://lobste.rs/s/zxir67</guid>
+  <author>xkcd.com via gmem</author>
+  <pubDate>Wed, 16 Dec 2026 13:57:12 -0600</pubDate>
+  <comments>https://lobste.rs/s/zxir67/internet_friends</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zxir67/internet_friends"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>culture</category>
+</item>
+<item>
+  <title>MNT Research: AI Policy</title>
+  <link>https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html</link>
+  <guid>https://lobste.rs/s/jtfdpl</guid>
+  <author>mntre.com via dgv</author>
+  <pubDate>Tue, 15 Dec 2026 07:21:48 -0600</pubDate>
+  <comments>https://lobste.rs/s/jtfdpl/mnt_research_ai_policy</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>practices</category>
 </item>
 <item>
   <title>No home</title>
@@ -28,14 +38,14 @@
   <category>privacy</category>
 </item>
 <item>
-  <title>MNT Research: AI Policy</title>
-  <link>https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html</link>
-  <guid>https://lobste.rs/s/jtfdpl</guid>
-  <author>mntre.com via dgv</author>
-  <pubDate>Tue, 15 Dec 2026 07:21:48 -0600</pubDate>
-  <comments>https://lobste.rs/s/jtfdpl/mnt_research_ai_policy</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>practices</category>
+  <title>Zellij: Our position on Rex and Superlogical</title>
+  <link>https://zellij.dev/news/rex-closed-source</link>
+  <guid>https://lobste.rs/s/bmza6p</guid>
+  <author>zellij.dev via patrik</author>
+  <pubDate>Fri, 11 Dec 2026 20:55:44 -0600</pubDate>
+  <comments>https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>culture</category>
 </item>
 <item>
   <title>Go Contributions in the LLM Era</title>
@@ -68,6 +78,16 @@
   <category>art</category>
 </item>
 <item>
+  <title>Let's Code Like It's 1995</title>
+  <link>https://www.htmhell.dev/adventcalendar/2026/11/</link>
+  <guid>https://lobste.rs/s/emrmni</guid>
+  <author>htmhell.dev via FedericoSchonborn</author>
+  <pubDate>Mon, 14 Dec 2026 07:15:01 -0600</pubDate>
+  <comments>https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>web</category>
+</item>
+<item>
   <title>Stop the STOP CSAM Act</title>
   <link>https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/</link>
   <guid>https://lobste.rs/s/uw6jqr</guid>
@@ -79,24 +99,14 @@
   <category>law</category>
 </item>
 <item>
-  <title>Let's Code Like It's 1995</title>
-  <link>https://www.htmhell.dev/adventcalendar/2026/11/</link>
-  <guid>https://lobste.rs/s/emrmni</guid>
-  <author>htmhell.dev via FedericoSchonborn</author>
-  <pubDate>Mon, 14 Dec 2026 07:15:01 -0600</pubDate>
-  <comments>https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>web</category>
-</item>
-<item>
-  <title>Neovim 0.13: Multicursor, Remote-SSH, vim.async</title>
-  <link>https://neovim.io/news/release-0.13/</link>
-  <guid>https://lobste.rs/s/caqnj4</guid>
-  <author>neovim.io via lukasmwerner</author>
-  <pubDate>Wed, 09 Dec 2026 12:36:16 -0600</pubDate>
-  <comments>https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>editors</category>
+  <title>A Language For Nobody</title>
+  <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
+  <guid>https://lobste.rs/s/byrvks</guid>
+  <author>lucumr.pocoo.org via arcatan</author>
+  <pubDate>Mon, 14 Dec 2026 00:21:04 -0600</pubDate>
+  <comments>https://lobste.rs/s/byrvks/language_for_nobody</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/byrvks/language_for_nobody"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>ai</category>
 </item>
 <item>
   <title>And now we are Rust</title>
@@ -110,14 +120,14 @@
   <category>rust</category>
 </item>
 <item>
-  <title>A Language For Nobody</title>
-  <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
-  <guid>https://lobste.rs/s/byrvks</guid>
-  <author>lucumr.pocoo.org via arcatan</author>
-  <pubDate>Mon, 14 Dec 2026 00:21:04 -0600</pubDate>
-  <comments>https://lobste.rs/s/byrvks/language_for_nobody</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/byrvks/language_for_nobody"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>ai</category>
+  <title>Some final thoughts for the students in my grad PL class</title>
+  <link>https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/</link>
+  <guid>https://lobste.rs/s/hsidpk</guid>
+  <author>decomposition.al via eatonphil</author>
+  <pubDate>Wed, 16 Dec 2026 10:05:15 -0600</pubDate>
+  <comments>https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>plt</category>
 </item>
 <item>
   <title>Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond</title>
@@ -172,34 +182,13 @@
   <category>osdev</category>
 </item>
 <item>
-  <title>L4 In Small Pieces</title>
-  <link>https://tk.inc/blog/l4-in-small-pieces/</link>
-  <guid>https://lobste.rs/s/nfy9ny</guid>
-  <author>tk.inc via GrayGnome</author>
-  <pubDate>Fri, 11 Dec 2026 20:02:12 -0600</pubDate>
-  <comments>https://lobste.rs/s/nfy9ny/l4_small_pieces</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nfy9ny/l4_small_pieces"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>osdev</category>
-</item>
-<item>
-  <title>Rust needs to decentralize</title>
-  <link>https://jyn.dev/rust-needs-to-decentralize/</link>
-  <guid>https://lobste.rs/s/y0zb5t</guid>
-  <author>jyn.dev via wrs</author>
-  <pubDate>Sun, 13 Dec 2026 12:41:15 -0600</pubDate>
-  <comments>https://lobste.rs/s/y0zb5t/rust_needs_decentralize</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y0zb5t/rust_needs_decentralize"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>rust</category>
-  <category>culture</category>
-</item>
-<item>
-  <title>Cube-root attacks</title>
-  <link>https://projectbullrun.org/statements/20261214-cuberoot.html</link>
-  <guid>https://lobste.rs/s/ur8sep</guid>
-  <author>projectbullrun.org via rw-rw-rw-</author>
-  <pubDate>Mon, 14 Dec 2026 10:12:57 -0600</pubDate>
-  <comments>https://lobste.rs/s/ur8sep/cube_root_attacks</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ur8sep/cube_root_attacks"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <title>Even old CPUs are fast. Stop assuming cryptography is expensive</title>
+  <link>https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/</link>
+  <guid>https://lobste.rs/s/bxzaiy</guid>
+  <author>xpil.eu via nathell</author>
+  <pubDate>Wed, 16 Dec 2026 03:04:45 -0600</pubDate>
+  <comments>https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>cryptography</category>
 </item>
 <item>
@@ -224,6 +213,50 @@
   <category>devops</category>
 </item>
 <item>
+  <title>L4 In Small Pieces</title>
+  <link>https://tk.inc/blog/l4-in-small-pieces/</link>
+  <guid>https://lobste.rs/s/nfy9ny</guid>
+  <author>tk.inc via GrayGnome</author>
+  <pubDate>Fri, 11 Dec 2026 20:02:12 -0600</pubDate>
+  <comments>https://lobste.rs/s/nfy9ny/l4_small_pieces</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nfy9ny/l4_small_pieces"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>osdev</category>
+</item>
+<item>
+  <title>Rust needs to decentralize</title>
+  <link>https://jyn.dev/rust-needs-to-decentralize/</link>
+  <guid>https://lobste.rs/s/y0zb5t</guid>
+  <author>jyn.dev via wrs</author>
+  <pubDate>Sun, 13 Dec 2026 12:41:15 -0600</pubDate>
+  <comments>https://lobste.rs/s/y0zb5t/rust_needs_decentralize</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y0zb5t/rust_needs_decentralize"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>rust</category>
+  <category>culture</category>
+</item>
+<item>
+  <title>Own Your Phone initiative</title>
+  <link>https://www.ownyourphone.org/</link>
+  <guid>https://lobste.rs/s/m1joiz</guid>
+  <author>ownyourphone.org via orion_moonclaw</author>
+  <pubDate>Wed, 16 Dec 2026 13:08:26 -0600</pubDate>
+  <comments>https://lobste.rs/s/m1joiz/own_your_phone_initiative</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m1joiz/own_your_phone_initiative"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+  <category>android</category>
+  <category>hardware</category>
+  <category>law</category>
+</item>
+<item>
+  <title>Cube-root attacks</title>
+  <link>https://projectbullrun.org/statements/20261214-cuberoot.html</link>
+  <guid>https://lobste.rs/s/ur8sep</guid>
+  <author>projectbullrun.org via rw-rw-rw-</author>
+  <pubDate>Mon, 14 Dec 2026 10:12:57 -0600</pubDate>
+  <comments>https://lobste.rs/s/ur8sep/cube_root_attacks</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ur8sep/cube_root_attacks"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>cryptography</category>
+</item>
+<item>
   <title>apfmt: A Pretty Expressive Rust formatter</title>
   <link>https://spirali.github.io/blog/apfmt/</link>
   <guid>https://lobste.rs/s/cj2gt3</guid>
@@ -232,39 +265,6 @@
   <comments>https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>rust</category>
-</item>
-<item>
-  <title>Advent of NT 4</title>
-  <link>https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html</link>
-  <guid>https://lobste.rs/s/rqretg</guid>
-  <author>movq.de via indigo</author>
-  <pubDate>Sat, 12 Dec 2026 13:49:52 -0600</pubDate>
-  <comments>https://lobste.rs/s/rqretg/advent_nt_4</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rqretg/advent_nt_4"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>programming</category>
-  <category>retrocomputing</category>
-</item>
-<item>
-  <title>Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)</title>
-  <link>https://emacsconf.org/2026/talks/canvas/</link>
-  <guid>https://lobste.rs/s/fbk8hn</guid>
-  <author>emacsconf.org via untrusem</author>
-  <pubDate>Mon, 14 Dec 2026 13:51:49 -0600</pubDate>
-  <comments>https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>emacs</category>
-  <category>graphics</category>
-</item>
-<item>
-  <title>Has TV firmware been optimised to illegitimately pass reviewer tests?</title>
-  <link>https://www.youtube.com/watch?v=1Lka-hNXP74</link>
-  <guid>https://lobste.rs/s/wagqkp</guid>
-  <author>youtube.com via juliethefoxcoon</author>
-  <pubDate>Tue, 15 Dec 2026 03:34:54 -0600</pubDate>
-  <comments>https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>video</category>
-  <category>reversing</category>
 </item>
   </channel>
 </rss>
