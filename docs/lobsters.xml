@@ -18,6 +18,16 @@
   <category>culture</category>
 </item>
 <item>
+  <title>The end of Anna's Archive</title>
+  <link>https://annas-archive.gl/</link>
+  <guid>https://lobste.rs/s/mpr6jg</guid>
+  <author>annas-archive.gl via abrambleninja</author>
+  <pubDate>Wed, 16 Dec 2026 20:37:41 -0600</pubDate>
+  <comments>https://lobste.rs/s/mpr6jg/end_anna_s_archive</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mpr6jg/end_anna_s_archive"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>culture</category>
+</item>
+<item>
   <title>MNT Research: AI Policy</title>
   <link>https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html</link>
   <guid>https://lobste.rs/s/jtfdpl</guid>
@@ -82,6 +92,31 @@
   <category>virtualization</category>
 </item>
 <item>
+  <title>Own Your Phone initiative</title>
+  <link>https://www.ownyourphone.org/</link>
+  <guid>https://lobste.rs/s/m1joiz</guid>
+  <author>ownyourphone.org via orion_moonclaw</author>
+  <pubDate>Wed, 16 Dec 2026 13:08:26 -0600</pubDate>
+  <comments>https://lobste.rs/s/m1joiz/own_your_phone_initiative</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m1joiz/own_your_phone_initiative"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+  <category>android</category>
+  <category>hardware</category>
+  <category>law</category>
+</item>
+<item>
+  <title>Magnolia, a free post-quantum CA operated in Europe</title>
+  <link>https://blog.magnolia-ca.eu/hello/</link>
+  <guid>https://lobste.rs/s/bkiyn5</guid>
+  <author>blog.magnolia-ca.eu via DMorsing</author>
+  <pubDate>Thu, 17 Dec 2026 14:21:14 -0600</pubDate>
+  <comments>https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>web</category>
+  <category>merkle-trees</category>
+  <category>cryptography</category>
+</item>
+<item>
   <title>JXL Art Gallery – JPEG XL</title>
   <link>https://jpegxl.info/art/</link>
   <guid>https://lobste.rs/s/sc7ltz</guid>
@@ -113,6 +148,16 @@
   <category>law</category>
 </item>
 <item>
+  <title>Some final thoughts for the students in my grad PL class</title>
+  <link>https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/</link>
+  <guid>https://lobste.rs/s/hsidpk</guid>
+  <author>decomposition.al via eatonphil</author>
+  <pubDate>Wed, 16 Dec 2026 10:05:15 -0600</pubDate>
+  <comments>https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>plt</category>
+</item>
+<item>
   <title>A Language For Nobody</title>
   <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
   <guid>https://lobste.rs/s/byrvks</guid>
@@ -134,14 +179,14 @@
   <category>rust</category>
 </item>
 <item>
-  <title>Some final thoughts for the students in my grad PL class</title>
-  <link>https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/</link>
-  <guid>https://lobste.rs/s/hsidpk</guid>
-  <author>decomposition.al via eatonphil</author>
-  <pubDate>Wed, 16 Dec 2026 10:05:15 -0600</pubDate>
-  <comments>https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>plt</category>
+  <title>Feed readers have design issues</title>
+  <link>https://dynomight.net/feed-readers/</link>
+  <guid>https://lobste.rs/s/0tev1o</guid>
+  <author>dynomight.net by dynomight</author>
+  <pubDate>Wed, 16 Dec 2026 15:10:20 -0600</pubDate>
+  <comments>https://lobste.rs/s/0tev1o/feed_readers_have_design_issues</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/0tev1o/feed_readers_have_design_issues"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>design</category>
 </item>
 <item>
   <title>Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond</title>
@@ -155,6 +200,16 @@
   <category>web</category>
 </item>
 <item>
+  <title>Even old CPUs are fast. Stop assuming cryptography is expensive</title>
+  <link>https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/</link>
+  <guid>https://lobste.rs/s/bxzaiy</guid>
+  <author>xpil.eu via nathell</author>
+  <pubDate>Wed, 16 Dec 2026 03:04:45 -0600</pubDate>
+  <comments>https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>cryptography</category>
+</item>
+<item>
   <title>RFD 801 Technical Review at Oxide</title>
   <link>https://rfd.shared.oxide.computer/rfd/0801</link>
   <guid>https://lobste.rs/s/eyhqyo</guid>
@@ -165,15 +220,25 @@
   <category>practices</category>
 </item>
 <item>
-  <title>Unpatched critical vulnerabilities in orjson</title>
-  <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
-  <guid>https://lobste.rs/s/ovxbaa</guid>
-  <author>blog.trailofbits.com via jo3_l</author>
-  <pubDate>Thu, 10 Dec 2026 09:16:49 -0600</pubDate>
-  <comments>https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>python</category>
-  <category>security</category>
+  <title>Introducing HTC, The Haskell Typechecker</title>
+  <link>https://artingh.com/posts/introducing-htc/index.html</link>
+  <guid>https://lobste.rs/s/epyska</guid>
+  <author>artingh.com via abhin4v</author>
+  <pubDate>Thu, 17 Dec 2026 06:36:56 -0600</pubDate>
+  <comments>https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>haskell</category>
+</item>
+<item>
+  <title>RIP, Kovacs</title>
+  <link>https://aphyr.com/posts/432-rip-kovacs</link>
+  <guid>https://lobste.rs/s/ofn27w</guid>
+  <author>aphyr.com via pgr0ss</author>
+  <pubDate>Thu, 17 Dec 2026 00:02:31 -0600</pubDate>
+  <comments>https://lobste.rs/s/ofn27w/rip_kovacs</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ofn27w/rip_kovacs"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>linux</category>
+  <category>culture</category>
 </item>
 <item>
   <title>horb of the mivvel</title>
@@ -196,16 +261,6 @@
   <category>osdev</category>
 </item>
 <item>
-  <title>Even old CPUs are fast. Stop assuming cryptography is expensive</title>
-  <link>https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/</link>
-  <guid>https://lobste.rs/s/bxzaiy</guid>
-  <author>xpil.eu via nathell</author>
-  <pubDate>Wed, 16 Dec 2026 03:04:45 -0600</pubDate>
-  <comments>https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>cryptography</category>
-</item>
-<item>
   <title>FreeBSD 15.2</title>
   <link>https://www.freebsd.org/releases/15.2R/relnotes/</link>
   <guid>https://lobste.rs/s/1djqez</guid>
@@ -215,60 +270,6 @@
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/1djqez/freebsd_15_2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>freebsd</category>
   <category>release</category>
-</item>
-<item>
-  <title>I Already Had OpenSSH</title>
-  <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
-  <guid>https://lobste.rs/s/ag8brs</guid>
-  <author>it-notes.dragas.net via diktomat</author>
-  <pubDate>Tue, 15 Dec 2026 03:23:00 -0600</pubDate>
-  <comments>https://lobste.rs/s/ag8brs/i_already_had_openssh</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ag8brs/i_already_had_openssh"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>devops</category>
-</item>
-<item>
-  <title>L4 In Small Pieces</title>
-  <link>https://tk.inc/blog/l4-in-small-pieces/</link>
-  <guid>https://lobste.rs/s/nfy9ny</guid>
-  <author>tk.inc via GrayGnome</author>
-  <pubDate>Fri, 11 Dec 2026 20:02:12 -0600</pubDate>
-  <comments>https://lobste.rs/s/nfy9ny/l4_small_pieces</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/nfy9ny/l4_small_pieces"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>osdev</category>
-</item>
-<item>
-  <title>Own Your Phone initiative</title>
-  <link>https://www.ownyourphone.org/</link>
-  <guid>https://lobste.rs/s/m1joiz</guid>
-  <author>ownyourphone.org via orion_moonclaw</author>
-  <pubDate>Wed, 16 Dec 2026 13:08:26 -0600</pubDate>
-  <comments>https://lobste.rs/s/m1joiz/own_your_phone_initiative</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m1joiz/own_your_phone_initiative"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>security</category>
-  <category>android</category>
-  <category>hardware</category>
-  <category>law</category>
-</item>
-<item>
-  <title>Rust needs to decentralize</title>
-  <link>https://jyn.dev/rust-needs-to-decentralize/</link>
-  <guid>https://lobste.rs/s/y0zb5t</guid>
-  <author>jyn.dev via wrs</author>
-  <pubDate>Sun, 13 Dec 2026 12:41:15 -0600</pubDate>
-  <comments>https://lobste.rs/s/y0zb5t/rust_needs_decentralize</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/y0zb5t/rust_needs_decentralize"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>rust</category>
-  <category>culture</category>
-</item>
-<item>
-  <title>Cube-root attacks</title>
-  <link>https://projectbullrun.org/statements/20261214-cuberoot.html</link>
-  <guid>https://lobste.rs/s/ur8sep</guid>
-  <author>projectbullrun.org via rw-rw-rw-</author>
-  <pubDate>Mon, 14 Dec 2026 10:12:57 -0600</pubDate>
-  <comments>https://lobste.rs/s/ur8sep/cube_root_attacks</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ur8sep/cube_root_attacks"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>cryptography</category>
 </item>
   </channel>
 </rss>
