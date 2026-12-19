@@ -28,6 +28,18 @@
   <category>culture</category>
 </item>
 <item>
+  <title>Magnolia, a free post-quantum CA operated in Europe</title>
+  <link>https://blog.magnolia-ca.eu/hello/</link>
+  <guid>https://lobste.rs/s/bkiyn5</guid>
+  <author>blog.magnolia-ca.eu via DMorsing</author>
+  <pubDate>Thu, 17 Dec 2026 14:21:14 -0600</pubDate>
+  <comments>https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>web</category>
+  <category>merkle-trees</category>
+  <category>cryptography</category>
+</item>
+<item>
   <title>MNT Research: AI Policy</title>
   <link>https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html</link>
   <guid>https://lobste.rs/s/jtfdpl</guid>
@@ -36,20 +48,6 @@
   <comments>https://lobste.rs/s/jtfdpl/mnt_research_ai_policy</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>practices</category>
-</item>
-<item>
-  <title>jank is being renamed to ClojureNative</title>
-  <link>https://jank-lang.org/blog/2026-12-11-clojurenative/</link>
-  <guid>https://lobste.rs/s/dghvwf</guid>
-  <author>jank-lang.org by jeaye</author>
-  <pubDate>Fri, 11 Dec 2026 12:09:58 -0600</pubDate>
-  <comments>https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>lisp</category>
-  <category>compilers</category>
-  <category>c++</category>
-  <category>clojure</category>
-  <category>plt</category>
 </item>
 <item>
   <title>No home</title>
@@ -82,6 +80,16 @@
   <category>go</category>
 </item>
 <item>
+  <title>The irony behind Anna's Archive shutdown</title>
+  <link>https://carette.xyz/posts/money_vs_justice/</link>
+  <guid>https://lobste.rs/s/iqgmqg</guid>
+  <author>carette.xyz by LucidLynx</author>
+  <pubDate>Fri, 18 Dec 2026 07:50:31 -0600</pubDate>
+  <comments>https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>culture</category>
+</item>
+<item>
   <title>The Apparent End Of The Road For Oracle VirtualBox</title>
   <link>https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End</link>
   <guid>https://lobste.rs/s/wmzyo6</guid>
@@ -103,18 +111,6 @@
   <category>android</category>
   <category>hardware</category>
   <category>law</category>
-</item>
-<item>
-  <title>Magnolia, a free post-quantum CA operated in Europe</title>
-  <link>https://blog.magnolia-ca.eu/hello/</link>
-  <guid>https://lobste.rs/s/bkiyn5</guid>
-  <author>blog.magnolia-ca.eu via DMorsing</author>
-  <pubDate>Thu, 17 Dec 2026 14:21:14 -0600</pubDate>
-  <comments>https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>web</category>
-  <category>merkle-trees</category>
-  <category>cryptography</category>
 </item>
 <item>
   <title>JXL Art Gallery – JPEG XL</title>
@@ -158,6 +154,16 @@
   <category>plt</category>
 </item>
 <item>
+  <title>Introducing HTC, The Haskell Typechecker</title>
+  <link>https://artingh.com/posts/introducing-htc/index.html</link>
+  <guid>https://lobste.rs/s/epyska</guid>
+  <author>artingh.com via abhin4v</author>
+  <pubDate>Thu, 17 Dec 2026 06:36:56 -0600</pubDate>
+  <comments>https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>haskell</category>
+</item>
+<item>
   <title>A Language For Nobody</title>
   <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
   <guid>https://lobste.rs/s/byrvks</guid>
@@ -189,6 +195,17 @@
   <category>design</category>
 </item>
 <item>
+  <title>RIP, Kovacs</title>
+  <link>https://aphyr.com/posts/432-rip-kovacs</link>
+  <guid>https://lobste.rs/s/ofn27w</guid>
+  <author>aphyr.com via pgr0ss</author>
+  <pubDate>Thu, 17 Dec 2026 00:02:31 -0600</pubDate>
+  <comments>https://lobste.rs/s/ofn27w/rip_kovacs</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ofn27w/rip_kovacs"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>linux</category>
+  <category>culture</category>
+</item>
+<item>
   <title>Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond</title>
   <link>https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/</link>
   <guid>https://lobste.rs/s/z9qzw8</guid>
@@ -198,16 +215,6 @@
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>hardware</category>
   <category>web</category>
-</item>
-<item>
-  <title>Even old CPUs are fast. Stop assuming cryptography is expensive</title>
-  <link>https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/</link>
-  <guid>https://lobste.rs/s/bxzaiy</guid>
-  <author>xpil.eu via nathell</author>
-  <pubDate>Wed, 16 Dec 2026 03:04:45 -0600</pubDate>
-  <comments>https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>cryptography</category>
 </item>
 <item>
   <title>RFD 801 Technical Review at Oxide</title>
@@ -220,25 +227,25 @@
   <category>practices</category>
 </item>
 <item>
-  <title>Introducing HTC, The Haskell Typechecker</title>
-  <link>https://artingh.com/posts/introducing-htc/index.html</link>
-  <guid>https://lobste.rs/s/epyska</guid>
-  <author>artingh.com via abhin4v</author>
-  <pubDate>Thu, 17 Dec 2026 06:36:56 -0600</pubDate>
-  <comments>https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>haskell</category>
+  <title>Even old CPUs are fast. Stop assuming cryptography is expensive</title>
+  <link>https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/</link>
+  <guid>https://lobste.rs/s/bxzaiy</guid>
+  <author>xpil.eu via nathell</author>
+  <pubDate>Wed, 16 Dec 2026 03:04:45 -0600</pubDate>
+  <comments>https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>cryptography</category>
 </item>
 <item>
-  <title>RIP, Kovacs</title>
-  <link>https://aphyr.com/posts/432-rip-kovacs</link>
-  <guid>https://lobste.rs/s/ofn27w</guid>
-  <author>aphyr.com via pgr0ss</author>
-  <pubDate>Thu, 17 Dec 2026 00:02:31 -0600</pubDate>
-  <comments>https://lobste.rs/s/ofn27w/rip_kovacs</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ofn27w/rip_kovacs"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <title>Former VirtualBox Developers Looking At Creating A Fork</title>
+  <link>https://www.phoronix.com/news/VirtualBox-Fork-Likely</link>
+  <guid>https://lobste.rs/s/356p4z</guid>
+  <author>phoronix.com via alemi</author>
+  <pubDate>Thu, 17 Dec 2026 11:19:20 -0600</pubDate>
+  <comments>https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>linux</category>
-  <category>culture</category>
+  <category>virtualization</category>
 </item>
 <item>
   <title>horb of the mivvel</title>
@@ -251,25 +258,14 @@
   <category>ai</category>
 </item>
 <item>
-  <title>Haiku Activity &amp; Contract Report, November 2026</title>
-  <link>https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/</link>
-  <guid>https://lobste.rs/s/5ma13f</guid>
-  <author>haiku-os.org via FedericoSchonborn</author>
-  <pubDate>Mon, 14 Dec 2026 17:59:53 -0600</pubDate>
-  <comments>https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>osdev</category>
-</item>
-<item>
-  <title>FreeBSD 15.2</title>
-  <link>https://www.freebsd.org/releases/15.2R/relnotes/</link>
-  <guid>https://lobste.rs/s/1djqez</guid>
-  <author>freebsd.org via dgv</author>
-  <pubDate>Tue, 15 Dec 2026 07:41:36 -0600</pubDate>
-  <comments>https://lobste.rs/s/1djqez/freebsd_15_2</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/1djqez/freebsd_15_2"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>freebsd</category>
-  <category>release</category>
+  <title>Offpunk, an offline-first command-line browser</title>
+  <link>https://offpunk.net/index.html</link>
+  <guid>https://lobste.rs/s/q7ksw3</guid>
+  <author>offpunk.net via sloanelybutsurely</author>
+  <pubDate>Thu, 17 Dec 2026 14:06:27 -0600</pubDate>
+  <comments>https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>browsers</category>
 </item>
   </channel>
 </rss>
