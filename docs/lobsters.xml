@@ -50,16 +50,6 @@
   <category>culture</category>
 </item>
 <item>
-  <title>MNT Research: AI Policy</title>
-  <link>https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html</link>
-  <guid>https://lobste.rs/s/jtfdpl</guid>
-  <author>mntre.com via dgv</author>
-  <pubDate>Tue, 15 Dec 2026 07:21:48 -0600</pubDate>
-  <comments>https://lobste.rs/s/jtfdpl/mnt_research_ai_policy</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>practices</category>
-</item>
-<item>
   <title>What code looks like when you're blind</title>
   <link>https://quin.fyi/posts/what-code-looks-like.html</link>
   <guid>https://lobste.rs/s/tqjdmp</guid>
@@ -68,6 +58,16 @@
   <comments>https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>a11y</category>
+</item>
+<item>
+  <title>MNT Research: AI Policy</title>
+  <link>https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html</link>
+  <guid>https://lobste.rs/s/jtfdpl</guid>
+  <author>mntre.com via dgv</author>
+  <pubDate>Tue, 15 Dec 2026 07:21:48 -0600</pubDate>
+  <comments>https://lobste.rs/s/jtfdpl/mnt_research_ai_policy</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>practices</category>
 </item>
 <item>
   <title>No home</title>
@@ -113,6 +113,17 @@
   <category>law</category>
 </item>
 <item>
+  <title>Three bugs in Anthropic's verified Rattle parser</title>
+  <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
+  <guid>https://lobste.rs/s/22yiyc</guid>
+  <author>modulovalue.com by modulovalue</author>
+  <pubDate>Fri, 18 Dec 2026 17:19:45 -0600</pubDate>
+  <comments>https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>compilers</category>
+  <category>formalmethods</category>
+</item>
+<item>
   <title>Let's Code Like It's 1995</title>
   <link>https://www.htmhell.dev/adventcalendar/2026/11/</link>
   <guid>https://lobste.rs/s/emrmni</guid>
@@ -123,15 +134,16 @@
   <category>web</category>
 </item>
 <item>
-  <title>Stop the STOP CSAM Act</title>
-  <link>https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/</link>
-  <guid>https://lobste.rs/s/uw6jqr</guid>
-  <author>blog.cryptographyengineering.com via hijinks</author>
-  <pubDate>Sat, 12 Dec 2026 23:20:19 -0600</pubDate>
-  <comments>https://lobste.rs/s/uw6jqr/stop_stop_csam_act</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uw6jqr/stop_stop_csam_act"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>privacy</category>
+  <title>Adobe Must Die</title>
+  <link>https://www.youtube.com/watch?v=5Xhs11FMI0w</link>
+  <guid>https://lobste.rs/s/r0swnt</guid>
+  <author>youtube.com via FedericoSchonborn</author>
+  <pubDate>Sat, 19 Dec 2026 22:13:26 -0600</pubDate>
+  <comments>https://lobste.rs/s/r0swnt/adobe_must_die</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/r0swnt/adobe_must_die"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>video</category>
   <category>law</category>
+  <category>finance</category>
 </item>
 <item>
   <title>Some final thoughts for the students in my grad PL class</title>
@@ -142,17 +154,6 @@
   <comments>https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>plt</category>
-</item>
-<item>
-  <title>Three bugs in Anthropic's verified Rattle parser</title>
-  <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
-  <guid>https://lobste.rs/s/22yiyc</guid>
-  <author>modulovalue.com by modulovalue</author>
-  <pubDate>Fri, 18 Dec 2026 17:19:45 -0600</pubDate>
-  <comments>https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>compilers</category>
-  <category>formalmethods</category>
 </item>
 <item>
   <title>Introducing HTC, The Haskell Typechecker</title>
@@ -183,17 +184,6 @@
   <comments>https://lobste.rs/s/byrvks/language_for_nobody</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/byrvks/language_for_nobody"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>ai</category>
-</item>
-<item>
-  <title>And now we are Rust</title>
-  <link>https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089</link>
-  <guid>https://lobste.rs/s/fo3c2p</guid>
-  <author>patreon.com via diktomat</author>
-  <pubDate>Sun, 13 Dec 2026 02:37:00 -0600</pubDate>
-  <comments>https://lobste.rs/s/fo3c2p/now_we_are_rust</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fo3c2p/now_we_are_rust"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>release</category>
-  <category>rust</category>
 </item>
 <item>
   <title>Feed readers have design issues</title>
@@ -256,6 +246,16 @@
   <comments>https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>cryptography</category>
+</item>
+<item>
+  <title>Git prepares for its 3.0 release</title>
+  <link>https://lwn.net/SubscriberLink/1113183/274435b7696666a2/</link>
+  <guid>https://lobste.rs/s/irw4qu</guid>
+  <author>lwn.net via calvin</author>
+  <pubDate>Fri, 18 Dec 2026 11:15:24 -0600</pubDate>
+  <comments>https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>vcs</category>
 </item>
 <item>
   <title>8 years with Gleam</title>
