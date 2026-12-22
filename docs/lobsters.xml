@@ -70,16 +70,6 @@
   <category>practices</category>
 </item>
 <item>
-  <title>Go Contributions in the LLM Era</title>
-  <link>https://go.dev/blog/llm-era</link>
-  <guid>https://lobste.rs/s/3dxee8</guid>
-  <author>go.dev via op</author>
-  <pubDate>Mon, 14 Dec 2026 20:56:49 -0600</pubDate>
-  <comments>https://lobste.rs/s/3dxee8/go_contributions_llm_era</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/3dxee8/go_contributions_llm_era"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>go</category>
-</item>
-<item>
   <title>The Apparent End Of The Road For Oracle VirtualBox</title>
   <link>https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End</link>
   <guid>https://lobste.rs/s/wmzyo6</guid>
@@ -155,16 +145,6 @@
   <category>cogsci</category>
 </item>
 <item>
-  <title>Working on Servo and improving the web platform for everyone</title>
-  <link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
-  <guid>https://lobste.rs/s/widi4g</guid>
-  <author>blogs.igalia.com via Signez</author>
-  <pubDate>Mon, 21 Dec 2026 04:14:58 -0600</pubDate>
-  <comments>https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>browsers</category>
-</item>
-<item>
   <title>I want to write good documentation, how do I become a better technical writer?</title>
   <link>https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i</link>
   <guid>https://lobste.rs/s/ptiq4n</guid>
@@ -176,6 +156,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 </description>
   <category>practices</category>
   <category>ask</category>
+</item>
+<item>
+  <title>Working on Servo and improving the web platform for everyone</title>
+  <link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
+  <guid>https://lobste.rs/s/widi4g</guid>
+  <author>blogs.igalia.com via Signez</author>
+  <pubDate>Mon, 21 Dec 2026 04:14:58 -0600</pubDate>
+  <comments>https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>browsers</category>
 </item>
 <item>
   <title>Feed readers have design issues</title>
@@ -199,17 +189,6 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <category>culture</category>
 </item>
 <item>
-  <title>Former VirtualBox Developers Looking At Creating A Fork</title>
-  <link>https://www.phoronix.com/news/VirtualBox-Fork-Likely</link>
-  <guid>https://lobste.rs/s/356p4z</guid>
-  <author>phoronix.com via alemi</author>
-  <pubDate>Thu, 17 Dec 2026 11:19:20 -0600</pubDate>
-  <comments>https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>linux</category>
-  <category>virtualization</category>
-</item>
-<item>
   <title>We have protobuf at home</title>
   <link>https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/</link>
   <guid>https://lobste.rs/s/ahbqfs</guid>
@@ -219,6 +198,17 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>c</category>
   <category>programming</category>
+</item>
+<item>
+  <title>Former VirtualBox Developers Looking At Creating A Fork</title>
+  <link>https://www.phoronix.com/news/VirtualBox-Fork-Likely</link>
+  <guid>https://lobste.rs/s/356p4z</guid>
+  <author>phoronix.com via alemi</author>
+  <pubDate>Thu, 17 Dec 2026 11:19:20 -0600</pubDate>
+  <comments>https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>linux</category>
+  <category>virtualization</category>
 </item>
 <item>
   <title>Offpunk, an offline-first command-line browser</title>
@@ -270,6 +260,18 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pxroda/are_we_over_electron_yet"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>javascript</category>
   <category>web</category>
+</item>
+<item>
+  <title>Devine Lu Linvega - Computers in Amber | Øredev 2026</title>
+  <link>https://www.youtube.com/watch?v=LctBimd4ewk</link>
+  <guid>https://lobste.rs/s/5dlyjb</guid>
+  <author>youtube.com via tumdum</author>
+  <pubDate>Thu, 17 Dec 2026 10:31:14 -0600</pubDate>
+  <comments>https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>video</category>
+  <category>games</category>
+  <category>retrocomputing</category>
 </item>
   </channel>
 </rss>
