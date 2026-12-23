@@ -168,6 +168,17 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <category>design</category>
 </item>
 <item>
+  <title>The Rising Cost of Securing hyper</title>
+  <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
+  <guid>https://lobste.rs/s/pejtxv</guid>
+  <author>seanmonstar.com via dureuill</author>
+  <pubDate>Tue, 22 Dec 2026 12:05:54 -0600</pubDate>
+  <comments>https://lobste.rs/s/pejtxv/rising_cost_securing_hyper</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pejtxv/rising_cost_securing_hyper"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+  <category>rust</category>
+</item>
+<item>
   <title>We have protobuf at home</title>
   <link>https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/</link>
   <guid>https://lobste.rs/s/ahbqfs</guid>
@@ -188,17 +199,6 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ofn27w/rip_kovacs"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>linux</category>
   <category>culture</category>
-</item>
-<item>
-  <title>The Rising Cost of Securing hyper</title>
-  <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
-  <guid>https://lobste.rs/s/pejtxv</guid>
-  <author>seanmonstar.com via dureuill</author>
-  <pubDate>Tue, 22 Dec 2026 12:05:54 -0600</pubDate>
-  <comments>https://lobste.rs/s/pejtxv/rising_cost_securing_hyper</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pejtxv/rising_cost_securing_hyper"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>security</category>
-  <category>rust</category>
 </item>
 <item>
   <title>Offpunk, an offline-first command-line browser</title>
