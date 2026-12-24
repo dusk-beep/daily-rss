@@ -5,18 +5,8 @@
     <link>https://lobste.rs/</link>
     <atom:link href="https://lobste.rs/top/1w.rss" rel="self"/>
     <description>Top Stories of the Past Week</description>
-    <pubDate>Wed, 16 Dec 2026 20:37:41 -0600</pubDate>
+    <pubDate>Fri, 18 Dec 2026 17:15:58 -0600</pubDate>
     <ttl>120</ttl>
-<item>
-  <title>The end of Anna's Archive</title>
-  <link>https://annas-archive.gl/</link>
-  <guid>https://lobste.rs/s/mpr6jg</guid>
-  <author>annas-archive.gl via abrambleninja</author>
-  <pubDate>Wed, 16 Dec 2026 20:37:41 -0600</pubDate>
-  <comments>https://lobste.rs/s/mpr6jg/end_anna_s_archive</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/mpr6jg/end_anna_s_archive"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>culture</category>
-</item>
 <item>
   <title>What code looks like when you're blind</title>
   <link>https://quin.fyi/posts/what-code-looks-like.html</link>
@@ -254,6 +244,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ofn27w/rip_kovacs"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>linux</category>
   <category>culture</category>
+</item>
+<item>
+  <title>The Shellvetica Font Operating System</title>
+  <link>https://eieio.games/shellvetica/</link>
+  <guid>https://lobste.rs/s/s1pwtn</guid>
+  <author>eieio.games via gavinmorrow</author>
+  <pubDate>Wed, 23 Dec 2026 14:00:34 -0600</pubDate>
+  <comments>https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>programming</category>
 </item>
 <item>
   <title>Offpunk, an offline-first command-line browser</title>
