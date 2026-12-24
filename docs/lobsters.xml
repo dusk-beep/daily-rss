@@ -5,18 +5,8 @@
     <link>https://lobste.rs/</link>
     <atom:link href="https://lobste.rs/top/1w.rss" rel="self"/>
     <description>Top Stories of the Past Week</description>
-    <pubDate>Wed, 16 Dec 2026 13:57:12 -0600</pubDate>
+    <pubDate>Wed, 16 Dec 2026 20:37:41 -0600</pubDate>
     <ttl>120</ttl>
-<item>
-  <title>Internet Friends</title>
-  <link>https://xkcd.com/3338/</link>
-  <guid>https://lobste.rs/s/zxir67</guid>
-  <author>xkcd.com via gmem</author>
-  <pubDate>Wed, 16 Dec 2026 13:57:12 -0600</pubDate>
-  <comments>https://lobste.rs/s/zxir67/internet_friends</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zxir67/internet_friends"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>culture</category>
-</item>
 <item>
   <title>The end of Anna's Archive</title>
   <link>https://annas-archive.gl/</link>
@@ -60,17 +50,113 @@
   <category>culture</category>
 </item>
 <item>
-  <title>Own Your Phone initiative</title>
-  <link>https://www.ownyourphone.org/</link>
-  <guid>https://lobste.rs/s/m1joiz</guid>
-  <author>ownyourphone.org via orion_moonclaw</author>
-  <pubDate>Wed, 16 Dec 2026 13:08:26 -0600</pubDate>
-  <comments>https://lobste.rs/s/m1joiz/own_your_phone_initiative</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/m1joiz/own_your_phone_initiative"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <title>Please just email me security reports</title>
+  <link>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</link>
+  <guid>https://lobste.rs/s/u6lrzv</guid>
+  <author> by pushcx</author>
+  <pubDate>Wed, 23 Dec 2026 08:38:59 -0600</pubDate>
+  <comments>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</comments>
+  <description>&lt;p&gt;Quick reminder. &lt;a href="https://lobste.rs/~pushcx#:~:text=E%2Dmail%20my%20first%20name%20@push.cx%20regarding%20site%20security" rel="ugc"&gt;My profile&lt;/a&gt; and our repo's &lt;a href="https://github.com/lobsters/lobsters/blob/main/SECURITY.md" rel="ugc"&gt;SECURITY.txt&lt;/a&gt; have said for years to email me to report potential security problems. Like every open source maintainer, I've seen a &lt;a href="https://lobste.rs/c/c2z24c" rel="ugc"&gt;sharp increase in reports&lt;/a&gt; this year. I take security reports seriously, I try to give credit how people prefer (not at all, in the commit message, with a hatted comment on their blog post submitted to the site, in a reference letter). I'm not any kind of security expert (obvious from the commit log) or especially familiar with security culture norms, but please don't do whatever this is. Because Lobsters is an entirely noncommercial hobby project I can post about this and as promised get blacklisted, even get 0-days dumped or sold. But please just talk to me instead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;From: KVC Onboarding &lt;a href="mailto:kvc-onboarding@kohirc.com" rel="ugc"&gt;kvc-onboarding@kohirc.com&lt;/a&gt;
+To: &lt;a href="mailto:peter@push.cx" rel="ugc"&gt;peter@push.cx&lt;/a&gt;
+Subject: [Kohi Vulnerability Coordination] 55 validated security finding(s) in
+Lobsters: one in full, the rest when you join KVC
+Date: Wed, 23 Dec 2026 08:28:19 -0000
+Message-ID: &lt;a href="mailto:179801449961.1.15554910020805703304@kohirc.com" rel="ugc"&gt;179801449961.1.15554910020805703304@kohirc.com&lt;/a&gt;
+Auto-Submitted: auto-generated
+X-KVC-Outbox: 147
+List-Unsubscribe:
+&lt;a href="https://kvc.bspider.io/onboarding/stop/%5Bredacted%5D" rel="ugc"&gt;https://kvc.bspider.io/onboarding/stop/[redacted]&lt;/a&gt;
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+boundary="===============1631897850369701923=="
+Lines: 2203
+Tags: $HasAttachment&lt;/p&gt;
+&lt;p&gt;KVC&lt;/p&gt;
+&lt;p&gt;Kohi Vulnerability Coordination&lt;/p&gt;
+&lt;p&gt;Validated findings for Lobsters&lt;/p&gt;
+&lt;p&gt;Hello Lobsters, Blue Spider, an automated source-code auditor, found and proved 55 validated finding(s) in Lobsters 9a4b9e7, pinned to commit 9a4b9e74b291, filed as KVC-2026-01161 to KVC-2026-01215. We coordinate the disclosure, free of charge, so you can fix it before it is public.&lt;/p&gt;
+&lt;p&gt;New to KVC? The Guide (&lt;a href="https://kvc.bspider.io/guide" rel="ugc"&gt;https://kvc.bspider.io/guide&lt;/a&gt;) walks through every step, from this email to publication, with the dates.&lt;/p&gt;
+&lt;p&gt;High: 2 Medium: 38 Low: 14&lt;/p&gt;
+&lt;p&gt;One finding in full&lt;/p&gt;
+&lt;p&gt;This first email shows one finding in full, handpicked by KRC to show that the findings are real: Unused ActiveStorage routes let anonymous visitors write arbitrary files into the volume that holds the SQLite databases (High, CWE-770, KVC-2026-01162). Its write-up, the working proof of concept, the exact request and response and the evidence are in one password-protected zip held on KVC. We send the link, never the file.&lt;/p&gt;
+&lt;p&gt;Download the evidence (.zip) (&lt;a href="https://kvc.bspider.io/bundle/%5Bredacted%5D" rel="ugc"&gt;https://kvc.bspider.io/bundle/[redacted]&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;Password: [redacted]&lt;/p&gt;
+&lt;p&gt;The other 54 findings&lt;/p&gt;
+&lt;p&gt;What they are, by class of weakness. No title and no detail of them is given before Lobsters has joined; each opens on your KVC dashboard once it has.&lt;/p&gt;
+&lt;p&gt;Weakness  Severity  Found&lt;/p&gt;
+&lt;p&gt;CWE-407 Inefficient Algorithmic Complexity  High 1&lt;/p&gt;
+&lt;p&gt;CWE-863 Incorrect Authorization  Medium 4 Low 1 5&lt;/p&gt;
+&lt;p&gt;CWE-200 Information Disclosure  Medium 4&lt;/p&gt;
+&lt;p&gt;CWE-602 Client-Side Enforcement of Server-Side Security  Medium 1 Low 2 Unrated 1 4&lt;/p&gt;
+&lt;p&gt;CWE-770 Allocation of Resources Without Limits or Throttling  Medium 4&lt;/p&gt;
+&lt;p&gt;CWE-841 Improper Enforcement of Behavioral Workflow  Medium 3&lt;/p&gt;
+&lt;p&gt;CWE-345 Insufficient Verification of Data Authenticity  Medium 2&lt;/p&gt;
+&lt;p&gt;CWE-672 Operation on a Resource after Expiration or Release  Medium 2&lt;/p&gt;
+&lt;p&gt;CWE-799 Improper Control of Interaction Frequency  Medium 2&lt;/p&gt;
+&lt;p&gt;CWE-1462 Improper Session Management  Medium 1 Low 1 2&lt;/p&gt;
+&lt;p&gt;CWE-201 Insertion of Sensitive Information Into Sent Data  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-204 Observable Response Discrepancy  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-213 Exposure of Sensitive Information Due to Incompatible Policies  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-294 Authentication Bypass by Capture-replay  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-319 Cleartext Transmission of Sensitive Information  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-349 Acceptance of Extraneous Untrusted Data With Trusted Data  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-352 Cross-Site Request Forgery (CSRF)  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-598 Use of HTTP Request With Sensitive Query String  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-620 Unverified Password Change  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-640 Weak Password Recovery Mechanism for Forgotten Password  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-650 Trusting HTTP Permission Methods on the Server Side  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-703 Improper Check or Handling of Exceptional Conditions  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-807 Reliance on Untrusted Inputs in a Security Decision  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-918 Server-Side Request Forgery (SSRF)  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-1188 Initialization of a Resource with an Insecure Default  Medium 1&lt;/p&gt;
+&lt;p&gt;CWE-367 Time-of-check Time-of-use (TOCTOU) Race Condition  Low 2&lt;/p&gt;
+&lt;p&gt;CWE-93 Improper Neutralization of CRLF Sequences  Low 1&lt;/p&gt;
+&lt;p&gt;CWE-223 Omission of Security-relevant Information  Low 1&lt;/p&gt;
+&lt;p&gt;CWE-288 Authentication Bypass Using an Alternate Path or Channel  Low 1&lt;/p&gt;
+&lt;p&gt;CWE-359 Exposure of Private Personal Information to an Unauthorized Actor  Low 1&lt;/p&gt;
+&lt;p&gt;CWE-451 User Interface (UI) Misrepresentation of Critical Information  Low 1&lt;/p&gt;
+&lt;p&gt;CWE-697 Incorrect Comparison  Low 1&lt;/p&gt;
+&lt;p&gt;CWE-837 Improper Enforcement of a Single, Unique Action  Low 1&lt;/p&gt;
+&lt;p&gt;CWE-1220 Insufficient Granularity of Access Control  Low 1&lt;/p&gt;
+&lt;p&gt;Answer each finding, report the fix and reach disclosure in your KVC dashboard, with the people of your organisation you invite. One place for every finding about your software, now and later.&lt;/p&gt;
+&lt;p&gt;Join KVC (&lt;a href="https://kvc.bspider.io/invite/%5Bredacted%5D" rel="ugc"&gt;https://kvc.bspider.io/invite/[redacted]&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;21 days to join, then 45 days for each finding&lt;/p&gt;
+&lt;p&gt;Lobsters has 21 days from this email to join KVC: the last day is 13 January 2027. That time is for joining, not for fixing. Each finding's 45 days start the moment someone from Lobsters joins through the link in this email, the finding shown in full included; when they end, a finding not fixed is published in full with its proof of concept. Nothing extends either clock. A finding you report fixed before then is published with your fix.&lt;/p&gt;
+&lt;p&gt;What not joining costs&lt;/p&gt;
+&lt;p&gt;A blacklist, and full disclosure. If nobody from Lobsters has joined by 13 January 2027, Lobsters is blacklisted on KVC and every finding in github.com/lobsters/lobsters is published in full, with its proof of concept. A vendor with reputation on KVC is first restricted, as a warning.&lt;/p&gt;
+&lt;p&gt;Your whole software line. A blacklist is the vendor's, not one product's: it covers every software Lobsters publishes, also what it releases later. Each is rated "Acted in bad faith" on KVC, the blacklist has no end date, and the operators of that software are warned.&lt;/p&gt;
+&lt;p&gt;Mothra. A finding that leaves coordination may be sold on the Mothra marketplace instead of being coordinated with you.&lt;/p&gt;
+&lt;p&gt;What joining gives&lt;/p&gt;
+&lt;p&gt;A public ranking that speaks for you. KVC ranks vendors by how they answer and fix. Every answer and every fix earns Lobsters points, and the people who run your software see them.&lt;/p&gt;
+&lt;p&gt;A free full audit. Fix 70 percent of an audit's findings through Mutual Coordination (your fix, confirmed by both sides and signed off by you by email) and Lobsters earns one full Blue Spider audit of any codebase it owns, free of charge.&lt;/p&gt;
+&lt;p&gt;Where coordination happens&lt;/p&gt;
+&lt;p&gt;On KVC, and nowhere else. Kohi Research Collective coordinates every finding on KVC. It does not move a case to Lobsters's own ticketing system, to HackerOne, Bugcrowd or any other bug-bounty or vendor platform, and files no report there. Replies to this email are not read: once Lobsters has joined, every finding is answered on KVC, in its own thread.&lt;/p&gt;
+&lt;p&gt;Paid work. Coordination costs nothing. If Lobsters wants Kohi Research Collective's paid work, an audit of another codebase, a re-test of a fix or ongoing auditing, write to &lt;a href="mailto:kvc@kohirc.com" rel="ugc"&gt;kvc@kohirc.com&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Reminders, and opting out&lt;/p&gt;
+&lt;p&gt;Until someone from Lobsters has joined, KVC writes to this address again on day 7 (30 December 2026), day 14 (06 January 2027) and day 19 (11 January 2027). The reminders stop the moment someone joins.&lt;/p&gt;
+&lt;p&gt;Opt out of onboarding (&lt;a href="https://kvc.bspider.io/onboarding/stop/%5Bredacted%5D" rel="ugc"&gt;https://kvc.bspider.io/onboarding/stop/[redacted]&lt;/a&gt;) only to refuse coordination: Lobsters is then blacklisted on KVC at once and cannot join afterwards, the links to join in KVC's emails stop working, and on 13 January 2027 every finding is published in full, with its proof of concept, or sold on the Mothra marketplace. The emails stop with it.&lt;/p&gt;
+&lt;p&gt;Replies to this email are not read. Answer in KVC, under Threads: every question, dispute or fix notice is a numbered thread there, and KRC answers within two working days.&lt;/p&gt;
+&lt;p&gt;KVC is not offered in every country. If its pages do not open from your network, ask for an exception at ban.kohirc.com (&lt;a href="https://ban.kohirc.com" rel="ugc"&gt;https://ban.kohirc.com&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;The Guide: how coordination on KVC works, step by step (&lt;a href="https://kvc.bspider.io/guide" rel="ugc"&gt;https://kvc.bspider.io/guide&lt;/a&gt;) Our vulnerability coordination guidelines (&lt;a href="https://kvc.bspider.io/policy/coordination" rel="ugc"&gt;https://kvc.bspider.io/policy/coordination&lt;/a&gt;) Our privacy policy (&lt;a href="https://kvc.bspider.io/policy/privacy" rel="ugc"&gt;https://kvc.bspider.io/policy/privacy&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;Scanned by Blue Spider This audit was produced by Blue Spider, Kohi Research Collective's zero-day engine.&lt;/p&gt;
+&lt;p&gt;KVC, Kohi Vulnerability Coordination, run by Kohi Research Collective. You received this because validated findings about your software were filed with us.&lt;/p&gt;
+&lt;/blockquote&gt;
+</description>
+  <category>meta</category>
   <category>security</category>
-  <category>android</category>
-  <category>hardware</category>
-  <category>law</category>
+</item>
+<item>
+  <title>The Rising Cost of Securing hyper</title>
+  <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
+  <guid>https://lobste.rs/s/pejtxv</guid>
+  <author>seanmonstar.com via dureuill</author>
+  <pubDate>Tue, 22 Dec 2026 12:05:54 -0600</pubDate>
+  <comments>https://lobste.rs/s/pejtxv/rising_cost_securing_hyper</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pejtxv/rising_cost_securing_hyper"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+  <category>rust</category>
 </item>
 <item>
   <title>Three bugs in Anthropic's verified Rattle parser</title>
@@ -94,16 +180,6 @@
   <category>browsers</category>
 </item>
 <item>
-  <title>Some final thoughts for the students in my grad PL class</title>
-  <link>https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/</link>
-  <guid>https://lobste.rs/s/hsidpk</guid>
-  <author>decomposition.al via eatonphil</author>
-  <pubDate>Wed, 16 Dec 2026 10:05:15 -0600</pubDate>
-  <comments>https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>plt</category>
-</item>
-<item>
   <title>I want to write good documentation, how do I become a better technical writer?</title>
   <link>https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i</link>
   <guid>https://lobste.rs/s/ptiq4n</guid>
@@ -115,6 +191,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 </description>
   <category>practices</category>
   <category>ask</category>
+</item>
+<item>
+  <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
+  <link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
+  <guid>https://lobste.rs/s/xl2iuk</guid>
+  <author>alastair.is via calvin</author>
+  <pubDate>Mon, 21 Dec 2026 18:26:47 -0600</pubDate>
+  <comments>https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>css</category>
 </item>
 <item>
   <title>The idea was so cool, I just had to try it</title>
@@ -146,37 +232,6 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <comments>https://lobste.rs/s/2epvs0/adhd_simulator</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/2epvs0/adhd_simulator"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>cogsci</category>
-</item>
-<item>
-  <title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
-  <link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
-  <guid>https://lobste.rs/s/xl2iuk</guid>
-  <author>alastair.is via calvin</author>
-  <pubDate>Mon, 21 Dec 2026 18:26:47 -0600</pubDate>
-  <comments>https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>css</category>
-</item>
-<item>
-  <title>Feed readers have design issues</title>
-  <link>https://dynomight.net/feed-readers/</link>
-  <guid>https://lobste.rs/s/0tev1o</guid>
-  <author>dynomight.net by dynomight</author>
-  <pubDate>Wed, 16 Dec 2026 15:10:20 -0600</pubDate>
-  <comments>https://lobste.rs/s/0tev1o/feed_readers_have_design_issues</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/0tev1o/feed_readers_have_design_issues"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>design</category>
-</item>
-<item>
-  <title>The Rising Cost of Securing hyper</title>
-  <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
-  <guid>https://lobste.rs/s/pejtxv</guid>
-  <author>seanmonstar.com via dureuill</author>
-  <pubDate>Tue, 22 Dec 2026 12:05:54 -0600</pubDate>
-  <comments>https://lobste.rs/s/pejtxv/rising_cost_securing_hyper</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pejtxv/rising_cost_securing_hyper"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>security</category>
-  <category>rust</category>
 </item>
 <item>
   <title>We have protobuf at home</title>
@@ -222,14 +277,14 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <category>virtualization</category>
 </item>
 <item>
-  <title>Even old CPUs are fast. Stop assuming cryptography is expensive</title>
-  <link>https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/</link>
-  <guid>https://lobste.rs/s/bxzaiy</guid>
-  <author>xpil.eu via nathell</author>
-  <pubDate>Wed, 16 Dec 2026 03:04:45 -0600</pubDate>
-  <comments>https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>cryptography</category>
+  <title>Spritely Goblins v0.19.0: End-to-end encrypted relays</title>
+  <link>https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html</link>
+  <guid>https://lobste.rs/s/ykqvgb</guid>
+  <author>spritely.institute via robinheghan</author>
+  <pubDate>Tue, 22 Dec 2026 15:30:20 -0600</pubDate>
+  <comments>https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>networking</category>
 </item>
 <item>
   <title>8 years with Gleam</title>
@@ -242,6 +297,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <category>gleam</category>
 </item>
 <item>
+  <title>The Death of Flash</title>
+  <link>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</link>
+  <guid>https://lobste.rs/s/e5wpnr</guid>
+  <author>selfawaresoup.com via FedericoSchonborn</author>
+  <pubDate>Mon, 21 Dec 2026 17:11:01 -0600</pubDate>
+  <comments>https://lobste.rs/s/e5wpnr/death_flash</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/e5wpnr/death_flash"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>web</category>
+</item>
+<item>
   <title>Git prepares for its 3.0 release</title>
   <link>https://lwn.net/SubscriberLink/1113183/274435b7696666a2/</link>
   <guid>https://lobste.rs/s/irw4qu</guid>
@@ -250,6 +315,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <comments>https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>vcs</category>
+</item>
+<item>
+  <title>Guix deployed on Top-500 supercomputer Adastra</title>
+  <link>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</link>
+  <guid>https://lobste.rs/s/vz2uyr</guid>
+  <author>hpc.guix.info via FedericoSchonborn</author>
+  <pubDate>Mon, 21 Dec 2026 04:47:39 -0600</pubDate>
+  <comments>https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>nix</category>
 </item>
 <item>
   <title>Are we over Electron yet?</title>
@@ -263,14 +338,26 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <category>web</category>
 </item>
 <item>
-  <title>Guix deployed on Top-500 supercomputer Adastra</title>
-  <link>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</link>
-  <guid>https://lobste.rs/s/vz2uyr</guid>
-  <author>hpc.guix.info via FedericoSchonborn</author>
-  <pubDate>Mon, 21 Dec 2026 04:47:39 -0600</pubDate>
-  <comments>https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>nix</category>
+  <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
+  <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
+  <guid>https://lobste.rs/s/bqr7fk</guid>
+  <author>patreon.com via scanner_brightly</author>
+  <pubDate>Sun, 20 Dec 2026 09:41:11 -0600</pubDate>
+  <comments>https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+</item>
+<item>
+  <title>Devine Lu Linvega - Computers in Amber | Øredev 2026</title>
+  <link>https://www.youtube.com/watch?v=LctBimd4ewk</link>
+  <guid>https://lobste.rs/s/5dlyjb</guid>
+  <author>youtube.com via tumdum</author>
+  <pubDate>Thu, 17 Dec 2026 10:31:14 -0600</pubDate>
+  <comments>https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>video</category>
+  <category>games</category>
+  <category>retrocomputing</category>
 </item>
   </channel>
 </rss>
