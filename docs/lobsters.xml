@@ -5,27 +5,19 @@
     <link>https://lobste.rs/</link>
     <atom:link href="https://lobste.rs/top/1w.rss" rel="self"/>
     <description>Top Stories of the Past Week</description>
-    <pubDate>Fri, 18 Dec 2026 17:15:58 -0600</pubDate>
+    <pubDate>Thu, 24 Dec 2026 09:44:49 -0600</pubDate>
     <ttl>120</ttl>
 <item>
-  <title>What code looks like when you're blind</title>
-  <link>https://quin.fyi/posts/what-code-looks-like.html</link>
-  <guid>https://lobste.rs/s/tqjdmp</guid>
-  <author>quin.fyi by Quin</author>
-  <pubDate>Fri, 18 Dec 2026 17:15:58 -0600</pubDate>
-  <comments>https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>a11y</category>
-</item>
-<item>
-  <title>The irony behind Anna's Archive shutdown</title>
-  <link>https://carette.xyz/posts/money_vs_justice/</link>
-  <guid>https://lobste.rs/s/iqgmqg</guid>
-  <author>carette.xyz by LucidLynx</author>
-  <pubDate>Fri, 18 Dec 2026 07:50:31 -0600</pubDate>
-  <comments>https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>culture</category>
+  <title>Happy Holidays to you and all of your folks</title>
+  <link>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</link>
+  <guid>https://lobste.rs/s/rnxsrv</guid>
+  <author> by freddyb</author>
+  <pubDate>Thu, 24 Dec 2026 09:44:49 -0600</pubDate>
+  <comments>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</comments>
+  <description>&lt;p&gt;Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect.&lt;/p&gt;
+&lt;p&gt;Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)&lt;/p&gt;
+</description>
+  <category>ask</category>
 </item>
 <item>
   <title>Please just email me security reports</title>
@@ -126,27 +118,14 @@ Tags: $HasAttachment&lt;/p&gt;
   <category>security</category>
 </item>
 <item>
-  <title>Happy Holidays to you and all of your folks</title>
-  <link>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</link>
-  <guid>https://lobste.rs/s/rnxsrv</guid>
-  <author> by freddyb</author>
-  <pubDate>Thu, 24 Dec 2026 09:44:49 -0600</pubDate>
-  <comments>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</comments>
-  <description>&lt;p&gt;Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect.&lt;/p&gt;
-&lt;p&gt;Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)&lt;/p&gt;
-</description>
-  <category>ask</category>
-</item>
-<item>
-  <title>The Rising Cost of Securing hyper</title>
-  <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
-  <guid>https://lobste.rs/s/pejtxv</guid>
-  <author>seanmonstar.com via dureuill</author>
-  <pubDate>Tue, 22 Dec 2026 12:05:54 -0600</pubDate>
-  <comments>https://lobste.rs/s/pejtxv/rising_cost_securing_hyper</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pejtxv/rising_cost_securing_hyper"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <title>backdoor in upstream anacron since Dec 2025</title>
+  <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
+  <guid>https://lobste.rs/s/4fbd1w</guid>
+  <author>openwall.com via dzwdz</author>
+  <pubDate>Thu, 24 Dec 2026 14:11:52 -0600</pubDate>
+  <comments>https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>security</category>
-  <category>rust</category>
 </item>
 <item>
   <title>The Shellvetica Font Operating System</title>
@@ -159,15 +138,15 @@ Tags: $HasAttachment&lt;/p&gt;
   <category>programming</category>
 </item>
 <item>
-  <title>Three bugs in Anthropic's verified Rattle parser</title>
-  <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
-  <guid>https://lobste.rs/s/22yiyc</guid>
-  <author>modulovalue.com by modulovalue</author>
-  <pubDate>Fri, 18 Dec 2026 17:19:45 -0600</pubDate>
-  <comments>https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>compilers</category>
-  <category>formalmethods</category>
+  <title>The Rising Cost of Securing hyper</title>
+  <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
+  <guid>https://lobste.rs/s/pejtxv</guid>
+  <author>seanmonstar.com via dureuill</author>
+  <pubDate>Tue, 22 Dec 2026 12:05:54 -0600</pubDate>
+  <comments>https://lobste.rs/s/pejtxv/rising_cost_securing_hyper</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pejtxv/rising_cost_securing_hyper"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+  <category>rust</category>
 </item>
 <item>
   <title>Working on Servo and improving the web platform for everyone</title>
@@ -203,25 +182,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <category>css</category>
 </item>
 <item>
-  <title>The idea was so cool, I just had to try it</title>
-  <link>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</link>
-  <guid>https://lobste.rs/s/ehd2d8</guid>
-  <author>unsung.aresluna.org via anex9d</author>
-  <pubDate>Sun, 20 Dec 2026 08:13:15 -0600</pubDate>
-  <comments>https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>design</category>
-  <category>historical</category>
-</item>
-<item>
-  <title>backdoor in upstream anacron since Dec 2025</title>
-  <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
-  <guid>https://lobste.rs/s/4fbd1w</guid>
-  <author>openwall.com via dzwdz</author>
-  <pubDate>Thu, 24 Dec 2026 14:11:52 -0600</pubDate>
-  <comments>https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>security</category>
+  <title>Futhark 1.0 released</title>
+  <link>https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html</link>
+  <guid>https://lobste.rs/s/s0q0jc</guid>
+  <author>futhark-lang.org by athas</author>
+  <pubDate>Thu, 24 Dec 2026 05:49:05 -0600</pubDate>
+  <comments>https://lobste.rs/s/s0q0jc/futhark_1_0_released</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/s0q0jc/futhark_1_0_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>release</category>
+  <category>programming</category>
 </item>
 <item>
   <title>What the hell happened to SkyMall's IP addresses?</title>
@@ -234,25 +203,35 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <category>networking</category>
 </item>
 <item>
-  <title>The ADHD simulator</title>
-  <link>https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html</link>
-  <guid>https://lobste.rs/s/2epvs0</guid>
-  <author>straitstimes.com via rw-rw-rw-</author>
-  <pubDate>Fri, 18 Dec 2026 05:40:34 -0600</pubDate>
-  <comments>https://lobste.rs/s/2epvs0/adhd_simulator</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/2epvs0/adhd_simulator"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>cogsci</category>
+  <title>The idea was so cool, I just had to try it</title>
+  <link>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</link>
+  <guid>https://lobste.rs/s/ehd2d8</guid>
+  <author>unsung.aresluna.org via anex9d</author>
+  <pubDate>Sun, 20 Dec 2026 08:13:15 -0600</pubDate>
+  <comments>https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>design</category>
+  <category>historical</category>
 </item>
 <item>
-  <title>Futhark 1.0 released</title>
-  <link>https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html</link>
-  <guid>https://lobste.rs/s/s0q0jc</guid>
-  <author>futhark-lang.org by athas</author>
-  <pubDate>Thu, 24 Dec 2026 05:49:05 -0600</pubDate>
-  <comments>https://lobste.rs/s/s0q0jc/futhark_1_0_released</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/s0q0jc/futhark_1_0_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>release</category>
-  <category>programming</category>
+  <title>Gram 3.8.0 released</title>
+  <link>https://gram-editor.com/posts/release-3.8.0/</link>
+  <guid>https://lobste.rs/s/pct003</guid>
+  <author>gram-editor.com via FedericoSchonborn</author>
+  <pubDate>Thu, 24 Dec 2026 07:23:53 -0600</pubDate>
+  <comments>https://lobste.rs/s/pct003/gram_3_8_0_released</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pct003/gram_3_8_0_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>editors</category>
+</item>
+<item>
+  <title>Migrating off Gmail in 14 easy steps</title>
+  <link>https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html</link>
+  <guid>https://lobste.rs/s/xmh070</guid>
+  <author>leahneukirchen.org via fanf</author>
+  <pubDate>Wed, 23 Dec 2026 15:12:05 -0600</pubDate>
+  <comments>https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>email</category>
 </item>
 <item>
   <title>We have protobuf at home</title>
@@ -266,16 +245,6 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <category>programming</category>
 </item>
 <item>
-  <title>Migrating off Gmail in 14 easy steps</title>
-  <link>https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html</link>
-  <guid>https://lobste.rs/s/xmh070</guid>
-  <author>leahneukirchen.org via fanf</author>
-  <pubDate>Wed, 23 Dec 2026 15:12:05 -0600</pubDate>
-  <comments>https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>email</category>
-</item>
-<item>
   <title>Spritely Goblins v0.19.0: End-to-end encrypted relays</title>
   <link>https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html</link>
   <guid>https://lobste.rs/s/ykqvgb</guid>
@@ -284,6 +253,27 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <comments>https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>networking</category>
+</item>
+<item>
+  <title>Announcing Rust 1.101.0</title>
+  <link>https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</link>
+  <guid>https://lobste.rs/s/ccll5t</guid>
+  <author>blog.rust-lang.org via ettolrach</author>
+  <pubDate>Thu, 24 Dec 2026 09:13:31 -0600</pubDate>
+  <comments>https://lobste.rs/s/ccll5t/announcing_rust_1_101_0</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ccll5t/announcing_rust_1_101_0"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>release</category>
+  <category>rust</category>
+</item>
+<item>
+  <title>I Got an E-Ink Keychain Thing</title>
+  <link>https://abhi.now/blog/an-eink-keychain-thing/</link>
+  <guid>https://lobste.rs/s/tb7z1m</guid>
+  <author>abhi.now by abhigyantrips</author>
+  <pubDate>Thu, 24 Dec 2026 16:47:48 -0600</pubDate>
+  <comments>https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>hardware</category>
 </item>
 <item>
   <title>AI in programming languages theory: a position paper</title>
@@ -298,14 +288,14 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <category>plt</category>
 </item>
 <item>
-  <title>8 years with Gleam</title>
-  <link>https://crowdhailer.me/2026-12-17/8-years-with-gleam/</link>
-  <guid>https://lobste.rs/s/rhejhq</guid>
-  <author>crowdhailer.me via aggsol</author>
-  <pubDate>Fri, 18 Dec 2026 03:03:12 -0600</pubDate>
-  <comments>https://lobste.rs/s/rhejhq/8_years_with_gleam</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rhejhq/8_years_with_gleam"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>gleam</category>
+  <title>The Joy of Missing Out</title>
+  <link>https://luminousmen.com/post/the-joy-of-missing-out/</link>
+  <guid>https://lobste.rs/s/givqzm</guid>
+  <author>luminousmen.com via aggsol</author>
+  <pubDate>Mon, 21 Dec 2026 23:42:17 -0600</pubDate>
+  <comments>https://lobste.rs/s/givqzm/joy_missing_out</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/givqzm/joy_missing_out"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>philosophy</category>
 </item>
 <item>
   <title>The Death of Flash</title>
@@ -318,24 +308,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <category>web</category>
 </item>
 <item>
-  <title>Git prepares for its 3.0 release</title>
-  <link>https://lwn.net/SubscriberLink/1113183/274435b7696666a2/</link>
-  <guid>https://lobste.rs/s/irw4qu</guid>
-  <author>lwn.net via calvin</author>
-  <pubDate>Fri, 18 Dec 2026 11:15:24 -0600</pubDate>
-  <comments>https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>vcs</category>
-</item>
-<item>
-  <title>The Joy of Missing Out</title>
-  <link>https://luminousmen.com/post/the-joy-of-missing-out/</link>
-  <guid>https://lobste.rs/s/givqzm</guid>
-  <author>luminousmen.com via aggsol</author>
-  <pubDate>Mon, 21 Dec 2026 23:42:17 -0600</pubDate>
-  <comments>https://lobste.rs/s/givqzm/joy_missing_out</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/givqzm/joy_missing_out"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>philosophy</category>
+  <title>Are we over Electron yet?</title>
+  <link>https://areweoverelectronyet.com</link>
+  <guid>https://lobste.rs/s/pxroda</guid>
+  <author>areweoverelectronyet.com via lr0</author>
+  <pubDate>Sat, 19 Dec 2026 11:56:52 -0600</pubDate>
+  <comments>https://lobste.rs/s/pxroda/are_we_over_electron_yet</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pxroda/are_we_over_electron_yet"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>javascript</category>
+  <category>web</category>
 </item>
 <item>
   <title>Guix deployed on Top-500 supercomputer Adastra</title>
@@ -348,15 +329,34 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
   <category>nix</category>
 </item>
 <item>
-  <title>Are we over Electron yet?</title>
-  <link>https://areweoverelectronyet.com</link>
-  <guid>https://lobste.rs/s/pxroda</guid>
-  <author>areweoverelectronyet.com via lr0</author>
-  <pubDate>Sat, 19 Dec 2026 11:56:52 -0600</pubDate>
-  <comments>https://lobste.rs/s/pxroda/are_we_over_electron_yet</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pxroda/are_we_over_electron_yet"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>javascript</category>
-  <category>web</category>
+  <title>Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</title>
+  <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
+  <guid>https://lobste.rs/s/bqr7fk</guid>
+  <author>patreon.com via scanner_brightly</author>
+  <pubDate>Sun, 20 Dec 2026 09:41:11 -0600</pubDate>
+  <comments>https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+</item>
+<item>
+  <title>Investigating Pangram's false positives and building my own AI detector</title>
+  <link>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/</link>
+  <guid>https://lobste.rs/s/efuanp</guid>
+  <author>xda-developers.com via pl</author>
+  <pubDate>Tue, 22 Dec 2026 04:13:44 -0600</pubDate>
+  <comments>https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>ai</category>
+</item>
+<item>
+  <title>The Small Website Discoverability Crisis (2021)</title>
+  <link>https://www.marginalia.nu/log/19-website-discoverability-crisis</link>
+  <guid>https://lobste.rs/s/pvn3lv</guid>
+  <author>marginalia.nu via joshleeb</author>
+  <pubDate>Tue, 22 Dec 2026 02:52:51 -0600</pubDate>
+  <comments>https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>culture</category>
 </item>
   </channel>
 </rss>
