@@ -191,16 +191,6 @@ Tags: $HasAttachment&lt;/p&gt;
   <category>networking</category>
 </item>
 <item>
-  <title>Publishing Git repos with a static site generator</title>
-  <link>https://alexwlchan.net/2026/static-git/</link>
-  <guid>https://lobste.rs/s/12fja2</guid>
-  <author>alexwlchan.net via hugoarnal</author>
-  <pubDate>Sat, 26 Dec 2026 07:41:39 -0600</pubDate>
-  <comments>https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>vcs</category>
-</item>
-<item>
   <title>Insecure RSA Keys in China's Passport-issuing certificates</title>
   <link>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</link>
   <guid>https://lobste.rs/s/tkka8h</guid>
@@ -210,6 +200,16 @@ Tags: $HasAttachment&lt;/p&gt;
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>security</category>
   <category>cryptography</category>
+</item>
+<item>
+  <title>Publishing Git repos with a static site generator</title>
+  <link>https://alexwlchan.net/2026/static-git/</link>
+  <guid>https://lobste.rs/s/12fja2</guid>
+  <author>alexwlchan.net via hugoarnal</author>
+  <pubDate>Sat, 26 Dec 2026 07:41:39 -0600</pubDate>
+  <comments>https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>vcs</category>
 </item>
 <item>
   <title>I Got an E-Ink Keychain Thing</title>
@@ -273,17 +273,6 @@ Tags: $HasAttachment&lt;/p&gt;
   <category>networking</category>
 </item>
 <item>
-  <title>The Grug Brained AI-Developer: An LLM appendix (2025)</title>
-  <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
-  <guid>https://lobste.rs/s/uxh33q</guid>
-  <author>blog.remote-mcp.com via goliath</author>
-  <pubDate>Fri, 25 Dec 2026 09:10:08 -0600</pubDate>
-  <comments>https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>programming</category>
-  <category>ai</category>
-</item>
-<item>
   <title>AI in programming languages theory: a position paper</title>
   <link>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</link>
   <guid>https://lobste.rs/s/azcrgi</guid>
@@ -294,6 +283,17 @@ Tags: $HasAttachment&lt;/p&gt;
   <category>pdf</category>
   <category>ai</category>
   <category>plt</category>
+</item>
+<item>
+  <title>The Grug Brained AI-Developer: An LLM appendix (2025)</title>
+  <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
+  <guid>https://lobste.rs/s/uxh33q</guid>
+  <author>blog.remote-mcp.com via goliath</author>
+  <pubDate>Fri, 25 Dec 2026 09:10:08 -0600</pubDate>
+  <comments>https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>programming</category>
+  <category>ai</category>
 </item>
 <item>
   <title>The Joy of Missing Out</title>
@@ -328,16 +328,6 @@ Tags: $HasAttachment&lt;/p&gt;
   <category>retrocomputing</category>
 </item>
 <item>
-  <title>Roc is sans-io</title>
-  <link>https://arjunbajaj.com/roc-is-sans-io/</link>
-  <guid>https://lobste.rs/s/dwk7u1</guid>
-  <author>arjunbajaj.com via asymmetric</author>
-  <pubDate>Thu, 24 Dec 2026 17:17:34 -0600</pubDate>
-  <comments>https://lobste.rs/s/dwk7u1/roc_is_sans_io</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dwk7u1/roc_is_sans_io"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>programming</category>
-</item>
-<item>
   <title>30 years on Linux, and where I'm going from there</title>
   <link>https://chronicles.mad-scientist.club/tales/xxx/</link>
   <guid>https://lobste.rs/s/fuaovk</guid>
@@ -347,6 +337,16 @@ Tags: $HasAttachment&lt;/p&gt;
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>linux</category>
   <category>netbsd</category>
+</item>
+<item>
+  <title>Roc is sans-io</title>
+  <link>https://arjunbajaj.com/roc-is-sans-io/</link>
+  <guid>https://lobste.rs/s/dwk7u1</guid>
+  <author>arjunbajaj.com via asymmetric</author>
+  <pubDate>Thu, 24 Dec 2026 17:17:34 -0600</pubDate>
+  <comments>https://lobste.rs/s/dwk7u1/roc_is_sans_io</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dwk7u1/roc_is_sans_io"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>programming</category>
 </item>
 <item>
   <title>"Goodbye, World!" A funeral for coding</title>
