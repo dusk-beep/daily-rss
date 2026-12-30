@@ -128,6 +128,16 @@ Tags: $HasAttachment&lt;/p&gt;
   <category>security</category>
 </item>
 <item>
+  <title>Linux man-pages are no longer maintained due to lack of funding</title>
+  <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/</link>
+  <guid>https://lobste.rs/s/my0gqz</guid>
+  <author>lwn.net via nemoralis</author>
+  <pubDate>Mon, 28 Dec 2026 19:08:58 -0600</pubDate>
+  <comments>https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>linux</category>
+</item>
+<item>
   <title>Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns</title>
   <link>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</link>
   <guid>https://lobste.rs/s/siyepb</guid>
@@ -146,17 +156,6 @@ Tags: $HasAttachment&lt;/p&gt;
   <comments>https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>programming</category>
-</item>
-<item>
-  <title>The Rising Cost of Securing hyper</title>
-  <link>https://seanmonstar.com/blog/rising-cost-of-hyper-security/</link>
-  <guid>https://lobste.rs/s/pejtxv</guid>
-  <author>seanmonstar.com via dureuill</author>
-  <pubDate>Tue, 22 Dec 2026 12:05:54 -0600</pubDate>
-  <comments>https://lobste.rs/s/pejtxv/rising_cost_securing_hyper</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pejtxv/rising_cost_securing_hyper"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>security</category>
-  <category>rust</category>
 </item>
 <item>
   <title>Asahi Linux Progress Report: Linux 7.4</title>
@@ -242,6 +241,17 @@ Tags: $HasAttachment&lt;/p&gt;
   <category>email</category>
 </item>
 <item>
+  <title>Why you can't just run a newer OS on your phone (or: Device trees considered harmful)</title>
+  <link>https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/</link>
+  <guid>https://lobste.rs/s/fltubv</guid>
+  <author>sporks.space by calvin</author>
+  <pubDate>Mon, 28 Dec 2026 11:51:01 -0600</pubDate>
+  <comments>https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>hardware</category>
+  <category>osdev</category>
+</item>
+<item>
   <title>Announcing Rust 1.101.0</title>
   <link>https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</link>
   <guid>https://lobste.rs/s/ccll5t</guid>
@@ -263,57 +273,38 @@ Tags: $HasAttachment&lt;/p&gt;
   <category>lua</category>
 </item>
 <item>
-  <title>Spritely Goblins v0.19.0: End-to-end encrypted relays</title>
-  <link>https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html</link>
-  <guid>https://lobste.rs/s/ykqvgb</guid>
-  <author>spritely.institute via robinheghan</author>
-  <pubDate>Tue, 22 Dec 2026 15:30:20 -0600</pubDate>
-  <comments>https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>networking</category>
-</item>
-<item>
-  <title>AI in programming languages theory: a position paper</title>
-  <link>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</link>
-  <guid>https://lobste.rs/s/azcrgi</guid>
-  <author>irif.fr by gasche</author>
-  <pubDate>Tue, 22 Dec 2026 04:59:44 -0600</pubDate>
-  <comments>https://lobste.rs/s/azcrgi/ai_programming_languages_theory</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/azcrgi/ai_programming_languages_theory"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>pdf</category>
-  <category>ai</category>
-  <category>plt</category>
-</item>
-<item>
-  <title>The Grug Brained AI-Developer: An LLM appendix (2025)</title>
-  <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
-  <guid>https://lobste.rs/s/uxh33q</guid>
-  <author>blog.remote-mcp.com via goliath</author>
-  <pubDate>Fri, 25 Dec 2026 09:10:08 -0600</pubDate>
-  <comments>https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <title>Why is everyone excited to be unemployed?</title>
+  <link>https://foal.neocities.org/post/llm_programming</link>
+  <guid>https://lobste.rs/s/b4ne78</guid>
+  <author>foal.neocities.org via dseum</author>
+  <pubDate>Tue, 29 Dec 2026 04:21:24 -0600</pubDate>
+  <comments>https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>programming</category>
-  <category>ai</category>
 </item>
 <item>
-  <title>The Joy of Missing Out</title>
-  <link>https://luminousmen.com/post/the-joy-of-missing-out/</link>
-  <guid>https://lobste.rs/s/givqzm</guid>
-  <author>luminousmen.com via aggsol</author>
-  <pubDate>Mon, 21 Dec 2026 23:42:17 -0600</pubDate>
-  <comments>https://lobste.rs/s/givqzm/joy_missing_out</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/givqzm/joy_missing_out"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>philosophy</category>
+  <title>30 years on Linux, and where I'm going from there</title>
+  <link>https://chronicles.mad-scientist.club/tales/xxx/</link>
+  <guid>https://lobste.rs/s/fuaovk</guid>
+  <author>chronicles.mad-scientist.club via ggpsv</author>
+  <pubDate>Sun, 27 Dec 2026 23:02:39 -0600</pubDate>
+  <comments>https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>linux</category>
+  <category>netbsd</category>
 </item>
 <item>
-  <title>IRC docs and links</title>
-  <link>https://ircdocs.horse/</link>
-  <guid>https://lobste.rs/s/zkkjzg</guid>
-  <author>ircdocs.horse via FedericoSchonborn</author>
-  <pubDate>Thu, 24 Dec 2026 23:03:31 -0600</pubDate>
-  <comments>https://lobste.rs/s/zkkjzg/irc_docs_links</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zkkjzg/irc_docs_links"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>networking</category>
+  <title>youre telling me a QR coded this?</title>
+  <link>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this</link>
+  <guid>https://lobste.rs/s/wqjixk</guid>
+  <author>media.ccc.de via hugoarnal</author>
+  <pubDate>Mon, 28 Dec 2026 07:42:12 -0600</pubDate>
+  <comments>https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this</comments>
+  <description>&lt;p&gt;By &lt;a href="https://lobste.rs/~rebane2001" rel="ugc"&gt;@rebane2001&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>event</category>
+  <category>video</category>
+  <category>art</category>
 </item>
 <item>
   <title>Windows 3.1 source code leaked</title>
@@ -328,25 +319,36 @@ Tags: $HasAttachment&lt;/p&gt;
   <category>retrocomputing</category>
 </item>
 <item>
-  <title>30 years on Linux, and where I'm going from there</title>
-  <link>https://chronicles.mad-scientist.club/tales/xxx/</link>
-  <guid>https://lobste.rs/s/fuaovk</guid>
-  <author>chronicles.mad-scientist.club via ggpsv</author>
-  <pubDate>Sun, 27 Dec 2026 23:02:39 -0600</pubDate>
-  <comments>https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>linux</category>
-  <category>netbsd</category>
+  <title>The Grug Brained AI-Developer: An LLM appendix (2025)</title>
+  <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
+  <guid>https://lobste.rs/s/uxh33q</guid>
+  <author>blog.remote-mcp.com via goliath</author>
+  <pubDate>Fri, 25 Dec 2026 09:10:08 -0600</pubDate>
+  <comments>https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>programming</category>
+  <category>ai</category>
 </item>
 <item>
-  <title>Roc is sans-io</title>
-  <link>https://arjunbajaj.com/roc-is-sans-io/</link>
-  <guid>https://lobste.rs/s/dwk7u1</guid>
-  <author>arjunbajaj.com via asymmetric</author>
-  <pubDate>Thu, 24 Dec 2026 17:17:34 -0600</pubDate>
-  <comments>https://lobste.rs/s/dwk7u1/roc_is_sans_io</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dwk7u1/roc_is_sans_io"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>programming</category>
+  <title>Game of Trees moves into OpenBSD base, port removed</title>
+  <link>https://www.undeadly.org/cgi?action=article;sid=20261227194742</link>
+  <guid>https://lobste.rs/s/v5nvh5</guid>
+  <author>undeadly.org via jbauer</author>
+  <pubDate>Mon, 28 Dec 2026 04:19:54 -0600</pubDate>
+  <comments>https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>openbsd</category>
+  <category>vcs</category>
+</item>
+<item>
+  <title>IRC docs and links</title>
+  <link>https://ircdocs.horse/</link>
+  <guid>https://lobste.rs/s/zkkjzg</guid>
+  <author>ircdocs.horse via FedericoSchonborn</author>
+  <pubDate>Thu, 24 Dec 2026 23:03:31 -0600</pubDate>
+  <comments>https://lobste.rs/s/zkkjzg/irc_docs_links</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zkkjzg/irc_docs_links"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>networking</category>
 </item>
 <item>
   <title>"Goodbye, World!" A funeral for coding</title>
