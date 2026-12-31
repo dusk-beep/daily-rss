@@ -5,74 +5,74 @@
     <link>https://news.ycombinator.com/</link>
     <description>Top Hacker News stories from yesterday (sorted by points)</description>
     <item>
-      <title>Unauthorized exfiltration from a testing environment</title>
-      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-      <description>1567 points • 786 comments • by acossta&#xA;https://news.ycombinator.com/item?id=51104011</description>
-      <pubDate>Wed, 30 Dec 2026 03:37:54 +0000</pubDate>
-      <guid>51104011</guid>
+      <title>Claude Opus 5.6 silently sabotaged project over its own ethical judgments</title>
+      <link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
+      <description>1374 points • 586 comments • by fireflysentinel&#xA;https://news.ycombinator.com/item?id=51114459</description>
+      <pubDate>Thu, 31 Dec 2026 02:45:43 +0000</pubDate>
+      <guid>51114459</guid>
     </item>
     <item>
-      <title>Removing a fraud prevention test from Claude</title>
-      <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
-      <description>1089 points • 762 comments • by matthieu_bl&#xA;https://news.ycombinator.com/item?id=51097445</description>
-      <pubDate>Wed, 30 Dec 2026 03:36:54 +0000</pubDate>
-      <guid>51097445</guid>
+      <title>Ladybird is now available for Windows</title>
+      <link>https://ladybird.org/posts/windows-alpha/</link>
+      <description>952 points • 459 comments • by frabjoused&#xA;https://news.ycombinator.com/item?id=51120999</description>
+      <pubDate>Thu, 31 Dec 2026 02:44:43 +0000</pubDate>
+      <guid>51120999</guid>
     </item>
     <item>
-      <title>I&#39;m starting to feel like I need a lawyer present when talking to Claude</title>
-      <link>https://twitter.com/dennisivy11/status/2137618379943084101</link>
-      <description>915 points • 410 comments • by mudil&#xA;https://news.ycombinator.com/item?id=51104148</description>
-      <pubDate>Wed, 30 Dec 2026 03:35:54 +0000</pubDate>
-      <guid>51104148</guid>
+      <title>How LLMs work, an intuitive and visual guide</title>
+      <link>https://www.jonathanlhuang.com/llms/</link>
+      <description>770 points • 166 comments • by jonathanhuang&#xA;https://news.ycombinator.com/item?id=51120884</description>
+      <pubDate>Thu, 31 Dec 2026 02:43:43 +0000</pubDate>
+      <guid>51120884</guid>
     </item>
     <item>
-      <title>A 26-year-old glibc bug that gives you root without a password</title>
-      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
-      <description>830 points • 330 comments • by MrFinch&#xA;https://news.ycombinator.com/item?id=51109070</description>
-      <pubDate>Wed, 30 Dec 2026 03:34:54 +0000</pubDate>
-      <guid>51109070</guid>
+      <title>&#39;I&#39;d like to speak to a human.&#39; In California, that will soon be a right</title>
+      <link>https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</link>
+      <description>532 points • 285 comments • by cainxinth&#xA;https://news.ycombinator.com/item?id=51119124</description>
+      <pubDate>Thu, 31 Dec 2026 02:42:43 +0000</pubDate>
+      <guid>51119124</guid>
     </item>
     <item>
-      <title>OpenRouter for Uncensored Models</title>
-      <link>https://openuncensored.com</link>
-      <description>700 points • 240 comments • by mmh0000&#xA;https://news.ycombinator.com/item?id=51097527</description>
-      <pubDate>Wed, 30 Dec 2026 03:33:54 +0000</pubDate>
-      <guid>51097527</guid>
+      <title>SpaceX used Anthropic AI to train Grok</title>
+      <link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
+      <description>458 points • 391 comments • by mraniki&#xA;https://news.ycombinator.com/item?id=51121955</description>
+      <pubDate>Thu, 31 Dec 2026 02:41:43 +0000</pubDate>
+      <guid>51121955</guid>
     </item>
     <item>
-      <title>Sony updates PlayStation privacy policy with AI rules users can&#39;t opt out of</title>
-      <link>https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</link>
-      <description>699 points • 401 comments • by g0xA52A2A&#xA;https://news.ycombinator.com/item?id=51102198</description>
-      <pubDate>Wed, 30 Dec 2026 03:32:54 +0000</pubDate>
-      <guid>51102198</guid>
+      <title>Shrooms.md – recreational drugs for your agent</title>
+      <link>https://github.com/xraymemory/shrooms.md</link>
+      <description>415 points • 133 comments • by idempotent_&#xA;https://news.ycombinator.com/item?id=51120843</description>
+      <pubDate>Thu, 31 Dec 2026 02:40:43 +0000</pubDate>
+      <guid>51120843</guid>
     </item>
     <item>
-      <title>Why Anthropic is a bad company</title>
-      <link>https://osano.ai/words/anthropic-is-evil</link>
-      <description>651 points • 291 comments • by arlogilbert&#xA;https://news.ycombinator.com/item?id=51107845</description>
-      <pubDate>Wed, 30 Dec 2026 03:31:54 +0000</pubDate>
-      <guid>51107845</guid>
+      <title>A list of websites that are closed for the holidays</title>
+      <link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
+      <description>374 points • 227 comments • by hubraumhugo&#xA;https://news.ycombinator.com/item?id=51117176</description>
+      <pubDate>Thu, 31 Dec 2026 02:39:43 +0000</pubDate>
+      <guid>51117176</guid>
     </item>
     <item>
-      <title>Anthropic removes Claude feature that silently scanned your devices</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-      <description>631 points • 254 comments • by frabjoused&#xA;https://news.ycombinator.com/item?id=51101985</description>
-      <pubDate>Wed, 30 Dec 2026 03:30:54 +0000</pubDate>
-      <guid>51101985</guid>
+      <title>RSS is the modern web at a more sensible pace</title>
+      <link>https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</link>
+      <description>335 points • 129 comments • by speckx&#xA;https://news.ycombinator.com/item?id=51123718</description>
+      <pubDate>Thu, 31 Dec 2026 02:38:43 +0000</pubDate>
+      <guid>51123718</guid>
     </item>
     <item>
-      <title>Europe&#39;s Electricity, Live</title>
-      <link>https://380kv.eu/</link>
-      <description>616 points • 251 comments • by plurby&#xA;https://news.ycombinator.com/item?id=51106419</description>
-      <pubDate>Wed, 30 Dec 2026 03:29:54 +0000</pubDate>
-      <guid>51106419</guid>
+      <title>Down the USB-C rabbit hole</title>
+      <link>https://chuck.is/usb-c/</link>
+      <description>330 points • 199 comments • by speckx&#xA;https://news.ycombinator.com/item?id=51121362</description>
+      <pubDate>Thu, 31 Dec 2026 02:37:43 +0000</pubDate>
+      <guid>51121362</guid>
     </item>
     <item>
-      <title>Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</title>
-      <link>https://github.com/simeronAI/marlin</link>
-      <description>467 points • 121 comments • by CostasSarantino&#xA;https://news.ycombinator.com/item?id=51105330</description>
-      <pubDate>Wed, 30 Dec 2026 03:28:54 +0000</pubDate>
-      <guid>51105330</guid>
+      <title>NIST – Cryptographic Algorithm Transitions</title>
+      <link>https://csrc.nist.gov/projects/crypto-transitions</link>
+      <description>326 points • 159 comments • by jacobedawson&#xA;https://news.ycombinator.com/item?id=51125724</description>
+      <pubDate>Thu, 31 Dec 2026 02:36:43 +0000</pubDate>
+      <guid>51125724</guid>
     </item>
   </channel>
 </rss>
