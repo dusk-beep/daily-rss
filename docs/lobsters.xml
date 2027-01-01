@@ -5,30 +5,8 @@
     <link>https://lobste.rs/</link>
     <atom:link href="https://lobste.rs/top/1w.rss" rel="self"/>
     <description>Top Stories of the Past Week</description>
-    <pubDate>Thu, 24 Dec 2026 09:44:49 -0600</pubDate>
+    <pubDate>Mon, 28 Dec 2026 19:08:58 -0600</pubDate>
     <ttl>120</ttl>
-<item>
-  <title>Happy Holidays to you and all of your folks</title>
-  <link>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</link>
-  <guid>https://lobste.rs/s/rnxsrv</guid>
-  <author> by freddyb</author>
-  <pubDate>Thu, 24 Dec 2026 09:44:49 -0600</pubDate>
-  <comments>https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks</comments>
-  <description>&lt;p&gt;Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect.&lt;/p&gt;
-&lt;p&gt;Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)&lt;/p&gt;
-</description>
-  <category>ask</category>
-</item>
-<item>
-  <title>backdoor in upstream anacron since Dec 2025</title>
-  <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
-  <guid>https://lobste.rs/s/4fbd1w</guid>
-  <author>openwall.com via dzwdz</author>
-  <pubDate>Thu, 24 Dec 2026 14:11:52 -0600</pubDate>
-  <comments>https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>security</category>
-</item>
 <item>
   <title>Linux man-pages are no longer maintained due to lack of funding</title>
   <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/</link>
@@ -60,6 +38,27 @@
   <category>programming</category>
 </item>
 <item>
+  <title>I just stole $960 from the lemmy.1095.me spambots</title>
+  <link>https://fedia.io/m/fediverse@lemmy.world/t/4716636</link>
+  <guid>https://lobste.rs/s/qx84tq</guid>
+  <author>fedia.io via FedericoSchonborn</author>
+  <pubDate>Wed, 30 Dec 2026 18:07:36 -0600</pubDate>
+  <comments>https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+</item>
+<item>
+  <title>Banning ZeroVer and verifying SemVer | Gleam v1.20.0</title>
+  <link>https://gleam.run/news/banning-zerover-and-verifying-semver/</link>
+  <guid>https://lobste.rs/s/iylyjo</guid>
+  <author>gleam.run via seafoamteal</author>
+  <pubDate>Wed, 30 Dec 2026 07:00:26 -0600</pubDate>
+  <comments>https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>release</category>
+  <category>gleam</category>
+</item>
+<item>
   <title>Insecure RSA Keys in China's Passport-issuing certificates</title>
   <link>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</link>
   <guid>https://lobste.rs/s/tkka8h</guid>
@@ -80,28 +79,6 @@
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>linux</category>
   <category>mac</category>
-</item>
-<item>
-  <title>Futhark 1.0 released</title>
-  <link>https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html</link>
-  <guid>https://lobste.rs/s/s0q0jc</guid>
-  <author>futhark-lang.org by athas</author>
-  <pubDate>Thu, 24 Dec 2026 05:49:05 -0600</pubDate>
-  <comments>https://lobste.rs/s/s0q0jc/futhark_1_0_released</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/s0q0jc/futhark_1_0_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>release</category>
-  <category>programming</category>
-</item>
-<item>
-  <title>Banning ZeroVer and verifying SemVer | Gleam v1.20.0</title>
-  <link>https://gleam.run/news/banning-zerover-and-verifying-semver/</link>
-  <guid>https://lobste.rs/s/iylyjo</guid>
-  <author>gleam.run via seafoamteal</author>
-  <pubDate>Wed, 30 Dec 2026 07:00:26 -0600</pubDate>
-  <comments>https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>release</category>
-  <category>gleam</category>
 </item>
 <item>
   <title>Publishing Git repos with a static site generator</title>
@@ -125,26 +102,6 @@
   <category>osdev</category>
 </item>
 <item>
-  <title>I Got an E-Ink Keychain Thing</title>
-  <link>https://abhi.now/blog/an-eink-keychain-thing/</link>
-  <guid>https://lobste.rs/s/tb7z1m</guid>
-  <author>abhi.now by abhigyantrips</author>
-  <pubDate>Thu, 24 Dec 2026 16:47:48 -0600</pubDate>
-  <comments>https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>hardware</category>
-</item>
-<item>
-  <title>Gram 3.8.0 released</title>
-  <link>https://gram-editor.com/posts/release-3.8.0/</link>
-  <guid>https://lobste.rs/s/pct003</guid>
-  <author>gram-editor.com via FedericoSchonborn</author>
-  <pubDate>Thu, 24 Dec 2026 07:23:53 -0600</pubDate>
-  <comments>https://lobste.rs/s/pct003/gram_3_8_0_released</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/pct003/gram_3_8_0_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>editors</category>
-</item>
-<item>
   <title>niri v26.12 released</title>
   <link>https://mastodon.online/@YaLTeR/117870110467920545</link>
   <guid>https://lobste.rs/s/zlspto</guid>
@@ -154,17 +111,6 @@
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zlspto/niri_v26_12_released"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>linux</category>
   <category>release</category>
-</item>
-<item>
-  <title>Announcing Rust 1.101.0</title>
-  <link>https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</link>
-  <guid>https://lobste.rs/s/ccll5t</guid>
-  <author>blog.rust-lang.org via ettolrach</author>
-  <pubDate>Thu, 24 Dec 2026 09:13:31 -0600</pubDate>
-  <comments>https://lobste.rs/s/ccll5t/announcing_rust_1_101_0</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ccll5t/announcing_rust_1_101_0"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>release</category>
-  <category>rust</category>
 </item>
 <item>
   <title>Moonotype, a font that runs Lua</title>
@@ -245,6 +191,16 @@
   <category>networking</category>
 </item>
 <item>
+  <title>The story of my reward check from Don Knuth</title>
+  <link>https://mathstodon.xyz/@byorgey/117673139818437657</link>
+  <guid>https://lobste.rs/s/t48tin</guid>
+  <author>mathstodon.xyz via ehamberg</author>
+  <pubDate>Wed, 30 Dec 2026 04:58:40 -0600</pubDate>
+  <comments>https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>person</category>
+</item>
+<item>
   <title>"Goodbye, World!" A funeral for coding</title>
   <link>https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/</link>
   <guid>https://lobste.rs/s/ztcmo5</guid>
@@ -256,26 +212,70 @@
   <category>culture</category>
 </item>
 <item>
-  <title>Roc is sans-io</title>
-  <link>https://arjunbajaj.com/roc-is-sans-io/</link>
-  <guid>https://lobste.rs/s/dwk7u1</guid>
-  <author>arjunbajaj.com via asymmetric</author>
-  <pubDate>Thu, 24 Dec 2026 17:17:34 -0600</pubDate>
-  <comments>https://lobste.rs/s/dwk7u1/roc_is_sans_io</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/dwk7u1/roc_is_sans_io"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>programming</category>
+  <title>Glibc cbrt is not monotonic</title>
+  <link>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</link>
+  <guid>https://lobste.rs/s/h30ad1</guid>
+  <author>nick-black.com via fanf</author>
+  <pubDate>Sat, 26 Dec 2026 09:02:29 -0600</pubDate>
+  <comments>https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>linux</category>
+  <category>math</category>
 </item>
 <item>
-  <title>mGBA 0.11.0</title>
-  <link>https://mgba.io/2026/12/23/mgba-0.11.0/</link>
-  <guid>https://lobste.rs/s/zofm3d</guid>
-  <author>mgba.io via FedericoSchonborn</author>
-  <pubDate>Thu, 24 Dec 2026 07:03:34 -0600</pubDate>
-  <comments>https://lobste.rs/s/zofm3d/mgba_0_11_0</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zofm3d/mgba_0_11_0"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <title>OpenSSH: 10.7</title>
+  <link>https://www.openssh.org/releasenotes.html</link>
+  <guid>https://lobste.rs/s/igzc2t</guid>
+  <author>openssh.org via telemachus</author>
+  <pubDate>Mon, 28 Dec 2026 09:28:12 -0600</pubDate>
+  <comments>https://lobste.rs/s/igzc2t/openssh_10_7</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/igzc2t/openssh_10_7"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>release</category>
-  <category>games</category>
-  <category>retrocomputing</category>
+</item>
+<item>
+  <title>glibc local privilege escalation bug</title>
+  <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
+  <guid>https://lobste.rs/s/ldpnxo</guid>
+  <author>wakefield.co via radex</author>
+  <pubDate>Tue, 29 Dec 2026 14:41:35 -0600</pubDate>
+  <comments>https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+  <category>linux</category>
+</item>
+<item>
+  <title>ARMing Java: digging into an obscure hardware JVM</title>
+  <link>https://fractalfir.github.io/generated_html/jazelle.html</link>
+  <guid>https://lobste.rs/s/vbndef</guid>
+  <author>fractalfir.github.io via 355E3B</author>
+  <pubDate>Sun, 27 Dec 2026 12:09:04 -0600</pubDate>
+  <comments>https://lobste.rs/s/vbndef/arming_java_digging_into_obscure</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vbndef/arming_java_digging_into_obscure"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>hardware</category>
+  <category>java</category>
+</item>
+<item>
+  <title>I'm Leaving GitHub, Personally</title>
+  <link>https://matthewsanabria.com/posts/leaving-github-personally/</link>
+  <guid>https://lobste.rs/s/yyyevd</guid>
+  <author>matthewsanabria.com via op</author>
+  <pubDate>Tue, 29 Dec 2026 19:32:46 -0600</pubDate>
+  <comments>https://lobste.rs/s/yyyevd/i_m_leaving_github_personally</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yyyevd/i_m_leaving_github_personally"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>vcs</category>
+</item>
+<item>
+  <title>Rust’s LLM policy doesn’t work</title>
+  <link>https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/</link>
+  <guid>https://lobste.rs/s/e7py4w</guid>
+  <author>txt.ltdk.xyz via herabit</author>
+  <pubDate>Sun, 27 Dec 2026 02:19:01 -0600</pubDate>
+  <comments>https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>rant</category>
+  <category>practices</category>
+  <category>rust</category>
+  <category>culture</category>
 </item>
   </channel>
 </rss>
