@@ -28,16 +28,6 @@
   <category>art</category>
 </item>
 <item>
-  <title>Why is everyone excited to be unemployed?</title>
-  <link>https://foal.neocities.org/post/llm_programming</link>
-  <guid>https://lobste.rs/s/b4ne78</guid>
-  <author>foal.neocities.org via dseum</author>
-  <pubDate>Tue, 29 Dec 2026 04:21:24 -0600</pubDate>
-  <comments>https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>programming</category>
-</item>
-<item>
   <title>I just stole $960 from the lemmy.1095.me spambots</title>
   <link>https://fedia.io/m/fediverse@lemmy.world/t/4716636</link>
   <guid>https://lobste.rs/s/qx84tq</guid>
@@ -46,6 +36,16 @@
   <comments>https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me</comments>
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>security</category>
+</item>
+<item>
+  <title>Why is everyone excited to be unemployed?</title>
+  <link>https://foal.neocities.org/post/llm_programming</link>
+  <guid>https://lobste.rs/s/b4ne78</guid>
+  <author>foal.neocities.org via dseum</author>
+  <pubDate>Tue, 29 Dec 2026 04:21:24 -0600</pubDate>
+  <comments>https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>programming</category>
 </item>
 <item>
   <title>Banning ZeroVer and verifying SemVer | Gleam v1.20.0</title>
@@ -59,6 +59,17 @@
   <category>gleam</category>
 </item>
 <item>
+  <title>Asahi Linux Progress Report: Linux 7.4</title>
+  <link>https://asahilinux.org/2026/12/progress-report-7-4/</link>
+  <guid>https://lobste.rs/s/ms8hdi</guid>
+  <author>asahilinux.org via hugoarnal</author>
+  <pubDate>Sun, 27 Dec 2026 03:33:17 -0600</pubDate>
+  <comments>https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>linux</category>
+  <category>mac</category>
+</item>
+<item>
   <title>Insecure RSA Keys in China's Passport-issuing certificates</title>
   <link>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</link>
   <guid>https://lobste.rs/s/tkka8h</guid>
@@ -70,13 +81,13 @@
   <category>cryptography</category>
 </item>
 <item>
-  <title>Asahi Linux Progress Report: Linux 7.4</title>
-  <link>https://asahilinux.org/2026/12/progress-report-7-4/</link>
-  <guid>https://lobste.rs/s/ms8hdi</guid>
-  <author>asahilinux.org via hugoarnal</author>
-  <pubDate>Sun, 27 Dec 2026 03:33:17 -0600</pubDate>
-  <comments>https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <title>The Mac I Want is Linux</title>
+  <link>https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/</link>
+  <guid>https://lobste.rs/s/ejjfrn</guid>
+  <author>ignorethecode.net via wezm</author>
+  <pubDate>Thu, 31 Dec 2026 16:35:04 -0600</pubDate>
+  <comments>https://lobste.rs/s/ejjfrn/mac_i_want_is_linux</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ejjfrn/mac_i_want_is_linux"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>linux</category>
   <category>mac</category>
 </item>
@@ -159,17 +170,6 @@
   <category>retrocomputing</category>
 </item>
 <item>
-  <title>The Grug Brained AI-Developer: An LLM appendix (2025)</title>
-  <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
-  <guid>https://lobste.rs/s/uxh33q</guid>
-  <author>blog.remote-mcp.com via goliath</author>
-  <pubDate>Fri, 25 Dec 2026 09:10:08 -0600</pubDate>
-  <comments>https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>programming</category>
-  <category>ai</category>
-</item>
-<item>
   <title>Game of Trees moves into OpenBSD base, port removed</title>
   <link>https://www.undeadly.org/cgi?action=article;sid=20261227194742</link>
   <guid>https://lobste.rs/s/v5nvh5</guid>
@@ -179,16 +179,6 @@
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>openbsd</category>
   <category>vcs</category>
-</item>
-<item>
-  <title>IRC docs and links</title>
-  <link>https://ircdocs.horse/</link>
-  <guid>https://lobste.rs/s/zkkjzg</guid>
-  <author>ircdocs.horse via FedericoSchonborn</author>
-  <pubDate>Thu, 24 Dec 2026 23:03:31 -0600</pubDate>
-  <comments>https://lobste.rs/s/zkkjzg/irc_docs_links</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/zkkjzg/irc_docs_links"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>networking</category>
 </item>
 <item>
   <title>The story of my reward check from Don Knuth</title>
@@ -212,47 +202,16 @@
   <category>culture</category>
 </item>
 <item>
-  <title>Glibc cbrt is not monotonic</title>
-  <link>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</link>
-  <guid>https://lobste.rs/s/h30ad1</guid>
-  <author>nick-black.com via fanf</author>
-  <pubDate>Sat, 26 Dec 2026 09:02:29 -0600</pubDate>
-  <comments>https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>linux</category>
-  <category>math</category>
-</item>
-<item>
-  <title>OpenSSH: 10.7</title>
-  <link>https://www.openssh.org/releasenotes.html</link>
-  <guid>https://lobste.rs/s/igzc2t</guid>
-  <author>openssh.org via telemachus</author>
-  <pubDate>Mon, 28 Dec 2026 09:28:12 -0600</pubDate>
-  <comments>https://lobste.rs/s/igzc2t/openssh_10_7</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/igzc2t/openssh_10_7"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>release</category>
-</item>
-<item>
-  <title>glibc local privilege escalation bug</title>
-  <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
-  <guid>https://lobste.rs/s/ldpnxo</guid>
-  <author>wakefield.co via radex</author>
-  <pubDate>Tue, 29 Dec 2026 14:41:35 -0600</pubDate>
-  <comments>https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>security</category>
-  <category>linux</category>
-</item>
-<item>
-  <title>ARMing Java: digging into an obscure hardware JVM</title>
-  <link>https://fractalfir.github.io/generated_html/jazelle.html</link>
-  <guid>https://lobste.rs/s/vbndef</guid>
-  <author>fractalfir.github.io via 355E3B</author>
-  <pubDate>Sun, 27 Dec 2026 12:09:04 -0600</pubDate>
-  <comments>https://lobste.rs/s/vbndef/arming_java_digging_into_obscure</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vbndef/arming_java_digging_into_obscure"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>hardware</category>
-  <category>java</category>
+  <title>I send HTML email, and you probably should, too</title>
+  <link>https://roblillack.net/write-html-email</link>
+  <guid>https://lobste.rs/s/xgv2np</guid>
+  <author>roblillack.net by da_rob</author>
+  <pubDate>Thu, 31 Dec 2026 07:38:29 -0600</pubDate>
+  <comments>https://lobste.rs/s/xgv2np/i_send_html_email_you_probably_should_too</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xgv2np/i_send_html_email_you_probably_should_too"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>unix</category>
+  <category>a11y</category>
+  <category>email</category>
 </item>
 <item>
   <title>Please Do Not Install Code Generated By LLMs Into GNU Packages</title>
@@ -266,14 +225,57 @@
   <category>law</category>
 </item>
 <item>
-  <title>I'm Leaving GitHub, Personally</title>
-  <link>https://matthewsanabria.com/posts/leaving-github-personally/</link>
-  <guid>https://lobste.rs/s/yyyevd</guid>
-  <author>matthewsanabria.com via op</author>
-  <pubDate>Tue, 29 Dec 2026 19:32:46 -0600</pubDate>
-  <comments>https://lobste.rs/s/yyyevd/i_m_leaving_github_personally</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yyyevd/i_m_leaving_github_personally"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>vcs</category>
+  <title>Glibc cbrt is not monotonic</title>
+  <link>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic</link>
+  <guid>https://lobste.rs/s/h30ad1</guid>
+  <author>nick-black.com via fanf</author>
+  <pubDate>Sat, 26 Dec 2026 09:02:29 -0600</pubDate>
+  <comments>https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>linux</category>
+  <category>math</category>
+</item>
+<item>
+  <title>Sysadmins: Just use RSA-4096 and stop caring</title>
+  <link>https://just-use-rsa-4096-and-stop-caring.com/</link>
+  <guid>https://lobste.rs/s/qudndk</guid>
+  <author>just-use-rsa-4096-and-stop-caring.com via FedericoSchonborn</author>
+  <pubDate>Thu, 31 Dec 2026 10:04:45 -0600</pubDate>
+  <comments>https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+  <category>cryptography</category>
+</item>
+<item>
+  <title>glibc local privilege escalation bug</title>
+  <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
+  <guid>https://lobste.rs/s/ldpnxo</guid>
+  <author>wakefield.co via radex</author>
+  <pubDate>Tue, 29 Dec 2026 14:41:35 -0600</pubDate>
+  <comments>https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+  <category>linux</category>
+</item>
+<item>
+  <title>OpenSSH: 10.7</title>
+  <link>https://www.openssh.org/releasenotes.html</link>
+  <guid>https://lobste.rs/s/igzc2t</guid>
+  <author>openssh.org via telemachus</author>
+  <pubDate>Mon, 28 Dec 2026 09:28:12 -0600</pubDate>
+  <comments>https://lobste.rs/s/igzc2t/openssh_10_7</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/igzc2t/openssh_10_7"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>release</category>
+</item>
+<item>
+  <title>Building a tiny proof checker</title>
+  <link>https://bernsteinbear.com/blog/tiny-proof/</link>
+  <guid>https://lobste.rs/s/yapdmp</guid>
+  <author>bernsteinbear.com via eatonphil</author>
+  <pubDate>Thu, 31 Dec 2026 11:51:55 -0600</pubDate>
+  <comments>https://lobste.rs/s/yapdmp/building_tiny_proof_checker</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yapdmp/building_tiny_proof_checker"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>formalmethods</category>
 </item>
   </channel>
 </rss>
