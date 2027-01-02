@@ -191,6 +191,17 @@
   <category>person</category>
 </item>
 <item>
+  <title>Agents Don’t Hallucinate</title>
+  <link>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</link>
+  <guid>https://lobste.rs/s/y8xygr</guid>
+  <author>lucumr.pocoo.org by mitsuhiko</author>
+  <pubDate>Fri, 01 Jan 2027 09:22:21 -0600</pubDate>
+  <comments>https://lobste.rs/s/y8xygr/agents_don_t_hallucinate</comments>
+  <description>&lt;p&gt;I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causing problems and I figured this post might be helpful.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/y8xygr/agents_don_t_hallucinate"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>ai</category>
+</item>
+<item>
   <title>"Goodbye, World!" A funeral for coding</title>
   <link>https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/</link>
   <guid>https://lobste.rs/s/ztcmo5</guid>
@@ -200,6 +211,17 @@
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>programming</category>
   <category>culture</category>
+</item>
+<item>
+  <title>Sysadmins: Just use RSA-4096 and stop caring</title>
+  <link>https://just-use-rsa-4096-and-stop-caring.com/</link>
+  <guid>https://lobste.rs/s/qudndk</guid>
+  <author>just-use-rsa-4096-and-stop-caring.com via FedericoSchonborn</author>
+  <pubDate>Thu, 31 Dec 2026 10:04:45 -0600</pubDate>
+  <comments>https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>security</category>
+  <category>cryptography</category>
 </item>
 <item>
   <title>I send HTML email, and you probably should, too</title>
@@ -236,15 +258,14 @@
   <category>math</category>
 </item>
 <item>
-  <title>Sysadmins: Just use RSA-4096 and stop caring</title>
-  <link>https://just-use-rsa-4096-and-stop-caring.com/</link>
-  <guid>https://lobste.rs/s/qudndk</guid>
-  <author>just-use-rsa-4096-and-stop-caring.com via FedericoSchonborn</author>
-  <pubDate>Thu, 31 Dec 2026 10:04:45 -0600</pubDate>
-  <comments>https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>security</category>
-  <category>cryptography</category>
+  <title>Building a tiny proof checker</title>
+  <link>https://bernsteinbear.com/blog/tiny-proof/</link>
+  <guid>https://lobste.rs/s/yapdmp</guid>
+  <author>bernsteinbear.com via eatonphil</author>
+  <pubDate>Thu, 31 Dec 2026 11:51:55 -0600</pubDate>
+  <comments>https://lobste.rs/s/yapdmp/building_tiny_proof_checker</comments>
+  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yapdmp/building_tiny_proof_checker"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+  <category>formalmethods</category>
 </item>
 <item>
   <title>glibc local privilege escalation bug</title>
@@ -256,26 +277,6 @@
   <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
   <category>security</category>
   <category>linux</category>
-</item>
-<item>
-  <title>OpenSSH: 10.7</title>
-  <link>https://www.openssh.org/releasenotes.html</link>
-  <guid>https://lobste.rs/s/igzc2t</guid>
-  <author>openssh.org via telemachus</author>
-  <pubDate>Mon, 28 Dec 2026 09:28:12 -0600</pubDate>
-  <comments>https://lobste.rs/s/igzc2t/openssh_10_7</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/igzc2t/openssh_10_7"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>release</category>
-</item>
-<item>
-  <title>Building a tiny proof checker</title>
-  <link>https://bernsteinbear.com/blog/tiny-proof/</link>
-  <guid>https://lobste.rs/s/yapdmp</guid>
-  <author>bernsteinbear.com via eatonphil</author>
-  <pubDate>Thu, 31 Dec 2026 11:51:55 -0600</pubDate>
-  <comments>https://lobste.rs/s/yapdmp/building_tiny_proof_checker</comments>
-  <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yapdmp/building_tiny_proof_checker"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-  <category>formalmethods</category>
 </item>
   </channel>
 </rss>
